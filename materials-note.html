@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      3470 HealthCare & Medical Coding Training Institute | Dashboard - CPC-Course Materials
+    </title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="../picture/Logo3470-health3 (2).jpg" type="image/x-icon">
+
+    <style>
+
+      body {
+        background: linear-gradient(120deg, #87aca3, #9cdbd2);
+      }
+
+      #username{
+        font-size:18px;
+        margin-top:2px;
+        color: rgb(8, 128, 175);
+      }
+
+    </style>
+
+    <!-- Css - Styles -->
+    <link rel="stylesheet" href="../styles.css" />
+
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body class="dashboard-page no-right-click-3470">
+    <!-- top-header -->
+    <header class="header-top-dash">
+      <div class="left-section-dash">
+        <button type="submit" class="menu-toggle-dash" id="menuToggle">
+          ☰
+        </button>
+        <img
+          src="../picture/Logo3470-health3 (2).jpg"
+          alt="Logo"
+          class="logo-dash"
+        />        
+      </div>
+
+      <!-- Add title here -->
+      <h2 class="portal-title">Student Study Portal</h2>
+
+      <div class="right-section-dash">
+        <!-- <input type="text" placeholder="Search..." class="search-bar" /> -->
+
+        <div class="profile-dropdown">
+          <button id="profileBtn">
+            <i class="fa-solid fa-user-gear"></i>
+            <span id="username"></span>
+          </button>
+
+          <div class="dropdown-menu" id="profileMenu">
+            <a href="#"><i class="fas fa-cog"></i>Account Settings</a>
+            <a href="#"><i class="fas fa-user"></i>Profile</a>
+            <a href="../login.html" onclick="logout()"><i class="fas fa-sign-out-alt"></i>Logout</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Dashboard Sidebar -->
+    <div class="dashboard">
+      <aside class="sidebar" id="sidebar">
+        <ul>
+          <li><a href="dashboard_cpc.html"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
+
+         
+          <!-- Dropdown Topic -->
+          <li class="dash-Topic-dropdown">
+            <a class="Topic-dropdown-btn"><i class="fa-solid fa-layer-group"></i> Topics 
+               <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
+            </a>
+            <ul class="Topic-dropdown-content">
+          <li><a href="topics_cpc.html">CPC_Topic</a></li>
+      </ul>
+    </li>
+
+
+          <!-- Dropdown Course Materials -->
+          <li class="dash-Topic-dropdown">
+            <a class="Topic-dropdown-btn"><i class="fa-solid fa-folder-open"></i> Course Materials 
+               <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
+            </a>
+            <ul class="Topic-dropdown-content">
+          <li><a href="course_materials_cpc.html">CPC Course</a></li>
+      </ul>
+    </li>
+
+          <!-- Dropdown Course Videos -->
+          <li class="dash-Topic-dropdown">
+            <a class="Topic-dropdown-btn"><i class="fa-solid fa-video"></i> Course Videos 
+               <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
+            </a>
+            <ul class="Topic-dropdown-content">
+          <li><a href="course_video_cpc.html">CPC videos</a></li>
+      </ul>
+    </li>
+
+    
+          <li><a href="tests_quiz_cpc.html"><i class="fa-solid fa-pen-to-square"></i> Test Assignments</a></li>
+          <li><a href="mock_test_cpc.html"><i class="fa-solid fa-book-open"></i> Mock Test</a></li>
+          <li><a href="test_score_cpc.html"><i class="fa-solid fa-chart-line"></i> Score %</a></li>
+          <li><a href="../login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+        </ul>
+      </aside>
+
+      <main class="materials-content">
+        <h1>CPC - Course Materials</h1>
+         <p>Click a topic to view lessons and resources</p> 
+        <div class="materials">
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 1 -</span> Introduction to CPC</h3>
+            <button onclick="open_CPC_PDF()" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 2 -</span> 0 Series</h3>
+            <button onclick="open_CPC_PDF('../CPC_PDF/0 Series - Notes need to take.pdf')" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 3 -</span> 1 Series</h3>
+            <button onclick="open_CPC_PDF('../CPC_PDF/1_series_class_notes_need_to_take-2.pdf')" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 4 -</span> 2 Series</h3>
+            <button onclick="open_CPC_PDF('../CPC_PDF/2_Series_class_notes_need_to_take__2_.pdf')" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 5 -</span> 3 Series</h3>
+            <button onclick="open_CPC_PDF('../CPC_PDF/3_Series_class_notes_need_to_take__2_.pdf')" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 6 -</span> 4 Series</h3>
+            <button onclick="open_CPC_PDF('../CPC_PDF/4_Series_-Notes_need_to_write__1___1_.pdf')" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 7 -</span> 5 Series</h3>
+            <button onclick="open_CPC_PDF('../CPC_PDF/5_series_-_Notes_need_to_write__1_.pdf')" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 8 -</span> 6 Series</h3>
+            <button onclick="open_CPC_PDF('../CPC_PDF/6_Series_-_Notes_need_to_write__1_.pdf')" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 9 -</span> 7 Series</h3>
+            <button onclick="open_CPC_PDF('../CPC_PDF/7_Series_-_Notes_need_to_write__1_.pdf')" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 10 -</span> 8 Series</h3>
+            <button onclick="open_CPC_PDF('../CPC_PDF/8_Series_-_Notes__1_.pdf')" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 11 -</span> 9 Series</h3>
+            <button onclick="open_CPC_PDF('../CPC_PDF/9_series_-__Notes_need_to_write-1.pdf')" class="pdf-btn">📄 View PDF</button>
+          </div>
+      
+          <div class="materials-item">
+            <h3><span class="module-label">Module 12 -</span> 99 Series</h3>
+            <button onclick="open_CPC_PDF('../CPC_PDF/Evaluation and Management training BK.pdf')" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 13 -</span> Modifiers</h3>
+            <button onclick="open_CPC_PDF()" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 14 -</span> ICD</h3>
+            <button onclick="open_CPC_PDF()" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 15 -</span> HCPCS</h3>
+            <button onclick="open_CPC_PDF()" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 16 -</span> Coding Case Studies</h3>
+            <button onclick="open_CPC_PDF()" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 17 -</span> Revision</h3>
+            <button onclick="open_CPC_PDF()" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <div class="materials-item">
+            <h3><span class="module-label">Module 18 -</span> Repeated Questions</h3>
+            <button onclick="open_CPC_PDF()" class="pdf-btn">📄 View PDF</button>
+          </div>
+
+          <!-- <div class="materials-item">
+            <h3><span class="module-label">Test -</span> Link</h3>
+            <button onclick="open_CPC_PDF('../LMS_Notes/EXAM 1.pdf')" class="pdf-btn">📄 View PDF</button>
+          </div> -->
+
+        </div>
+      </main>
+    </div>
+
+  <!-- Javascript -->
+  <script src="../config.js" defer></script>
+  <script src="../main.js" defer></script>
+
+  <!-- PDF Viewer Script -->
+
+  <!-- Same Tab open -->
+  <!-- <script>
+    function open_BMCT_PDF(path) {
+    window.location.href = path + "#toolbar=0&navpanes=0&scrollbar=0";
+   }
+  </script> -->
+
+  <!-- New Tab open -->
+  <script>
+    function open_CPC_PDF(pdfPath) {
+    window.open("../pdf-viewer.html?file=" + encodeURIComponent(pdfPath), "_blank");
+   }
+  </script>
+
+
+  <!-- Dashboard  sidebar full - Dropdown  -->
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+      const dropdownButtons = document.querySelectorAll(".Topic-dropdown-btn");
+
+      dropdownButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+      
+      const content = btn.nextElementSibling;  // the <ul>
+      const arrow = btn.querySelector(".Topic-dropdown-arrow");
+
+      content.classList.toggle("dash-topic-show");
+      arrow.classList.toggle("rotate");
+    });
+  });
+
+});
+</script>
+
+
+<!-- ========= Disable Right-Click on All Page ========== -->
+<script>
+
+(function() {
+    // Only apply if body has this class
+    if (document.body.classList.contains('no-right-click-3470')) {
+
+        // Disable right-click
+        document.addEventListener('contextmenu', e => e.preventDefault());
+
+        // Disable specific keyboard shortcuts (Ctrl+S, Ctrl+P, Ctrl+U)
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey) {
+                const forbiddenKeys = ['s', 'p', 'u']; // s=Save, p=Print, u=View Source
+                if (forbiddenKeys.includes(e.key.toLowerCase())) {
+                    e.preventDefault();
+                }
+            }
+        });
+    }
+})();
+
+</script>
+
+<!-- Header Profile Id  -->
+<script>
+const user = localStorage.getItem("loggedUser");
+
+if(user){
+  document.getElementById("username").textContent = user;
+}
+</script>
+
+<script>
+function logout(){
+  localStorage.removeItem("loggedUser");
+}
+</script>
+
+
+</body>
+</html>
