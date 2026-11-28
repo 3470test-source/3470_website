@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3470 HealthCare & Medical Coding Training Institute | NM Dashboard | HDM</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="../picture/Logo3470-health3 (2).jpg" type="image/x-icon">
+
+    <!-- KPI Chart  -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Css - Styles -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+    <style>
+
+    #username {
+      font-size:18px;
+      margin-top:2px;
+      color: rgb(8, 128, 175);
+    }
+
+    #welcomeUsername {
+      color:rgb(24, 165, 12);
+      font-weight:600;
+    }
+
+    .charts-container{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:20px;
+      margin-top:30px;
+    }
+
+    .chart-box h3 {
+      margin-bottom:20px;
+      font-size: 22px;
+    }
+
+    .chart-box{
+      background:#fff;
+      padding:30px;
+      border-radius:10px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .chart-box canvas{
+      width:100% !important;
+      max-height:250px;
+    }
+
+ 
+/*-- TABLET (1024px & below) --*/
+@media (max-width: 1024px) {
+  .charts-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/*-- TABLET / LARGE MOBILE (768px) --*/
+@media (max-width: 768px) {
+  .charts-container {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-box {
+    padding: 20px;
+  }
+
+  .chart-box h3 {
+    font-size: 18px;
+  }
+}
+
+
+/*-- SMALL MOBILE (414px & below) --*/
+@media (max-width: 414px) {
+  .charts-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .chart-box {
+    padding: 15px;
+  }
+
+  .chart-box h3 {
+    font-size: 16px;
+  }
+}
+
+
+
+
+
+
+
+
+/*--- LMS WELCOME ---*/
+.lms-welcome {
+    background: linear-gradient(135deg, #123c70, #087caf);
+    color: #fff;
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+.lms-welcome h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.lms-welcome p {
+    margin-bottom: 20px;
+    color:white;
+    letter-spacing: 0.5px;
+}
+
+.lms-course-label {
+    display: inline-block;
+    background: rgba(135, 248, 135, 0.15);
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*--- DASHBOARD SECTIONS ---*/
+.lms-dashboard-section {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.06);
+}
+
+.lms-section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.lms-section-title h2 {
+    font-size: 21px;
+    color: #1e3a8a;
+}
+
+.lms-section-title h2::after {
+  display: none;
+}
+
+.lms-section-title a {
+    color: #087caf;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+
+
+
+
+
+
+/* TOPIC CARDS */
+
+/* .lms-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.lms-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 23px;
+}
+
+.lms-card i {
+    font-size: 24px;
+    color: #087caf;
+    margin-bottom: 15px;
+}
+
+.lms-card h3 {
+    font-size: 15px;
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+.lms-card h2 {
+    font-size: 27px;
+    color: #1e293b;
+} */
+
+/* TOPIC PROGRESS */
+
+/* .lms-progress-box {
+    margin-top: 25px;
+}
+
+.lms-progress-box h3 {
+    margin-bottom: 15px;
+    color: #334155;
+}
+
+.lms-progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.lms-progress-track {
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.lms-progress-fill {
+    height: 100%;
+    background: #16a34a;
+    border-radius: 20px;
+} */
+
+
+
+
+/*--- COURSE MATERIALS ---*/
+.lms-materials-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 22px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.lms-material-icon {
+    min-width: 60px;
+    height: 60px;
+    background: #dbeafe;
+    color: #2563eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-size: 25px;
+}
+
+.lms-material-info {
+    flex: 1;
+}
+
+.lms-material-info h3 {
+    margin-bottom: 10px;
+    color: #1b6d3d;
+}
+
+.lms-material-info p {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.lms-material-info h2 {
+    color: #087caf;
+    font-size: 18px;
+}
+
+.lms-view-btn {
+    padding: 12px 18px;
+    background: #076b39;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    white-space: nowrap;
+    font-size: 16px;
+    letter-spacing: 0.8px;
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+    .lms-overview-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:600px) {
+    .lms-overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .lms-materials-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .lms-view-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .lms-welcome h1 {
+        font-size: 22px;
+    }
+}
+
+
+
+
+
+
+
+
+
+/* =====================================
+   LMS DASHBOARD MAIN CONTENT
+===================================== */
+
+/* OVERVIEW CARDS */
+
+/* .lms-overview-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.lms-overview-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #fff;
+    padding: 23px 18px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.lms-card-icon {
+    min-width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 21px;
+}
+
+.lms-card-icon.blue {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.lms-card-icon.green {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.lms-card-icon.purple {
+    background: #f3e8ff;
+    color: #9333ea;
+}
+
+.lms-card-icon.orange {
+    background: #ffedd5;
+    color: #ea580c;
+}
+
+.lms-overview-card h3 {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.lms-overview-card h2 {
+    font-size: 25px;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.lms-overview-card p {
+    font-size: 12px;
+    color: #94a3b8;
+} */
+
+/* SECTION HEADINGS */
+
+/* .lms-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.lms-section-heading h2 {
+    font-size: 20px;
+    color: #1e3a8a;
+}
+
+.lms-section-heading a {
+    color: #087caf;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+} */
+
+/* COURSE PROGRESS */
+
+/* .lms-progress-section,
+.lms-learning-section,
+.lms-topic-section,
+.lms-activity-section {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.lms-section-heading span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.lms-progress-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.lms-progress-info h3 {
+    color: #334155;
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.lms-progress-info p,
+.lms-progress-caption {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.lms-progress-info strong {
+    color: #16a34a;
+    font-size: 24px;
+}
+
+.lms-progress-track {
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.lms-progress-fill {
+    height: 100%;
+    background: #16a34a;
+    border-radius: 20px;
+}
+
+.lms-progress-caption {
+    margin-top: 12px;
+} */
+
+/* CONTINUE LEARNING */
+
+/* .lms-learning-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 22px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.lms-learning-icon {
+    min-width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dbeafe;
+    color: #2563eb;
+    border-radius: 10px;
+    font-size: 24px;
+}
+
+.lms-learning-details {
+    flex: 1;
+}
+
+.lms-learning-details h3 {
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.lms-learning-details p {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.lms-learning-details span {
+    font-size: 12px;
+    color: #16a34a;
+    font-weight: 600;
+}
+
+.lms-continue-btn {
+    background: #087caf;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 17px;
+    border-radius: 7px;
+    font-size: 13px;
+    white-space: nowrap;
+} */
+
+/* TOPIC SUMMARY */
+
+/* .lms-topic-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 5px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+    font-size: 14px;
+}
+
+.lms-status {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.lms-status.completed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.lms-status.progress {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.lms-status.pending {
+    background: #f1f5f9;
+    color: #64748b;
+} */
+
+/* RECENT ACTIVITY */
+
+/* .lms-activity-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 5px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.lms-activity-item > i {
+    color: #087caf;
+    font-size: 20px;
+}
+
+.lms-activity-item h4 {
+    color: #334155;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.lms-activity-item p {
+    color: #64748b;
+    font-size: 12px;
+} */
+
+/* RESPONSIVE */
+
+/* @media (max-width: 1100px) {
+    .lms-overview-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        padding: 20px;
+    }
+
+    .lms-welcome {
+        padding: 22px;
+    }
+
+    .lms-welcome h1 {
+        font-size: 22px;
+    }
+
+    .lms-learning-card {
+        flex-wrap: wrap;
+    }
+
+    .lms-continue-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .lms-overview-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .main-content {
+        padding: 15px;
+    }
+
+    .lms-progress-section,
+    .lms-learning-section,
+    .lms-topic-section,
+    .lms-activity-section {
+        padding: 17px;
+    }
+
+    .lms-overview-card {
+        padding: 18px;
+    }
+} */
+
+
+
+
+
+</style>
+
+    
+</head>  
+<body class="dashboard-page no-right-click-3470">
+
+    <!-- top-header -->
+    <header class="header-top-dash">
+
+        <div class="left-section-dash">
+            <button type="button" class="menu-toggle-dash" id="menuToggle">☰</button>
+            <img src="../picture/Logo3470-health3 (2).jpg" alt="Logo" class="logo-dash"/>
+        </div>
+
+        <!-- Add title here -->
+        <h2 class="portal-title">Student Study Portal</h2>
+
+        <div class="right-section-dash">
+        
+            <div class="profile-dropdown">
+                <button id="profileBtn"><i class="fa-solid fa-user-gear"></i><span id="username"></span></button>
+
+                <div class="dropdown-menu" id="profileMenu">
+                    <a href="#"><i class="fas fa-cog"></i>Account Settings</a>
+                    <a href="#"><i class="fas fa-user"></i>Profile</a>
+                    <a href="../login.html" onclick="logout()"><i class="fas fa-sign-out-alt"></i>Logout</a>
+                </div>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- Dashboard Sidebar -->
+    <div class="dashboard">
+
+        <aside class="sidebar" id="sidebar">
+
+            <ul>
+                <li><a href="nm-dashboard-hdm.html"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
+
+                <!-- Dropdown Topic -->
+                <li class="dash-Topic-dropdown">
+                    <a class="Topic-dropdown-btn"><i class="fa-solid fa-layer-group"></i> Topics 
+                        <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
+                    </a>
+
+                    <ul class="Topic-dropdown-content">
+                        <li><a href="nm-hdm-topic.html">HDM Topic</a></li>
+                    </ul>
+                </li>
+
+                <!-- Dropdown Course Materials -->
+                <li class="dash-Topic-dropdown">
+                    <a class="Topic-dropdown-btn"><i class="fa-solid fa-folder-open"></i> Course Materials 
+                        <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
+                    </a>
+
+                    <ul class="Topic-dropdown-content">
+                        <li><a href="#">HDM Course</a></li>
+                    </ul>
+                </li>
+    
+                <li><a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+            </ul>
+
+        </aside>
+
+
+        <main class="main-content">
+
+            <!-- Welcome -->
+            <section class="lms-welcome">
+                <div>
+                    <h1>Welcome, <span id="welcomeUsername">Student</span> 🎓</h1>
+                    <p>
+                        Welcome to your 3470 Healthcare Student Study Portal.
+                        Continue your learning journey.
+                    </p>
+                    <span class="lms-course-label">Healthcare Data Management</span>
+                </div>
+            </section>
+
+
+
+
+
+
+
+
+
+    <!-- Course Topic Section -->
+    <!-- <section class="lms-dashboard-section">
+
+        <div class="lms-section-title">
+            <h2>Course Topic</h2>
+            <a href="topics_cpc.html">View All Topics →</a>
+        </div>
+
+        <div class="lms-overview-grid">
+
+            <div class="lms-card">
+                <i class="fa-solid fa-book-open"></i>
+                <h3>Total Topics</h3>
+                <h2 id="totalTopics">10</h2>
+            </div>
+
+            <div class="lms-card">
+                <i class="fa-solid fa-circle-check"></i>
+                <h3>Completed Topics</h3>
+                <h2 id="completedTopics">5</h2>
+            </div>
+
+            <div class="lms-card">
+                <i class="fa-solid fa-clock"></i>
+                <h3>Pending Topics</h3>
+                <h2 id="pendingTopics">5</h2>
+            </div>
+
+        </div>
+
+        <div class="lms-progress-box">
+            <h3>Topic Completion Progress</h3>
+
+            <div class="lms-progress-info">
+                <span>Overall Progress</span>
+                <strong id="topicPercentage">50%</strong>
+            </div>
+
+            <div class="lms-progress-track">
+                <div id="topicProgressBar"
+                     class="lms-progress-fill"
+                     style="width:50%">
+                </div>
+            </div>
+        </div>
+
+    </section> -->
+
+
+
+
+
+    <!-- Course Materials Section -->
+    <section class="lms-dashboard-section">
+
+        <div class="lms-section-title">
+            <h2>Course Materials</h2>
+        </div>
+
+        <div class="lms-materials-card">
+
+            <div class="lms-material-icon">
+                <i class="fa-solid fa-folder-open"></i>
+            </div>
+
+            <div class="lms-material-info">
+                <h3>Learning Resources</h3>
+                <p>
+                    Access your course PDFs, documents,
+                    presentations and study materials.
+                </p>
+            </div>
+
+            <a href="#" class="lms-view-btn">View Materials</a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Dashboard  sidebar full - Dropdown  -->
+<script>
+
+    document.addEventListener("DOMContentLoaded", () => {
+
+      const dropdownButtons = document.querySelectorAll(".Topic-dropdown-btn");
+
+      dropdownButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+      
+      const content = btn.nextElementSibling;  // the <ul>
+      const arrow = btn.querySelector(".Topic-dropdown-arrow");
+
+      content.classList.toggle("dash-topic-show");
+      arrow.classList.toggle("rotate");
+    });
+  });
+
+});
+
+</script>
+
+
+<!-- ========= Disable Right-Click on All Page ========== -->
+<script>
+
+(function() {
+    /*-- Only apply if body has this class --*/
+    if (document.body.classList.contains('no-right-click-3470')) {
+
+        /*-- Disable right-click --*/
+        document.addEventListener('contextmenu', e => e.preventDefault());
+
+        /*-- Disable specific keyboard shortcuts (Ctrl+S, Ctrl+P, Ctrl+U) --*/
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey) {
+                const forbiddenKeys = ['s', 'p', 'u']; // s=Save, p=Print, u=View Source
+                if (forbiddenKeys.includes(e.key.toLowerCase())) {
+                    e.preventDefault();
+                }
+            }
+        });
+    }
+})();
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Header Profile Id / Main page Name -->
+<script>
+
+document.addEventListener("DOMContentLoaded", function(){
+
+const userEmail = localStorage.getItem("loggedUser");
+const userName = localStorage.getItem("loggedUserName");
+
+if(!userEmail){
+window.location.href = "../login.html";
+return;
+}
+
+const emailElement = document.getElementById("username");
+const nameElement = document.getElementById("welcomeUsername");
+
+if(emailElement){
+emailElement.textContent = userEmail;
+}
+
+if(nameElement){
+nameElement.textContent = userName || "Student";
+}
+
+});
+
+function logout(){
+localStorage.removeItem("loggedUser");
+localStorage.removeItem("loggedUserName");
+}
+
+</script>
+
+
+<!-- KPI Chart -->
+<script>
+
+/*---- topicsChart ----*/
+// new Chart(document.getElementById("topicsChart"), {
+// type: "doughnut",
+// data: {
+// labels: ["Completed","Remaining"],
+// datasets: [{
+// data: [5,5],
+// backgroundColor: ["#28a745","#dee2e6"]
+// }]
+// },
+
+// options:{
+// responsive:true,
+// plugins:{
+// legend:{
+// position:"bottom"
+// }
+// }
+// }
+// });
+
+
+/*---- materialsChart ----*/
+// new Chart(document.getElementById("materialsChart"), {
+// type: "polarArea",
+// data: {
+// labels: ["PDF","Slides","Docs","Case Study"],
+// datasets: [{
+// data: [10,7,5,3],
+// backgroundColor: [
+// "#17a2b8",
+// "#007bff",
+// "#ffc107",
+// "#28a745"
+// ]
+// }]
+// },
+// options:{
+// responsive:true,
+// plugins:{
+// legend:{
+// position:"bottom"
+// }
+// }
+// }
+// });
+
+
+/*---- videosChart ----*/
+// new Chart(document.getElementById("videosChart"), {
+// type: "doughnut",
+// data: {
+// labels: ["Watched","Not Watched"],
+// datasets: [{
+// data: [7,3],
+// backgroundColor: ["#ffc107","#dee2e6"]
+// }]
+// },
+// options:{
+// responsive:true,
+// plugins:{
+// legend:{
+// position:"bottom"
+// }
+// }
+// }
+// });
+
+
+/*---- assignmentChart ----*/
+// new Chart(document.getElementById("assignmentChart"), {
+// type: "pie",
+// data: {
+// labels: ["Submitted","Pending"],
+// datasets: [{
+// data: [4,2],
+// backgroundColor: ["#28a745","#dc3545"]
+// }]
+// },
+// options:{
+// responsive:true,
+// plugins:{
+// legend:{
+// position:"bottom"
+// }
+// }
+// }
+// });
+
+
+/*---- mockChart ----*/
+// new Chart(document.getElementById("mockChart"), {
+// type: "bar",
+// data: {
+// labels: ["Mock 1","Mock 2","Mock 3"],
+// datasets: [{
+// label:"Marks",
+// data:[65,75,82],
+// backgroundColor:"#007bff"
+// }]
+// },
+// options:{
+// responsive:true,
+// plugins:{
+// legend:{
+// position:"bottom"
+// }
+// }
+// }
+// });
+
+
+/*---- scoreChart ----*/
+// new Chart(document.getElementById("scoreChart"), {
+// type: "line",
+// data: {
+// labels: ["Test1","Test2","Test3","Test4"],
+// datasets: [{
+// label:"Score %",
+// data:[70,75,80,82],
+// borderColor:"#007bff",
+// fill:false
+// }]
+// },
+// options:{
+// responsive:true,
+// plugins:{
+// legend:{
+// position:"bottom"
+// }
+// }
+// }
+// });
+
+
+</script>
+
+
+</body>
+</html>
