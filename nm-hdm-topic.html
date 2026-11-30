@@ -107,39 +107,6 @@
 
 
 
-
-
-      
-
-        
-
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        button,
-        input,
-        select {
-            font-family: inherit;
-        }
-
-        
-
-        
-
-        
-
-
-     
-    
-
-
-
-
-
-
-
         /*--- MAIN CONTENT ---*/
         .topic-main {
             flex: 1;
@@ -372,19 +339,6 @@
             cursor: pointer;
         }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
         /*--- TOPIC CARDS ---*/
         .topic-cards-grid {
             display: grid;
@@ -401,9 +355,16 @@
         }
         
         .topic-card:hover {
-            border-color: #86efac;
+            border-color: #ef86cf;
             box-shadow: 0 5px 18px rgba(15, 23, 42, 0.06);
             transform: translateY(-2px);
+        }
+
+        .topic-card h3 {
+            font-size: 17px;
+            color: #1e293b;
+            margin-bottom: 10px;
+            line-height: 1.5;
         }
 
         .topic-card-top {
@@ -428,14 +389,6 @@
             flex-shrink: 0;
         }
 
-
-
-
-
-
-        
-
-
         .topic-status {
             padding: 7px 11px;
             border-radius: 20px;
@@ -459,45 +412,21 @@
             color: #15803d;
         }
 
-        .topic-card h3 {
-            font-size: 17px;
-            color: #1e293b;
-            margin-bottom: 10px;
-            line-height: 1.5;
-        }
-
-        .topic-card-description {
-            color: #64748b;
-            font-size: 14px;
-            line-height: 1.7;
-            min-height: 48px;
-            margin-bottom: 18px;
-        }
-
         .topic-card-footer {
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 12px;
             flex-wrap: wrap;
-            border-top: 1px solid #e2e8f0;
+            border-top: 1px solid #b9cbe4;
             padding-top: 17px;
-        }
-
-        .topic-card-footer span {
-            font-size: 13px;
-            color: #64748b;
-        }
-
-        .topic-card-footer span i {
-            margin-right: 6px;
         }
 
         .topic-complete-btn {
             border: none;
-            background: #166534;
+            background: #157a3c;
             color: #ffffff;
-            padding: 10px 14px;
+            padding: 8px 14px;
             border-radius: 7px;
             font-size: 13px;
             font-weight: 600;
@@ -518,18 +447,17 @@
             background: #bbf7d0;
         }
 
-        /* ================= EMPTY STATE ================= */
-
+        /*--- EMPTY STATE ---*/
         .topic-empty-state {
             display: none;
             text-align: center;
-            padding: 45px 20px;
+            padding: 25px 20px;
             color: #64748b;
         }
 
         .topic-empty-state i {
             font-size: 40px;
-            color: #cbd5e1;
+            color: #1761bb;
             margin-bottom: 15px;
         }
 
@@ -725,11 +653,9 @@
                 </div>
 
 
-
-
-
                 <!-- Topic cards generated using JavaScript -->
                 <div class="topic-cards-grid" id="topicCardsContainer"></div>
+
 
                 <!-- Empty state -->
                 <div class="topic-empty-state" id="topicEmptyState">
@@ -795,40 +721,24 @@
             {
                 id: 1,
                 title: "Introduction to Healthcare Data Management",
-                description:
-                    "Understand the basics of healthcare data, its importance, and how healthcare information is managed.",
-                
             },
             {
                 id: 2,
-                title: "Healthcare Information Systems",
-                description:
-                    "Learn about healthcare information systems and their role in managing patient and organizational information.",
-                
+                title: "Healthcare Data Privacy and Security",
             },
             {
                 id: 3,
-                title: "Electronic Health Records",
-                description:
-                    "Explore electronic health records and how digital patient information is stored and maintained.",
-                
+                title: "Healthcare Data Systems",  
             },
             {
                 id: 4,
-                title: "Medical Data Collection",
-                description:
-                    "Learn the basic methods used to collect, organize, and record healthcare data.",
-                
+                title: "Introduction To Data Analysis In Healthcare",  
             },
             {
                 id: 5,
-                title: "Healthcare Data Quality",
-                description:
-                    "Understand accuracy, completeness, consistency, and reliability in healthcare data.",
-                
+                title: "Challenges And Future Trends In Healthcare Data",
             }
         ];
-
 
 
         /*--- SAVE TOPIC STATUS ---*/
@@ -965,8 +875,6 @@
 
                     <h3>${topic.title}</h3>
 
-                    <p class="topic-card-description">${topic.description}</p>
-
                     <div class="topic-card-footer">
 
                         <button type="button" class="${buttonClass}" data-topic-id="${topic.id}">
@@ -1021,16 +929,6 @@
         displayTopics();
 
 </script>
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -1092,14 +990,6 @@ localStorage.removeItem("loggedUserName");
 }
 
 </script>
-
-
-
-
-
-
-
-
 
 
 </body>
