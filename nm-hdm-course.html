@@ -391,6 +391,59 @@
         }
     }
 
+
+
+
+
+
+    /*-- Mobile sidebar --*/
+    @media (max-width: 767px) {
+
+        #sidebar {
+            position: fixed;
+            top: 150px;
+            left: 0;
+            width: 260px;
+            max-width: 80%;
+            height: 100vh;
+            height: 100dvh;
+
+            transform: translateX(-100%);
+            transition: transform 0.3s ease;
+
+            z-index: 1100;
+            overflow-y: auto;
+        }
+
+        /*-- Open sidebar --*/
+        #sidebar.open {
+            transform: translateX(0);
+        }
+
+        /*-- Background overlay --*/
+        #sidebarOverlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+            z-index: 1090;
+        }
+
+        #sidebarOverlay.active {
+            display: block;
+        }
+
+        /*-- Menu button --*/
+        #menuToggle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 1200;
+            cursor: pointer;
+        }
+    }
+
     </style>
 
 
@@ -731,6 +784,26 @@ topicFilter.addEventListener("change", displayPDFMaterials);
 loadTopicFilters();
 updatePDFSummary();
 displayPDFMaterials();
+
+</script>
+
+
+
+<!-- MOBILE SIDEBAR TOGGLE -->
+<script>    
+
+const topicSidebar = document.getElementById("sidebar");
+const topicMenuBtn = document.getElementById("menuToggle");
+
+if (topicSidebar && topicMenuBtn) {
+
+    topicMenuBtn.addEventListener("click", function () {
+
+        topicSidebar.classList.toggle("open");
+
+    });
+
+}
 
 </script>
 

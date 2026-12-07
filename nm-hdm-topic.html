@@ -107,7 +107,7 @@
     .topic-main {
       flex: 1;
       min-width: 0;
-      padding: 40px;
+      padding: 35px;
     }
 
     /*--- WELCOME SECTION ---*/
@@ -462,6 +462,431 @@
       margin-bottom: 8px;
     }
 
+
+    /*-- TABLET PORTRAIT / 768px - 1023px --*/
+    @media screen and (min-width: 768px) and (max-width: 1023px) {
+
+        .topic-main {
+            padding: 25px;
+        }
+
+        .topic-welcome {
+            padding: 24px;
+            gap: 15px;
+        }
+
+        .topic-welcome h1 {
+            font-size: 25px;
+        }
+
+        .topic-welcome p {
+            font-size: 14px;
+        }
+
+        .topic-welcome-icon {
+            width: 60px;
+            height: 60px;
+            font-size: 28px;
+        }
+
+        .topic-summary-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 15px;
+        }
+
+        .topic-summary-card {
+            padding: 18px;
+        }
+
+        .topic-progress-section,
+        .topic-list-section {
+            padding: 20px;
+        }
+
+        .topic-list-header {
+            align-items: flex-start;
+        }
+
+        .topic-controls {
+            width: 100%;
+        }
+
+        .topic-search {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .topic-search input {
+            width: 100%;
+        }
+
+        .topic-filter {
+            min-width: 150px;
+        }
+
+        .topic-cards-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 15px;
+        }
+
+        .topic-card {
+            padding: 18px;
+        }
+
+    }
+
+
+
+
+    /*-- MOBILE LANDSCAPE / LARGE MOBILE / 576px - 767px --*/
+    @media screen and (min-width: 576px) and (max-width: 767px) {
+
+        .topic-main {
+            padding: 20px;
+        }
+
+        .topic-welcome {
+            padding: 22px;
+        }
+
+        .topic-welcome h1 {
+            font-size: 23px;
+        }
+
+        .topic-welcome p {
+            font-size: 14px;
+        }
+
+        .topic-welcome-icon {
+            width: 55px;
+            height: 55px;
+            font-size: 25px;
+        }
+
+        .topic-summary-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .topic-summary-card {
+            padding: 16px;
+            gap: 12px;
+        }
+
+        .topic-summary-icon {
+            width: 43px;
+            height: 43px;
+            font-size: 19px;
+        }
+
+        .topic-summary-card h3 {
+            font-size: 14px;
+        }
+
+        .topic-summary-card h2 {
+            font-size: 23px;
+        }
+
+        .topic-progress-section,
+        .topic-list-section {
+            padding: 18px;
+        }
+
+        .topic-list-header {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .topic-controls {
+            width: 100%;
+        }
+
+        .topic-search {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .topic-search input {
+            width: 100%;
+        }
+
+        .topic-filter {
+            width: 150px;
+        }
+
+        .topic-cards-grid {
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+    }
+
+
+    /*-- MOBILE / 320px - 575px --*/
+    @media screen and (max-width: 575px) {
+
+        .topic-main {
+            padding: 15px;
+            width: 100%;
+        }
+
+        .topic-welcome {
+            padding: 20px 16px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            gap: 10px;
+        }
+
+        .topic-welcome h1 {
+            font-size: 20px;
+            line-height: 1.4;
+            margin-bottom: 8px;
+        }
+
+        .topic-welcome p {
+            font-size: 13px;
+            line-height: 1.6;
+            letter-spacing: 0;
+        }
+
+        .topic-welcome-icon {
+            width: 45px;
+            height: 45px;
+            border-radius: 12px;
+            font-size: 21px;
+        }
+
+        .topic-summary-grid {
+            grid-template-columns: 1fr;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .topic-summary-card {
+            padding: 17px;
+            gap: 15px;
+            border-radius: 12px;
+        }
+
+        .topic-summary-icon {
+            width: 45px;
+            height: 45px;
+            font-size: 20px;
+        }
+
+        .topic-summary-card h3 {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .topic-summary-card h2 {
+            font-size: 23px;
+        }
+
+        .topic-progress-section {
+            padding: 18px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+        }
+
+        .topic-progress-header {
+            align-items: flex-start;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .topic-progress-header h3 {
+            font-size: 16px;
+        }
+
+        .topic-progress-header span {
+            font-size: 14px;
+        }
+
+        .topic-progress-description {
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .topic-list-section {
+            padding: 18px 14px;
+            border-radius: 12px;
+        }
+
+        .topic-list-header {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 18px;
+            margin-bottom: 20px;
+        }
+
+        .topic-list-title h2 {
+            font-size: 17px;
+        }
+
+        .topic-list-title p {
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        .topic-controls {
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            width: 100%;
+            gap: 12px;
+        }
+
+        .topic-search {
+            width: 100%;
+        }
+
+        .topic-search input {
+            width: 100%;
+            min-width: 0;
+            box-sizing: border-box;
+            padding: 12px 12px 12px 38px;
+            font-size: 13px;
+        }
+
+        .topic-filter {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px;
+            font-size: 13px;
+        }
+
+        .topic-cards-grid {
+            grid-template-columns: 1fr;
+            gap: 14px;
+        }
+
+        .topic-card {
+            padding: 17px;
+            border-radius: 12px;
+        } 
+
+        .topic-card h3 {
+            font-size: 15px;
+        }
+
+        .topic-number {
+            width: 38px;
+            height: 38px;
+            font-size: 14px;
+        }
+
+        .topic-status {
+            padding: 6px 9px;
+            font-size: 11px;
+        }
+
+        .topic-card-footer {
+            gap: 10px;
+            padding-top: 14px;
+        }
+
+        .topic-complete-btn {
+            padding: 9px 12px;
+            font-size: 12px;
+        }
+
+        .topic-empty-state {
+            padding: 25px 10px;
+        }
+
+    } 
+
+
+    /*-- EXTRA SMALL MOBILE / 320px - 359px --*/
+    @media screen and (max-width: 359px) {
+
+        .topic-main {
+            padding: 12px;
+        }
+
+        .topic-welcome {
+            padding: 16px 12px;
+        }
+
+        .topic-welcome h1 {
+            font-size: 18px;
+        }
+
+        .topic-welcome p {
+            font-size: 12px;
+        }
+
+        .topic-welcome-icon {
+            width: 38px;
+            height: 38px;
+            font-size: 18px;
+        }
+
+        .topic-list-section {
+            padding: 15px 11px;
+        }
+
+        .topic-card {
+            padding: 14px;
+        }
+
+        .topic-card-footer {
+            align-items: flex-start;
+        }
+
+    }
+
+
+
+    /*-- Mobile sidebar --*/
+    @media (max-width: 767px) {
+
+        #sidebar {
+            position: fixed;
+            top: 150px;
+            left: 0;
+            width: 260px;
+            max-width: 80%;
+            height: 100vh;
+            height: 100dvh;
+
+            transform: translateX(-100%);
+            transition: transform 0.3s ease;
+
+            z-index: 1100;
+            overflow-y: auto;
+        }
+
+        /*-- Open sidebar --*/
+        #sidebar.open {
+            transform: translateX(0);
+        }
+
+        /*-- Background overlay --*/
+        #sidebarOverlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+            z-index: 1090;
+        }
+
+        #sidebarOverlay.active {
+            display: block;
+        }
+
+        /*-- Menu button --*/
+        #menuToggle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 1200;
+            cursor: pointer;
+        }
+    }
+
     </style>
 
 
@@ -531,6 +956,7 @@
 
         </aside>
 
+        <div id="sidebarOverlay"></div>
 
         <!-- MAIN CONTENT -->
         <main class="topic-main">
@@ -916,7 +1342,6 @@
         /*--- SEARCH TOPICS ---*/
         document.getElementById("topicSearch").addEventListener("input", displayTopics);
 
-
         /*--- FILTER TOPICS ---*/
         document.getElementById("topicStatusFilter").addEventListener("change", displayTopics);
 
@@ -925,7 +1350,6 @@
         displayTopics();
 
 </script>
-
 
 
 
@@ -952,6 +1376,24 @@
 
 </script>
 
+
+<!-- MOBILE SIDEBAR TOGGLE -->
+<script>    
+
+const topicSidebar = document.getElementById("sidebar");
+const topicMenuBtn = document.getElementById("menuToggle");
+
+if (topicSidebar && topicMenuBtn) {
+
+    topicMenuBtn.addEventListener("click", function () {
+
+        topicSidebar.classList.toggle("open");
+
+    });
+
+}
+
+</script>
 
 
 <!-- Header Profile Id / Main page Name -->

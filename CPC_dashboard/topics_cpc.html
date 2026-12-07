@@ -1,51 +1,352 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      3470 HealthCare & Medical Coding Training Institute | Dashboard - CPC-Topics
-    </title>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3470 HealthCare & Medical Coding Training Institute | Dashboard - CPC-Topics</title>
 
-    <!-- Favicon -->
-    <link rel="icon" href="../picture/Logo3470-health3 (2).jpg" type="image/x-icon">
+  <!-- Favicon -->
+  <link rel="icon" href="../picture/Logo3470-health3 (2).jpg" type="image/x-icon">
 
-    <style>
+  <!-- Css - Styles -->
+  <link rel="stylesheet" href="../styles.css" />
 
-      body {
-        background: linear-gradient(120deg, #87aca3, #9cdbd2);
-      }
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
 
-      #username{
-        font-size:18px;
-        margin-top:2px;
-        color: rgb(8, 128, 175);
-      }
+  <style>
+
+    body {
+      background: linear-gradient(120deg, #87aca3, #9cdbd2);
+    }
+
+    #username {
+      font-size:18px;
+      margin-top:2px;
+      color: rgb(8, 128, 175);
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================
+   CPC TOPIC MAIN CONTENT
+===================================== */
+
+/*-- PAGE HEADING --*/
+.cpc-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 28px 30px;
+  margin-bottom: 25px;
+  background: linear-gradient(120deg, #064e3b, #087f5b);
+  border-radius: 14px;
+  color: white;
+}
+
+.cpc-breadcrumb {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 13px;
+    color: #c7f9e5;
+}
+
+.cpc-page-heading h1 {
+  font-size: 28px;
+  margin: 0;
+  font-weight: 700;
+  color: #e7c60c;
+  text-align:justify;
+  margin-bottom: 5px;
+}
+
+.cpc-page-heading p {
+  margin: 0;
+  font-size: 16px;
+  color: #e0f2eb;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+}
+
+.cpc-heading-icon {
+  width: 65px;
+  height: 65px;
+  min-width: 65px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.15);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+
+/*--- MODULE SECTION ---*/
+.cpc-module-section {
+  padding: 25px;
+  background: #d3e8fc;
+  border-radius: 14px;
+  border: 1px solid #e5eaf1;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.cpc-section-heading {
+  margin-bottom: 20px;
+}
+
+.cpc-section-heading h2 {
+  margin: 0 0 8px;
+  color: #1b4a79;
+  font-size: 22px;
+}
+
+.cpc-section-heading h2::after {
+  display: none;
+}
+
+.cpc-section-heading p {
+  margin: 0;
+  color: #be8e08;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+/*--- SEARCH ---*/
+.cpc-search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 400px;
+    padding: 12px 15px;
+    margin-bottom: 25px;
+    border: 1px solid #dbe3ec;
+    border-radius: 9px;
+    background: #f8fafc;
+    color: #64748b;
+}
+
+
+.cpc-search-box i {
+    color: #0762e2;
+}
+
+
+.cpc-search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: #334155;
+}
+
+
+
+
+
+
+/* MODULE GRID */
+
+.cpc-module-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.cpc-module-card {
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #ffffff;
+    transition: 0.3s ease;
+}
+
+.cpc-module-card:hover {
+    transform: translateY(-4px);
+    border-color: #0b8b64;
+    box-shadow: 0 8px 22px rgba(15, 75, 55, 0.10);
+}
+
+.cpc-module-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.cpc-module-number {
+    padding: 7px 12px;
+    background: #e7f6ef;
+    color: #087f5b;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 7px;
+}
+
+.cpc-module-top i {
+    font-size: 23px;
+    color: #0b8b64;
+}
+
+.cpc-module-card h3 {
+    min-height: 44px;
+    margin: 0 0 10px;
+    color: #17324d;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.cpc-module-card p {
+    min-height: 42px;
+    margin: 0 0 18px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.cpc-view-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 15px;
+    background: #087f5b;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.cpc-view-btn:hover {
+    background: #065f46;
+}
+
+.cpc-no-results {
+    padding: 25px;
+    text-align: center;
+    color: #64748b;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1024px) {
+
+    .cpc-module-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .Topic-content {
+        padding: 18px 14px;
+    }
+
+    .cpc-page-heading {
+        padding: 22px 18px;
+    }
+
+    .cpc-page-heading h1 {
+        font-size: 22px;
+    }
+
+    .cpc-page-heading p {
+        font-size: 13px;
+    }
+
+    .cpc-heading-icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        font-size: 22px;
+    }
+
+    .cpc-summary-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .cpc-summary-card {
+        padding: 16px;
+    }
+
+    .cpc-module-section {
+        padding: 18px 14px;
+    }
+
+    .cpc-module-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .cpc-module-card h3,
+    .cpc-module-card p {
+        min-height: auto;
+    }
+
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .Topic-content {
+        padding: 22px;
+    }
+
+    .cpc-summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
       
-    </style>
+  </style>
 
-    <!-- Css - Styles -->
-    <link rel="stylesheet" href="../styles.css" />
+</head>
+<body class="dashboard-page no-right-click-3470">
 
-    <!-- Font Awesome CDN -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-  </head>
-
-  <body class="dashboard-page no-right-click-3470">
     <!-- top-header -->
     <header class="header-top-dash">
       <div class="left-section-dash">
-        <button type="submit" class="menu-toggle-dash" id="menuToggle">
-          ☰
-        </button>
-        <img
-          src="../picture/Logo3470-health3 (2).jpg"
-          alt="Logo"
-          class="logo-dash"
-        />
+        <button type="submit" class="menu-toggle-dash" id="menuToggle">☰</button>
+        <img src="../picture/Logo3470-health3 (2).jpg" alt="Logo" class="logo-dash"/>
       </div>
 
       <!-- Add title here -->
@@ -55,8 +356,7 @@
         <!-- <input type="text" placeholder="Search..." class="search-bar" /> -->
 
         <div class="profile-dropdown">
-          <button id="profileBtn">
-            <i class="fa-solid fa-user-gear"></i>
+          <button id="profileBtn"><i class="fa-solid fa-user-gear"></i>
             <span id="username"></span>
           </button>
 
@@ -106,7 +406,6 @@
       </ul>
     </li>
 
-
           <li><a href="tests_quiz_cpc.html"><i class="fa-solid fa-pen-to-square"></i> Test Assignments</a></li>
           <li><a href="mock_test_cpc.html"><i class="fa-solid fa-book-open"></i> Mock Test</a></li>
           <li><a href="test_score_cpc.html"><i class="fa-solid fa-chart-line"></i> Score %</a></li>
@@ -114,7 +413,7 @@
         </ul>
       </aside>
 
-       <main class="Topic-content">
+       <!-- <main class="Topic-content">
         <h1>CPC - Course Topics</h1>
           <ul class="topic-list">
            <li><a href="#"><span class="module-label">Module 1:</span> <span class="topic-title">Introduction to CPC</span></a></li>
@@ -138,7 +437,284 @@
            <li><a href="#"><span class="module-label">Module 19:</span> <span class="topic-title">Revision</span></a></li>
            <li><a href="#"><span class="module-label">Module 20:</span> <span class="topic-title">Repeated Questions</span></a></li>
           </ul>
-       </main>
+       </main> -->
+
+
+
+
+
+
+
+
+
+        <main class="Topic-content">
+
+          <!-- Page Heading -->
+          <section class="cpc-page-heading">
+
+            <div>
+              <span class="cpc-breadcrumb">Dashboard / Topics</span>
+              <h1>CPC Course Topics</h1>
+              <p>Explore your CPC course modules and improve your medical coding knowledge.</p>
+            </div>
+
+            <div class="cpc-heading-icon"><i class="fa-solid fa-book-open"></i></div>
+
+          </section>
+
+    
+
+
+
+
+
+
+    <!-- Module Section -->
+    <section class="cpc-module-section">
+
+        <div class="cpc-section-heading">
+            <div>
+                <h2>Course Modules</h2>
+                <p>Choose a module to explore the topics.</p>
+            </div>
+        </div>
+
+        <!-- Search -->
+        <div class="cpc-search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+                type="text"
+                id="cpcModuleSearch"
+                placeholder="Search course modules..."
+            >
+        </div>
+
+        <!-- Module Cards -->
+        <div class="cpc-module-grid" id="cpcModuleGrid">
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">01</span>
+                    <i class="fa-solid fa-book-medical"></i>
+                </div>
+                <h3>Introduction to CPC</h3>
+                <p>Learn the fundamentals and overview of CPC coding.</p>
+                <a href="/CPC_dashboard/course_materials_cpc.html?module=2" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">02</span>
+                    <i class="fa-solid fa-file-medical"></i>
+                </div>
+                <h3>Introduction to CPT (Part 1 & Part 2)</h3>
+                <p>Understand CPT coding structure and guidelines.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">03</span>
+                    <i class="fa-solid fa-stethoscope"></i>
+                </div>
+                <h3>0 Series</h3>
+                <p>Explore the 0 Series coding topics.</p>
+                <a href="cpc-module-details.html?module=2" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">04</span>
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                <h3>4 Series</h3>
+                <p>Study the 4 Series coding topics.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">05</span>
+                    <i class="fa-solid fa-user-doctor"></i>
+                </div>
+                <h3>5 Series</h3>
+                <p>Study the 5 Series coding topics.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">06</span>
+                    <i class="fa-solid fa-hospital"></i>
+                </div>
+                <h3>6 Series</h3>
+                <p>Explore the 6 Series coding topics.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">07</span>
+                    <i class="fa-solid fa-notes-medical"></i>
+                </div>
+                <h3>7 Series</h3>
+                <p>Explore the 7 Series coding topics.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">08</span>
+                    <i class="fa-solid fa-clipboard-list"></i>
+                </div>
+                <h3>8 Series</h3>
+                <p>Explore the 8 Series coding topics.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">09</span>
+                    <i class="fa-solid fa-book"></i>
+                </div>
+                <h3>9 Series</h3>
+                <p>Explore the 9 Series coding topics.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">10</span>
+                    <i class="fa-solid fa-file-lines"></i>
+                </div>
+                <h3>1 Series</h3>
+                <p>Explore the 1 Series coding topics.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">11</span>
+                    <i class="fa-solid fa-file-circle-check"></i>
+                </div>
+                <h3>2 Series</h3>
+                <p>Explore the 2 Series coding topics.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">12</span>
+                    <i class="fa-solid fa-folder-open"></i>
+                </div>
+                <h3>3 Series</h3>
+                <p>Explore the 3 Series coding topics.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">13</span>
+                    <i class="fa-solid fa-list-check"></i>
+                </div>
+                <h3>99 Series</h3>
+                <p>Explore the 99 Series coding topics.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">14</span>
+                    <i class="fa-solid fa-pen-to-square"></i>
+                </div>
+                <h3>Modifiers</h3>
+                <p>Understand modifier usage and coding rules.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">15</span>
+                    <i class="fa-solid fa-file-medical"></i>
+                </div>
+                <h3>ICD</h3>
+                <p>Learn ICD coding concepts and guidelines.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">16</span>
+                    <i class="fa-solid fa-notes-medical"></i>
+                </div>
+                <h3>HCPCS</h3>
+                <p>Study HCPCS coding and classification.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">17</span>
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <h3>Coding Case Studies</h3>
+                <p>Practice coding through case studies.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">18</span>
+                    <i class="fa-solid fa-clipboard-question"></i>
+                </div>
+                <h3>Mock Tests</h3>
+                <p>Test your CPC knowledge with practice tests.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">19</span>
+                    <i class="fa-solid fa-rotate"></i>
+                </div>
+                <h3>Revision</h3>
+                <p>Revise important coding concepts and topics.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="cpc-module-card">
+                <div class="cpc-module-top">
+                    <span class="cpc-module-number">20</span>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <h3>Repeated Questions</h3>
+                <p>Review important repeated questions.</p>
+                <a href="#" class="cpc-view-btn">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+        </div>
+
+        <p class="cpc-no-results" id="cpcNoResults" style="display:none;">
+            No matching modules found.
+        </p>
+
+    </section>
+
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     </div>
 
     <!-- Javascript -->
@@ -169,13 +745,13 @@
 <script>
 
  (function() {
-    // Only apply if body has this class
+    /*--- Only apply if body has this class ---*/
     if (document.body.classList.contains('no-right-click-3470')) {
 
-        // Disable right-click
+        /*--- Disable right-click ---*/
         document.addEventListener('contextmenu', e => e.preventDefault());
 
-        // Disable specific keyboard shortcuts (Ctrl+S, Ctrl+P, Ctrl+U)
+        /*--- Disable specific keyboard shortcuts (Ctrl+S, Ctrl+P, Ctrl+U) ---*/
         document.addEventListener('keydown', function(e) {
             if (e.ctrlKey) {
                 const forbiddenKeys = ['s', 'p', 'u']; // s=Save, p=Print, u=View Source
@@ -204,5 +780,53 @@ function logout(){
 }
 </script>
 
-  </body>
+
+
+
+
+
+
+
+
+
+<script>
+
+const cpcSearch = document.getElementById("cpcModuleSearch");
+const cpcCards = document.querySelectorAll(".cpc-module-card");
+const cpcNoResults = document.getElementById("cpcNoResults");
+
+if (cpcSearch) {
+    cpcSearch.addEventListener("input", function () {
+
+        const searchValue = this.value.toLowerCase().trim();
+        let visibleCount = 0;
+
+        cpcCards.forEach(function (card) {
+
+            const moduleName = card.querySelector("h3").textContent.toLowerCase();
+
+            if (moduleName.includes(searchValue)) {
+                card.style.display = "";
+                visibleCount++;
+            } else {
+                card.style.display = "none";
+            }
+
+        });
+
+        cpcNoResults.style.display =
+            visibleCount === 0 ? "block" : "none";
+
+    });
+}
+
+</script>
+
+
+
+
+
+
+
+</body>
 </html>
