@@ -1,32 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      3470 HealthCare & Medical Coding Training Institute | Dashboard - CPC Test Assignments
-    </title>
+    <title>3470 HealthCare & Medical Coding Training Institute | Dashboard - CPC Test Assignments</title>
 
     <!-- Favicon -->
     <link rel="icon" href="../picture/Logo3470-health3 (2).jpg" type="image/x-icon">
 
+    <!-- Css - Styles -->
+    <link rel="stylesheet" href="../styles.css" />
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
     <style>
 
-      body {
-        background: linear-gradient(120deg, #87aca3, #9cdbd2);
- 
-      }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-      #username {
-        font-size:18px;
-        margin-top:2px;
-        color: rgb(8, 128, 175);
-      }
+    body {
+      background: linear-gradient(120deg, #87aca3, #9cdbd2);
+    }
+
+    #username {
+      font-size:18px;
+      margin-top:2px;
+      color: rgb(8, 128, 175);
+    }
 
 
       /*--- Enter the test score ---*/
 
-      .cpc-test-assignment-card .score-box {
+      /* .cpc-test-assignment-card .score-box {
         display:flex;
         gap:10px;
         margin-top:10px;
@@ -70,518 +79,661 @@
         font-weight:600;
         color:#1b5e20;
         display:inline-block;
-      }
+      } */
+    
       
-    </style>
 
-    <!-- Css - Styles -->
-    <link rel="stylesheet" href="../styles.css" />
 
-    <!-- Font Awesome CDN -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-  </head>
 
-  <body class="dashboard-page no-right-click-3470">
-    <!-- top-header -->
-    <header class="header-top-dash">
-      <div class="left-section-dash">
-        <button type="submit" class="menu-toggle-dash" id="menuToggle">
-          ☰
-        </button>
-        <img
-          src="../picture/Logo3470-health3 (2).jpg"
-          alt="Logo"
-          class="logo-dash"
-        />
-      </div>
 
-      <!-- Add title here -->
-      <h2 class="portal-title">Student Study Portal</h2>
 
-      <div class="right-section-dash">
-        <!-- <input type="text" placeholder="Search..." class="search-bar" /> -->
+/* =========================================
+    CPC TEST ASSIGNMENTS - MAIN CONTENT
+========================================= */
 
-        <div class="profile-dropdown">
-          <button id="profileBtn">
-            <i class="fa-solid fa-user-gear"></i>
-            <span id="username"></span>
-          </button>
+.cpc-test-assignments {
+  flex: 1;
+  padding: 40px;
+}
 
-          <div class="dropdown-menu" id="profileMenu">
-            <a href="#"><i class="fas fa-cog"></i>Account Settings</a>
-            <a href="#"><i class="fas fa-user"></i>Profile</a>
-            <a href="../login.html" onclick="logout()"><i class="fas fa-sign-out-alt"></i>Logout</a>
-          </div>
+/*--- Page Header ---*/
+.cpc-assignment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 28px 30px;
+  margin-bottom: 25px;
+  background: linear-gradient(120deg, #064e3b, #087f5b);
+  border-radius: 14px;
+  color: white;  
+  flex-wrap: wrap;
+}
+
+.TestAssignment-breadcrumb {
+  display: block;
+  margin-bottom: 12px;
+  color: #c7f9e5;
+  font-size: 13px;
+}
+
+.cpc-assignment-header h1 {
+  font-size: 28px;
+  margin: 0;
+  font-weight: 700;
+  color: #e7c60c;
+  text-align:justify;
+  margin-bottom: 5px;
+}
+
+.cpc-assignment-header p {
+  margin: 0;
+  font-size: 16px;
+  color: #e0f2eb;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+}
+
+.cpc-assignment-label {
+  background: #e0ecff;
+  color: #2458a6;
+  padding: 10px 17px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cpc-assignment-label i {
+  margin-right: 8px;
+}
+
+/*--- Assignment Grid ---*/
+.cpc-test-links-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+/*--- Assignment Card ---*/
+.cpc-test-assignment-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  padding: 22px;
+  min-width: 0;
+  box-shadow: 0 4px 13px rgba(15, 23, 42, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.cpc-test-assignment-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 22px rgba(15, 23, 42, 0.10);
+  border: 1px solid #7f0f96;
+}
+
+/*--- Card Title ---*/
+.cpc-test-assignment-card h3 {
+  color: #173b70;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 0 0 17px;
+}
+
+/*--- Start Test Button ---*/
+.cpc-test-assignment-card > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 35px;
+  box-sizing: border-box;
+  background: #2458a6;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: 0.3s;
+  letter-spacing: 0.5px;
+}
+
+.cpc-test-assignment-card > a::before {
+  content: "\f144";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  margin-right: 8px;
+}
+
+.cpc-test-assignment-card > a:hover {
+  background: #173b70;
+}
+
+/*--- Score Entry ---*/
+.cpc-test-assignment-card .score-box {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #c8dbf8;
+}
+
+.cpc-test-assignment-card .score-input {
+  width: 100%;
+  height: 35px;
+  box-sizing: border-box;
+  padding: 0 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 14px;
+  outline: none;
+}
+
+.cpc-test-assignment-card .score-input:focus {
+  border-color: #0aa06e;
+  box-shadow: 0 0 0 3px rgba(10, 160, 110, 0.12);
+}
+
+/*--- Save Button ---*/
+.cpc-test-assignment-card .save-btn {
+  width: 100%;
+  min-height: 35px;
+  padding: 10px;
+  background: #eaf2ff;
+  color: #2458a6;
+  border: 1px solid #c9dcff;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cpc-test-assignment-card .save-btn:hover {
+  background: #2458a6;
+  color: #ffffff;
+}
+
+/*--- Saved Score ---*/
+.cpc-test-assignment-card .score-box p {
+  display: none;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 12px;
+  background: #e8f5e9;
+  border: 1px solid #c8e6c9;
+  border-left: 4px solid #2e7d32;
+  border-radius: 7px;
+  color: #1b5e20;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cpc-test-assignment-card .score-box p:not(:empty) {
+  display: block;
+}
+
+
+/*--- Tablet ---*/
+@media (max-width: 1100px) {
+
+    .cpc-test-links-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cpc-test-assignments {
+        padding: 28px;
+    }
+}
+
+
+/*--- Mobile ---*/
+@media (max-width: 650px) {
+
+    .cpc-test-assignments {
+        padding: 20px 14px;
+    }
+
+    .cpc-assignment-header {
+        align-items: flex-start;
+    }
+
+    .cpc-assignment-header h1 {
+        font-size: 23px;
+    }
+
+    .cpc-test-links-container {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .cpc-test-assignment-card {
+        padding: 19px;
+    }
+
+    .cpc-test-assignment-card h3 {
+        min-height: auto;
+    }
+}
+
+
+</style>
+
+    
+</head>
+<body class="dashboard-page no-right-click-3470">
+
+        <!-- top-header -->
+        <header class="header-top-dash">
+
+            <div class="left-section-dash">
+                <button type="submit" class="menu-toggle-dash" id="menuToggle">☰</button>
+                <img src="../picture/Logo3470-health3 (2).jpg" alt="Logo" class="logo-dash"/>
+            </div>
+
+            <!-- Add title here -->
+            <h2 class="portal-title">Student Study Portal</h2>
+
+                <div class="right-section-dash">
+
+                    <div class="profile-dropdown">
+                        <button id="profileBtn"><i class="fa-solid fa-user-gear"></i>
+                            <span id="username"></span>
+                        </button>
+
+                        <div class="dropdown-menu" id="profileMenu">
+                            <a href="#"><i class="fas fa-cog"></i>Account Settings</a>
+                            <a href="#"><i class="fas fa-user"></i>Profile</a>
+                            <a href="../login.html" onclick="logout()"><i class="fas fa-sign-out-alt"></i>Logout</a>
+                        </div>
+                    </div>
+
+                </div>
+
+        </header>
+
+
+        <!-- Dashboard Sidebar -->
+        <div class="dashboard">
+
+            <aside class="sidebar" id="sidebar">
+                <ul>
+                    <li><a href="dashboard_cpc.html"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
+
+                    <!-- Dropdown Topic -->
+                    <li class="dash-Topic-dropdown">
+                        <a class="Topic-dropdown-btn"><i class="fa-solid fa-layer-group"></i> Topics 
+                            <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
+                        </a>
+
+                        <ul class="Topic-dropdown-content">
+                            <li><a href="topics_cpc.html">CPC Topic</a></li>
+                        </ul>
+                    </li>
+
+
+                    <!-- Dropdown Course Materials -->
+                    <li class="dash-Topic-dropdown">
+                        <a class="Topic-dropdown-btn"><i class="fa-solid fa-folder-open"></i> Course Materials 
+                            <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
+                        </a>
+
+                        <ul class="Topic-dropdown-content">
+                            <li><a href="course_materials_cpc.html">CPC Course</a></li>
+                        </ul>
+                    </li>
+
+
+                    <!-- Dropdown Course Videos -->
+                    <li class="dash-Topic-dropdown">
+                        <a class="Topic-dropdown-btn"><i class="fa-solid fa-video"></i> Course Videos 
+                            <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
+                        </a>
+
+                        <ul class="Topic-dropdown-content">
+                            <li><a href="course_video_cpc.html">CPC videos</a></li>
+                        </ul>
+                    </li>
+
+
+                    <li><a href="tests_quiz_cpc.html"><i class="fa-solid fa-pen-to-square"></i> Test Assignments</a></li>
+                    <li><a href="mock_test_cpc.html"><i class="fa-solid fa-book-open"></i> Mock Test</a></li>
+                    <li><a href="test_score_cpc.html"><i class="fa-solid fa-chart-line"></i> Score %</a></li>
+                    <li><a href="../login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+                </ul>
+            </aside>
+
+
+            <!-- CPC Test Assignments Main Content -->
+            <main class="cpc-test-assignments">
+
+                <!-- Page Header -->
+                <div class="cpc-assignment-header">
+
+                    <div>
+                        <span class="TestAssignment-breadcrumb">Dashboard / Test Assignment</span>
+                        <h1>CPC Test Assignments</h1>
+                        <p>Practice your CPC course modules and track your test scores.</p>
+                    </div>
+
+                    <div class="cpc-assignment-label"><i class="fa-solid fa-graduation-cap"></i>CPC Training</div>
+
+                </div>
+
+
+                <!-- Assignment Cards -->
+                <div class="cpc-test-links-container">
+
+                    <!-- Introduction to CPC -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>Introduction to CPC</h3>
+                        <a href="https://forms.gle/oAfsPpRNsd8HsrAw5" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="Introduction-to-CPCscore" placeholder="Enter your score"
+                                min="0" max="25">
+                            <button class="save-btn" onclick="saveScore('Introduction-to-CPC',25)">Save Score</button>
+                            <p id="Introduction-to-CPCresult"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 0 Series -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>0 Series</h3>
+                        <a href="https://forms.gle/xiicE8tQWykAXpmS9" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="0-Seriesscore" placeholder="Enter your score"
+                                min="0" max="55">
+                            <button class="save-btn" onclick="saveScore('0-Series',55)">Save Score</button>
+                            <p id="0-Seriesresult"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 1 Series -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>1 Series</h3>
+                        <a href="https://forms.gle/PrpZK3WNsZ4v38veA" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="1-Seriesscore" placeholder="Enter your score"
+                                min="0" max="55">
+                            <button class="save-btn" onclick="saveScore('1-Series',55)">Save Score</button>
+                            <p id="1-Seriesresult"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 2 Series -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>2 Series</h3>
+                        <a href="https://forms.gle/W4U3QzFozQRdx3vc9" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="2-Seriesscore" placeholder="Enter your score"
+                                min="0" max="55">
+                            <button class="save-btn" onclick="saveScore('2-Series',55)">Save Score</button>
+                            <p id="2-Seriesresult"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 3 Series Part - 1 -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>3 Series Part - 1</h3>
+                        <a href="https://forms.gle/YbQ894nc5RbQAJb66" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="3-Series-Part-1score" placeholder="Enter your score"
+                                min="0" max="55">
+                            <button class="save-btn" onclick="saveScore('3-Series-Part-1',55)">Save Score</button>
+                            <p id="3-Series-Part-1result"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 3 Series Part - 2 -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>3 Series Part - 2</h3>
+                        <a href="https://forms.gle/4JGPF7okYfaqPwZ8A" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="3-Series-Part-2score" placeholder="Enter your score"
+                                min="0" max="55">
+                            <button class="save-btn" onclick="saveScore('3-Series-Part-2',55)">Save Score</button>
+                            <p id="3-Series-Part-2result"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 4 Series -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>4 Series</h3>
+                        <a href="https://forms.gle/jcKRa827w42sf2z29" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="4-Seriesscore" placeholder="Enter your score"
+                                min="0" max="55">
+                            <button class="save-btn" onclick="saveScore('4-Series',55)">Save Score</button>
+                            <p id="4-Seriesresult"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 5 Series Part - 1 -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>5 Series Part - 1</h3>
+                        <a href="https://forms.gle/UmVTiYWPU32Xub2h9" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="5-Series-Part-1score" placeholder="Enter your score"
+                                min="0" max="55">
+                            <button class="save-btn" onclick="saveScore('5-Series-Part-1',55)">Save Score</button>
+                            <p id="5-Series-Part-1result"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 5 Series Part - 2 -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>5 Series Part - 2</h3>
+                        <a href="https://forms.gle/fyGBPFKKyhbAvdqm9" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="5-Series-Part-2score" placeholder="Enter your score"
+                                min="0" max="55">
+                            <button class="save-btn" onclick="saveScore('5-Series-Part-2',55)">Save Score</button>
+                            <p id="5-Series-Part-2result"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 6 Series Part - 1 -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>6 Series Part - 1</h3>
+                        <a href="https://forms.gle/gg7FH3tJhSqS43wM6" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="6-Series-Part-1score" placeholder="Enter your score"
+                                min="0" max="55">
+                            <button class="save-btn" onclick="saveScore('6-Series-Part-1',55)">Save Score</button>
+                            <p id="6-Series-Part-1result"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 6 Series Part - 2 -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>6 Series Part - 2</h3>
+                        <a href="https://forms.gle/JZ8xU8hJ9QBVWHAMA" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="6-Series-Part-2score" placeholder="Enter your score"
+                                min="0" max="55">
+                            <button class="save-btn" onclick="saveScore('6-Series-Part-2',55)">Save Score</button>
+                            <p id="6-Series-Part-2result"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 7 Series -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>7 Series</h3>
+                        <a href="https://forms.gle/6NLZcUBaWZ9TXEL77" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="7-Seriesscore" placeholder="Enter your score"
+                                min="0" max="55">
+                            <button class="save-btn" onclick="saveScore('7-Series',55)">Save Score</button>
+                            <p id="7-Seriesresult"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 8 Series -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>8 Series</h3>
+                        <a href="https://forms.gle/ro1JVRge1XaftAwq5" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="8-Seriesscore" placeholder="Enter your score"
+                                min="0" max="55">
+                            <button class="save-btn" onclick="saveScore('8-Series',55)">Save Score</button>
+                            <p id="8-Seriesresult"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 9 Series -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>9 Series</h3>
+                        <a href="https://forms.gle/aYobsyq7uzsPKk4H7" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="9-Seriesscore" placeholder="Enter your score"
+                                min="0" max="55">
+                            <button class="save-btn" onclick="saveScore('9-Series',55)">Save Score</button>
+                            <p id="9-Seriesresult"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 99 Series -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>99 Series</h3>
+                        <a href="https://forms.gle/KLxsSdMEANkNZsLQ6" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="99-Seriesscore" placeholder="Enter your score"
+                                min="0" max="55">
+                            <button class="save-btn" onclick="saveScore('99-Series',55)">Save Score</button>
+                            <p id="99-Seriesresult"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Revision -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>Revision</h3>
+                        <a href="https://forms.gle/8pMsMeU4eLJzrJf77" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="Revisionscore" placeholder="Enter your score"
+                                min="0" max="124">
+                            <button class="save-btn" onclick="saveScore('Revision',124)">Save Score</button>
+                            <p id="Revisionresult"></p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Repeated Questions -->
+                    <div class="cpc-test-assignment-card">
+
+                        <h3>Repeated Questions</h3>
+                        <a href="https://forms.gle/mqBqvyziBaooiA6x9" target="_blank" rel="noopener noreferrer">Start Test</a>
+
+                        <div class="score-box">
+
+                            <input type="number" class="score-input" id="Repeated-Questionsscore" placeholder="Enter your score"
+                                min="0" max="150">
+                            <button class="save-btn" onclick="saveScore('Repeated-Questions',150)">Save Score</button>
+                            <p id="Repeated-Questionsresult"></p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </main>
+
         </div>
-      </div>
-    </header>
 
-    <!-- Dashboard Sidebar -->
-    <div class="dashboard">
-      <aside class="sidebar" id="sidebar">
-        <ul>
-          <li><a href="dashboard_cpc.html"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
+<!-- Javascript -->
+<script src="../config.js" defer></script>
+<script src="../main.js" defer></script>
 
-          
-          <!-- Dropdown Topic -->
-          <li class="dash-Topic-dropdown">
-            <a class="Topic-dropdown-btn"><i class="fa-solid fa-layer-group"></i> Topics 
-               <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
-            </a>
-            <ul class="Topic-dropdown-content">
-          <li><a href="topics_cpc.html">CPC Topic</a></li>
-      </ul>
-    </li>
 
+<!-- Dashboard  sidebar full - Dropdown  -->
+<script>
 
-          <!-- Dropdown Course Materials -->
-          <li class="dash-Topic-dropdown">
-            <a class="Topic-dropdown-btn"><i class="fa-solid fa-folder-open"></i> Course Materials 
-               <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
-            </a>
-            <ul class="Topic-dropdown-content">
-          <li><a href="course_materials_cpc.html">CPC Course</a></li>
-      </ul>
-    </li>
-
-
-          <!-- Dropdown Course Videos -->
-          <li class="dash-Topic-dropdown">
-            <a class="Topic-dropdown-btn"><i class="fa-solid fa-video"></i> Course Videos 
-               <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
-            </a>
-            <ul class="Topic-dropdown-content">
-          <li><a href="course_video_cpc.html">CPC videos</a></li>
-      </ul>
-    </li>
-
-
-          <li><a href="tests_quiz_cpc.html"><i class="fa-solid fa-pen-to-square"></i> Test Assignments</a></li>
-          <li><a href="mock_test_cpc.html"><i class="fa-solid fa-book-open"></i> Mock Test</a></li>
-          <li><a href="test_score_cpc.html"><i class="fa-solid fa-chart-line"></i> Score %</a></li>
-          <li><a href="../login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
-        </ul>
-      </aside>
-
-
-    <!-- Cpc-Test Assignments -->
-    <main class="cpc-test-assignments">
-      <h1>CPC – Test Assignments</h1>
-
-      <div class="cpc-test-links-container">
-
-        <div class="cpc-test-assignment-card">
-          <h3>Introduction to CPC</h3>
-          <a href="https://forms.gle/oAfsPpRNsd8HsrAw5" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="Introduction-to-CPCscore" placeholder="Enter your score" min="0" max="25">
-            <button class="save-btn" onclick="saveScore('Introduction-to-CPC',25)">
-             Save Score
-            </button>
-            <p id="Introduction-to-CPCresult"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>0 Series</h3> 
-          <a href="https://forms.gle/xiicE8tQWykAXpmS9" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="0-Seriesscore" placeholder="Enter your score" min="0" max="55">
-            <button class="save-btn" onclick="saveScore('0-Series',55)">
-             Save Score
-            </button>
-            <p id="0-Seriesresult"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>1 Series</h3> 
-          <a href="https://forms.gle/PrpZK3WNsZ4v38veA" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="1-Seriesscore" placeholder="Enter your score" min="0" max="55">
-            <button class="save-btn" onclick="saveScore('1-Series',55)">
-             Save Score
-            </button>
-            <p id="1-Seriesresult"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>2 Series</h3> 
-          <a href="https://forms.gle/W4U3QzFozQRdx3vc9" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="2-Seriesscore" placeholder="Enter your score" min="0" max="55">
-            <button class="save-btn" onclick="saveScore('2-Series',55)">
-             Save Score
-            </button>
-            <p id="2-Seriesresult"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>3 Series Part - 1</h3> 
-          <a href="https://forms.gle/YbQ894nc5RbQAJb66" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="3-Series-Part-1score" placeholder="Enter your score" min="0" max="55">
-            <button class="save-btn" onclick="saveScore('3-Series-Part-1',55)">
-             Save Score
-            </button>
-            <p id="3-Series-Part-1result"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>3 Series Part - 2</h3> 
-          <a href="https://forms.gle/4JGPF7okYfaqPwZ8A" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="3-Series-Part-2score" placeholder="Enter your score" min="0" max="55">
-            <button class="save-btn" onclick="saveScore('3-Series-Part-2',55)">
-             Save Score
-            </button>
-            <p id="3-Series-Part-2result"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>4 Series</h3> 
-          <a href="https://forms.gle/jcKRa827w42sf2z29" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="4-Seriesscore" placeholder="Enter your score" min="0" max="55">
-            <button class="save-btn" onclick="saveScore('4-Series',55)">
-             Save Score
-            </button>
-            <p id="4-Seriesresult"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>5 Series Part - 1</h3> 
-          <a href="https://forms.gle/UmVTiYWPU32Xub2h9" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="5-Series-Part-1score" placeholder="Enter your score" min="0" max="55">
-            <button class="save-btn" onclick="saveScore('5-Series-Part-1',55)">
-             Save Score
-            </button>
-            <p id="5-Series-Part-1result"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>5 Series Part - 2</h3> 
-          <a href="https://forms.gle/fyGBPFKKyhbAvdqm9" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="5-Series-Part-2score" placeholder="Enter your score" min="0" max="55">
-            <button class="save-btn" onclick="saveScore('5-Series-Part-2',55)">
-             Save Score
-            </button>
-            <p id="5-Series-Part-2result"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>6 Series Part - 1</h3> 
-          <a href="https://forms.gle/gg7FH3tJhSqS43wM6" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="6-Series-Part-1score" placeholder="Enter your score" min="0" max="55">
-            <button class="save-btn" onclick="saveScore('6-Series-Part-1',55)">
-             Save Score
-            </button>
-            <p id="6-Series-Part-1result"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>6 Series Part - 2</h3> 
-          <a href="https://forms.gle/JZ8xU8hJ9QBVWHAMA" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="6-Series-Part-2score" placeholder="Enter your score" min="0" max="55">
-            <button class="save-btn" onclick="saveScore('6-Series-Part-2',55)">
-             Save Score
-            </button>
-            <p id="6-Series-Part-2result"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>7 Series</h3> 
-          <a href="https://forms.gle/6NLZcUBaWZ9TXEL77" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="7-Seriesscore" placeholder="Enter your score" min="0" max="55">
-            <button class="save-btn" onclick="saveScore('7-Series',55)">
-             Save Score
-            </button>
-            <p id="7-Seriesresult"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>8 Series</h3> 
-          <a href="https://forms.gle/ro1JVRge1XaftAwq5" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="8-Seriesscore" placeholder="Enter your score" min="0" max="55">
-            <button class="save-btn" onclick="saveScore('8-Series',55)">
-             Save Score
-            </button>
-            <p id="8-Seriesresult"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>9 Series</h3> 
-          <a href="https://forms.gle/aYobsyq7uzsPKk4H7" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="9-Seriesscore" placeholder="Enter your score" min="0" max="55">
-            <button class="save-btn" onclick="saveScore('9-Series',55)">
-             Save Score
-            </button>
-            <p id="9-Seriesresult"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>99 Series</h3> 
-          <a href="https://forms.gle/KLxsSdMEANkNZsLQ6" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="99-Seriesscore" placeholder="Enter your score" min="0" max="55">
-            <button class="save-btn" onclick="saveScore('99-Series',55)">
-             Save Score
-            </button>
-            <p id="99-Seriesresult"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>Modifiers</h3> 
-          <a href="https://forms.gle/test3" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="Modifiersscore" placeholder="Enter your score" min="0" max="100">
-            <button class="save-btn" onclick="saveScore('Modifiers',100)">
-             Save Score
-            </button>
-            <p id="Modifiersresult"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>ICD</h3> 
-          <a href="https://forms.gle/test3" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="ICDscore" placeholder="Enter your score" min="0" max="100">
-            <button class="save-btn" onclick="saveScore('ICD',100)">
-             Save Score
-            </button>
-            <p id="ICDresult"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>HCPCS</h3> 
-          <a href="https://forms.gle/test3" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="HCPCSscore" placeholder="Enter your score" min="0" max="100">
-            <button class="save-btn" onclick="saveScore('HCPCS',100)">
-             Save Score
-            </button>
-            <p id="HCPCSresult"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>Coding Case Studies</h3> 
-          <a href="https://forms.gle/test3" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="Coding-Case-Studiesscore" placeholder="Enter your score" min="0" max="100">
-            <button class="save-btn" onclick="saveScore('Coding-Case-Studies',100)">
-             Save Score
-            </button>
-            <p id="Coding-Case-Studiesresult"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>Revision</h3> 
-          <a href="https://forms.gle/8pMsMeU4eLJzrJf77" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="Revisionscore" placeholder="Enter your score" min="0" max="124">
-            <button class="save-btn" onclick="saveScore('Revision',124)">
-             Save Score
-            </button>
-            <p id="Revisionresult"></p>
-          </div>
-        </div>
-
-
-
-        <div class="cpc-test-assignment-card">
-          <h3>Repeated Questions</h3> 
-          <a href="https://forms.gle/mqBqvyziBaooiA6x9" target="_blank">
-             Start Test
-          </a>
-
-          <br><br>
-
-          <div class="score-box">
-            <input type="number" class="score-input" id="Repeated-Questionsscore" placeholder="Enter your score" min="0" max="150">
-            <button class="save-btn" onclick="saveScore('Repeated-Questions',150)">
-             Save Score
-            </button>
-            <p id="Repeated-Questionsresult"></p>
-          </div>
-        </div>
-
-      </div>
-    </main>
-
-    </div>
-
-    <!-- Javascript -->
-    <script src="../config.js" defer></script>
-    <script src="../main.js" defer></script>
-
-
-    <!-- Dashboard  sidebar full - Dropdown  -->
-    <script>
     document.addEventListener("DOMContentLoaded", () => {
 
       const dropdownButtons = document.querySelectorAll(".Topic-dropdown-btn");
@@ -598,7 +750,9 @@
   });
 
 });
+
 </script>
+
 
 <!-- ========= Disable Right-Click on All Page ========== -->
 <script>
@@ -624,25 +778,30 @@
 
 </script>
 
+
 <!-- Header Profile Id  -->
 <script>
+
 const user = localStorage.getItem("loggedUser");
 
 if(user){
   document.getElementById("username").textContent = user;
 }
+
 </script>
 
 <script>
+
 function logout(){
   localStorage.removeItem("loggedUser");
 }
+
 </script>
 
 
-<!-- save scrose - Test Assignmenst -->
 
-<script>
+<!-- save scrose - Test Assignmenst -->
+<!-- <script>
 
 function saveScore(testName,totalMarks){
 
@@ -669,9 +828,85 @@ scoreBox.querySelector(".save-btn").style.display = "none";
 
 }
 
+</script> -->
+
+
+
+
+
+
+
+
+
+<script>
+
+function saveScore(testName, totalMarks) {
+
+    const scoreInput = document.getElementById(testName + "score");
+    const result = document.getElementById(testName + "result");
+    const scoreBox = scoreInput.parentElement;
+    const saveButton = scoreBox.querySelector(".save-btn");
+
+    const score = scoreInput.value;
+
+    if (score === "") {
+        alert("Please enter your score");
+        return;
+    }
+
+    const numericScore = Number(score);
+
+    if (
+        !Number.isInteger(numericScore) ||
+        numericScore < 0 ||
+        numericScore > totalMarks
+    ) {
+        alert("Please enter a valid score between 0 and " + totalMarks);
+        return;
+    }
+
+    // Save score in localStorage
+    localStorage.setItem(testName + "Score", numericScore);
+
+    // Display saved score
+    result.textContent = "Saved Score: " + numericScore + " / " + totalMarks;
+
+    // Hide input and save button
+    scoreInput.style.display = "none";
+    saveButton.style.display = "none";
+}
+
+
+// Restore previously saved scores
+document.addEventListener("DOMContentLoaded", () => {
+
+    document.querySelectorAll(".cpc-test-assignment-card").forEach(card => {
+
+        const scoreInput = card.querySelector(".score-input");
+        const result = card.querySelector(".score-box p");
+        const saveButton = card.querySelector(".save-btn");
+
+        if (!scoreInput || !result || !saveButton) return;
+
+        const testName = scoreInput.id.replace(/score$/, "");
+        const savedScore = localStorage.getItem(testName + "Score");
+
+        if (savedScore !== null) {
+
+            result.textContent = "Saved Score: " + savedScore +
+                " / " + scoreInput.max;
+
+            scoreInput.style.display = "none";
+            saveButton.style.display = "none";
+        }
+
+    });
+
+});
+
 </script>
 
 
-  </body>
+</body>
 </html>
 

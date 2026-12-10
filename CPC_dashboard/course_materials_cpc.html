@@ -1,52 +1,311 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      3470 HealthCare & Medical Coding Training Institute | Dashboard - CPC-Course Materials
-    </title>
+    <title>3470 HealthCare & Medical Coding Training Institute | Dashboard - CPC-Course Materials</title>
 
     <!-- Favicon -->
     <link rel="icon" href="../picture/Logo3470-health3 (2).jpg" type="image/x-icon">
-
-    <style>
-
-      body {
-        background: linear-gradient(120deg, #87aca3, #9cdbd2);
-      }
-
-      #username{
-        font-size:18px;
-        margin-top:2px;
-        color: rgb(8, 128, 175);
-      }
-
-
-    </style>
 
     <!-- Css - Styles -->
     <link rel="stylesheet" href="../styles.css" />
 
     <!-- Font Awesome CDN -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-  </head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
 
-  <body class="dashboard-page no-right-click-3470">
+    <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(120deg, #87aca3, #9cdbd2);
+    }
+
+    #username{
+      font-size:18px;
+      margin-top:2px;
+      color: rgb(8, 128, 175);
+    }
+
+
+
+
+
+/* =====================================
+    CPC COURSE MATERIALS MAIN CONTENT
+===================================== */
+
+.materials-content {
+  flex: 1;
+  padding: 40px;
+}
+
+/*--- PAGE HEADING ---*/
+.materials-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 28px 30px;
+  margin-bottom: 25px;
+  background: linear-gradient(120deg, #064e3b, #087f5b);
+  border-radius: 14px;
+  color: white;  
+}
+
+.materials-breadcrumb {
+  display: block;
+  margin-bottom: 12px;
+  color: #c7f9e5;
+  font-size: 13px;
+}
+
+.materials-page-heading h1 {
+  font-size: 28px;
+  margin: 0;
+  font-weight: 700;
+  color: #e7c60c;
+  text-align:justify;
+  margin-bottom: 5px;
+}
+
+.materials-page-heading p {
+  margin: 0;
+  font-size: 16px;
+  color: #e0f2eb;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+}
+
+.materials-heading-icon {
+  width: 65px;
+  height: 65px;
+  min-width: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.15);
+  font-size: 30px;  
+}
+
+/*--- MATERIALS SECTION ---*/
+.materials-section {
+  padding: 25px;
+  background: #d3e8fc;
+  border-radius: 14px;
+  border: 1px solid #e5eaf1;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.materials-section-heading {
+  margin-bottom: 20px;
+}
+
+.materials-section-heading h2 {
+  margin: 0 0 8px;
+  color: #1b4a79;
+  font-size: 22px;
+}
+
+.materials-section-heading h2::after {
+  display: none;
+}
+
+.materials-section-heading p {
+  margin: 0;
+  color: #be8e08;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/*--- SEARCH ---*/
+.materials-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 400px;
+  padding: 12px 15px;
+  margin-bottom: 25px;
+  background: #f8fafc;
+  border: 1px solid #dbe3ec;
+  border-radius: 9px;
+  color: #64748b; 
+}
+
+.materials-search i {
+  color: #0762e2;
+}
+
+.materials-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #334155;
+  font-size: 14px;
+}
+
+/*--- MATERIALS GRID ---*/
+.materials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.materials-item {
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: 0.3s ease;
+}
+
+.materials-item:hover {
+  transform: translateY(-4px);
+  border-color: #0b8b64;
+  box-shadow: 0 8px 22px rgba(15,75,55,0.10);
+}
+
+.materials-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;    
+}
+
+.materials-module-number {
+  padding: 7px 12px;
+  color: #087f5b;
+  background: #e7f6ef;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 700;  
+}
+
+.materials-pdf-icon {
+  color: #dc3545;
+  font-size: 23px;
+}
+
+.materials-item h3 {
+  margin: 0 0 15px;
+  color: #0b559e;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.materials-pdf-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 16px;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pdf-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 7px;
+  background: #087f5b;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pdf-btn:hover {
+  background: #065f46;
+}
+
+.pdf-btn:disabled {
+  background: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+.materials-no-results {
+  padding: 25px;
+  text-align: center;
+  color: #64748b;
+}
+
+
+
+
+
+/*--- RESPONSIVE ---*/
+@media (max-width: 1024px) {
+
+    .materials-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+
+    .materials-content {
+        padding: 18px 14px;
+    }
+
+    .materials-page-heading {
+        padding: 22px 18px;
+    }
+
+    .materials-page-heading h1 {
+        font-size: 22px;
+    }
+
+    .materials-page-heading p {
+        font-size: 13px;
+    }
+
+    .materials-heading-icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        font-size: 22px;
+    }
+
+    .materials-section {
+        padding: 18px 14px;
+    }
+
+    .materials-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .materials-item h3 {
+        min-height: auto;
+    }
+}
+
+    </style>
+
+
+</head>
+<body class="dashboard-page no-right-click-3470">
+
     <!-- top-header -->
     <header class="header-top-dash">
       <div class="left-section-dash">
-        <button type="submit" class="menu-toggle-dash" id="menuToggle">
-          ☰
-        </button>
-        <img
-          src="../picture/Logo3470-health3 (2).jpg"
-          alt="Logo"
-          class="logo-dash"
-        />        
+        <button type="submit" class="menu-toggle-dash" id="menuToggle">☰</button>
+        <img src="../picture/Logo3470-health3 (2).jpg" alt="Logo" class="logo-dash"/>        
       </div>
 
       <!-- Add title here -->
@@ -72,11 +331,11 @@
 
     <!-- Dashboard Sidebar -->
     <div class="dashboard">
+
       <aside class="sidebar" id="sidebar">
         <ul>
           <li><a href="dashboard_cpc.html"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
-
-         
+   
           <!-- Dropdown Topic -->
           <li class="dash-Topic-dropdown">
             <a class="Topic-dropdown-btn"><i class="fa-solid fa-layer-group"></i> Topics 
@@ -86,7 +345,6 @@
           <li><a href="topics_cpc.html">CPC_Topic</a></li>
       </ul>
     </li>
-
 
           <!-- Dropdown Course Materials -->
           <li class="dash-Topic-dropdown">
@@ -107,7 +365,6 @@
           <li><a href="course_video_cpc.html">CPC videos</a></li>
       </ul>
     </li>
-
     
           <li><a href="tests_quiz_cpc.html"><i class="fa-solid fa-pen-to-square"></i> Test Assignments</a></li>
           <li><a href="mock_test_cpc.html"><i class="fa-solid fa-book-open"></i> Mock Test</a></li>
@@ -116,113 +373,61 @@
         </ul>
       </aside>
 
-      <main class="materials-content">
-        <h1>CPC - Course Materials</h1>
-         <p>Click a topic to view lessons and resources</p> 
-        <div class="materials">
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 1 -</span> Introduction to CPC</h3>
-            <button onclick="open_CPC_PDF()" class="pdf-btn">📄 View PDF</button>
-          </div>
+        <main class="materials-content">
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 2 -</span> 0 Series</h3>
-            <button onclick="open_CPC_PDF('../CPC_PDF/0 Series - Notes need to take.pdf')" class="pdf-btn">📄 View PDF</button>
-          </div>
+            <!-- Page Heading -->
+            <section class="materials-page-heading">
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 3 -</span> 1 Series</h3>
-            <button onclick="open_CPC_PDF('../CPC_PDF/1_series_class_notes_need_to_take-2.pdf')" class="pdf-btn">📄 View PDF</button>
-          </div>
+                <div>
+                    <span class="materials-breadcrumb">Dashboard / Course Materials</span>
+                    <h1>CPC Course Materials</h1>
+                    <p>Access and view your CPC course notes and PDF study materials.</p>
+                </div>
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 4 -</span> 2 Series</h3>
-            <button onclick="open_CPC_PDF('../CPC_PDF/2_Series_class_notes_need_to_take__2_.pdf')" class="pdf-btn">📄 View PDF</button>
-          </div>
+                <div class="materials-heading-icon">
+                    <i class="fa-solid fa-folder-open"></i>
+                </div>
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 5 -</span> 3 Series</h3>
-            <button onclick="open_CPC_PDF('../CPC_PDF/3_Series_class_notes_need_to_take__2_.pdf')" class="pdf-btn">📄 View PDF</button>
-          </div>
+            </section>
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 6 -</span> 4 Series</h3>
-            <button onclick="open_CPC_PDF('../CPC_PDF/4_Series_-Notes_need_to_write__1___1_.pdf')" class="pdf-btn">📄 View PDF</button>
-          </div>
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 7 -</span> 5 Series</h3>
-            <button onclick="open_CPC_PDF('../CPC_PDF/5_series_-_Notes_need_to_write__1_.pdf')" class="pdf-btn">📄 View PDF</button>
-          </div>
+            <!-- PDF Materials Section -->
+            <section class="materials-section">
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 8 -</span> 6 Series</h3>
-            <button onclick="open_CPC_PDF('../CPC_PDF/6_Series_-_Notes_need_to_write__1_.pdf')" class="pdf-btn">📄 View PDF</button>
-          </div>
+                <div class="materials-section-heading">
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 9 -</span> 7 Series</h3>
-            <button onclick="open_CPC_PDF('../CPC_PDF/7_Series_-_Notes_need_to_write__1_.pdf')" class="pdf-btn">📄 View PDF</button>
-          </div>
+                    <div>
+                        <h2>PDF Study Materials</h2>
+                        <p>Choose a course material to view your study notes.</p>
+                    </div>
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 10 -</span> 8 Series</h3>
-            <button onclick="open_CPC_PDF('../CPC_PDF/8_Series_-_Notes__1_.pdf')" class="pdf-btn">📄 View PDF</button>
-          </div>
+                </div>
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 11 -</span> 9 Series</h3>
-            <button onclick="open_CPC_PDF('../CPC_PDF/9_series_-__Notes_need_to_write-1.pdf')" class="pdf-btn">📄 View PDF</button>
-          </div>
-      
-          <div class="materials-item">
-            <h3><span class="module-label">Module 12 -</span> 99 Series</h3>
-            <button onclick="open_CPC_PDF('../CPC_PDF/Evaluation and Management training BK.pdf')" class="pdf-btn">📄 View PDF</button>
-          </div>
+                <!-- Search -->
+                <div class="materials-search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="materialsSearch" placeholder="Search course materials...">
+                </div>
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 13 -</span> Modifiers</h3>
-            <button onclick="open_CPC_PDF()" class="pdf-btn">📄 View PDF</button>
-          </div>
+                <!-- PDF Cards -->
+                <div class="materials-grid" id="materialsGrid"></div>
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 14 -</span> ICD</h3>
-            <button onclick="open_CPC_PDF()" class="pdf-btn">📄 View PDF</button>
-          </div>
+                <p class="materials-no-results" id="materialsNoResults" style="display:none;">
+                    No matching course materials found.
+                </p>
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 15 -</span> HCPCS</h3>
-            <button onclick="open_CPC_PDF()" class="pdf-btn">📄 View PDF</button>
-          </div>
+            </section>
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 16 -</span> Coding Case Studies</h3>
-            <button onclick="open_CPC_PDF()" class="pdf-btn">📄 View PDF</button>
-          </div>
+        </main>
 
-          <div class="materials-item">
-            <h3><span class="module-label">Module 17 -</span> Revision</h3>
-            <button onclick="open_CPC_PDF()" class="pdf-btn">📄 View PDF</button>
-          </div>
-
-          <div class="materials-item">
-            <h3><span class="module-label">Module 18 -</span> Repeated Questions</h3>
-            <button onclick="open_CPC_PDF()" class="pdf-btn">📄 View PDF</button>
-          </div>
-
-          <!-- <div class="materials-item">
-            <h3><span class="module-label">Test -</span> Link</h3>
-            <button onclick="open_CPC_PDF('../LMS_Notes/EXAM 1.pdf')" class="pdf-btn">📄 View PDF</button>
-          </div> -->
-
-        </div>
-      </main>
     </div>
 
-  <!-- Javascript -->
-  <script src="../config.js" defer></script>
-  <script src="../main.js" defer></script>
+
+<!-- Javascript -->
+<script src="../config.js" defer></script>
+<script src="../main.js" defer></script>
+
 
   <!-- PDF Viewer Script -->
 
@@ -243,8 +448,9 @@
 
 
         
-  <!-- Dashboard  sidebar full - Dropdown  -->
-    <script>
+<!-- Dashboard  sidebar full - Dropdown  -->
+<script>
+
     document.addEventListener("DOMContentLoaded", () => {
 
       const dropdownButtons = document.querySelectorAll(".Topic-dropdown-btn");
@@ -261,7 +467,9 @@
   });
 
 });
+
 </script>
+
 
 <!-- ========= Disable Right-Click on All Page ========== -->
 <script>
@@ -287,20 +495,228 @@
 
 </script>
 
+
 <!-- Header Profile Id  -->
 <script>
+
 const user = localStorage.getItem("loggedUser");
 
 if(user){
   document.getElementById("username").textContent = user;
 }
+
 </script>
 
+
 <script>
+
 function logout(){
   localStorage.removeItem("loggedUser");
 }
+
 </script>
-  
-  </body>
+
+
+<!-- New One - JS -->
+<script>
+
+const cpcMaterials = [
+    {
+        module: 1,
+        title: "Introduction to CPC",
+        pdf: "" // Add the correct PDF path when available
+    },
+    {
+        module: 2,
+        title: "0 Series",
+        pdf: "../CPC_PDF/0 Series - Notes need to take.pdf"
+    },
+    {
+        module: 3,
+        title: "1 Series",
+        pdf: "../CPC_PDF/1_series_class_notes_need_to_take-2.pdf"
+    },
+    {
+        module: 4,
+        title: "2 Series",
+        pdf: "../CPC_PDF/2_Series_class_notes_need_to_take__2_.pdf"
+    },
+    {
+        module: 5,
+        title: "3 Series",
+        pdf: "../CPC_PDF/3_Series_class_notes_need_to_take__2_.pdf"
+    },
+    {
+        module: 6,
+        title: "4 Series",
+        pdf: "../CPC_PDF/4_Series_-Notes_need_to_write__1___1_.pdf"
+    },
+    {
+        module: 7,
+        title: "5 Series",
+        pdf: "../CPC_PDF/5_series_-_Notes_need_to_write__1_.pdf"
+    },
+    {
+        module: 8,
+        title: "6 Series",
+        pdf: "../CPC_PDF/6_Series_-_Notes_need_to_write__1_.pdf"
+    },
+    {
+        module: 9,
+        title: "7 Series",
+        pdf: "../CPC_PDF/7_Series_-_Notes_need_to_write__1_.pdf"
+    },
+    {
+        module: 10,
+        title: "8 Series",
+        pdf: "../CPC_PDF/8_Series_-_Notes__1_.pdf"
+    },
+    {
+        module: 11,
+        title: "9 Series",
+        pdf: "../CPC_PDF/9_series_-__Notes_need_to_write-1.pdf"
+    },
+    {
+        module: 12,
+        title: "99 Series",
+        pdf: "../CPC_PDF/Evaluation and Management training BK.pdf"
+    },
+    {
+        module: 13,
+        title: "Modifiers",
+        pdf: ""
+    },
+    {
+        module: 14,
+        title: "ICD",
+        pdf: ""
+    },
+    {
+        module: 15,
+        title: "HCPCS",
+        pdf: ""
+    },
+    {
+        module: 16,
+        title: "Coding Case Studies",
+        pdf: ""
+    },
+    {
+        module: 17,
+        title: "Revision",
+        pdf: ""
+    },
+    {
+        module: 18,
+        title: "Repeated Questions",
+        pdf: ""
+    }
+];
+
+const materialsGrid = document.getElementById("materialsGrid");
+const materialsSearch = document.getElementById("materialsSearch");
+const materialsNoResults = document.getElementById("materialsNoResults");
+
+/*--- Display PDF cards ---*/
+function displayCPCMaterials(materials) {
+
+    materialsGrid.innerHTML = "";
+
+    materials.forEach(function(item) {
+
+        const card = document.createElement("div");
+        card.className = "materials-item";
+
+        const top = document.createElement("div");
+        top.className = "materials-card-top";
+
+        const number = document.createElement("span");
+        number.className = "materials-module-number";
+        number.textContent = "Module " + item.module;
+
+        const icon = document.createElement("i");
+        icon.className = "fa-solid fa-file-pdf materials-pdf-icon";
+
+        top.append(number, icon);
+
+        const title = document.createElement("h3");
+        title.textContent = item.title;
+
+        const label = document.createElement("div");
+        label.className = "materials-pdf-label";
+
+        const labelIcon = document.createElement("i");
+        labelIcon.className = "fa-solid fa-file-pdf";
+
+        const labelText = document.createElement("span");
+        labelText.textContent = item.pdf ? "PDF Study Material" : "PDF not available yet";
+
+        label.append(labelIcon, labelText);
+
+        const button = document.createElement("button");
+        button.className = "pdf-btn";
+        button.type = "button";
+
+        if (item.pdf) {
+
+            button.innerHTML = '<i class="fa-solid fa-eye"></i> View PDF';
+
+            button.addEventListener("click", function() {
+                open_CPC_PDF(item.pdf);
+            });
+
+        } else {
+
+            button.innerHTML = '<i class="fa-solid fa-clock"></i> Coming Soon';
+            button.disabled = true;
+
+        }
+
+        card.append(top, title, label, button);
+        materialsGrid.appendChild(card);
+
+    });
+
+    materialsNoResults.style.display = materials.length === 0 ? "block" : "none";
+}
+
+/*--- Open PDF in existing viewer ---*/
+function open_CPC_PDF(pdfPath) {
+
+    if (!pdfPath) {
+        alert("PDF material is not available yet.");
+        return;
+    }
+
+    const viewerURL = "../pdf-viewer.html?file=" + encodeURIComponent(pdfPath);
+
+    window.open(viewerURL, "_blank");
+
+}
+
+/*--- Search materials ---*/
+materialsSearch.addEventListener("input", function() {
+
+    const searchValue = this.value.toLowerCase().trim();
+
+    const filteredMaterials = cpcMaterials.filter(function(item) {
+
+        return (
+            item.title.toLowerCase().includes(searchValue) ||
+            String(item.module).includes(searchValue)
+        );
+
+    });
+
+    displayCPCMaterials(filteredMaterials);
+
+});
+
+/*--- Initial display ---*/
+displayCPCMaterials(cpcMaterials);
+
+</script>
+
+
+</body>
 </html>

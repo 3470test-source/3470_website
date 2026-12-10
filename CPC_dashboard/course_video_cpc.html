@@ -1,52 +1,333 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      3470 HealthCare & Medical Coding Training Institute | Dashboard - CPC-Course
-      Video
-    </title>
+    <title>3470 HealthCare & Medical Coding Training Institute | Dashboard - CPC-Course Video</title>
 
     <!-- Favicon -->
     <link rel="icon" href="../picture/Logo3470-health3 (2).jpg" type="image/x-icon">
 
-    <style>
-
-      body {
-        background: linear-gradient(120deg, #87aca3, #9cdbd2);
-      }
-
-      #username{
-        font-size:18px;
-        margin-top:2px;
-        color: rgb(8, 128, 175);
-      }
-
-    </style>
-  
     <!-- Css - Styles -->
     <link rel="stylesheet" href="../styles.css" />
 
     <!-- Font Awesome CDN -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-  </head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
 
-  <body class="dashboard-page no-right-click-3470">
+    <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+  
+    body {
+      background: linear-gradient(120deg, #87aca3, #9cdbd2);
+    }
+
+    #username {
+      font-size:18px;
+      margin-top:2px;
+      color: rgb(8, 128, 175);
+    }
+
+
+
+
+
+/* =====================================
+   CPC COURSE VIDEO - MAIN CONTENT
+===================================== */
+
+.dash-video-content {
+  flex: 1;
+  padding: 40px;
+}
+
+/*--- Page Heading ---*/
+.video-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 28px 30px;
+  margin-bottom: 25px;
+  background: linear-gradient(120deg, #064e3b, #087f5b);
+  border-radius: 14px;
+  color: white;  
+  flex-wrap: wrap;
+}
+
+.materialsVideo-breadcrumb {
+  display: block;
+  margin-bottom: 12px;
+  color: #c7f9e5;
+  font-size: 13px;
+}
+
+.video-page-header h1 {
+  font-size: 28px;
+  margin: 0;
+  font-weight: 700;
+  color: #e7c60c;
+  text-align:justify;
+  margin-bottom: 5px;
+}
+
+.video-page-header p {
+  margin: 0;
+  font-size: 16px;
+  color: #e0f2eb;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+}
+
+.video-header-label {
+  background: #e0ecff;
+  color: #2458a6;
+  padding: 10px 17px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.video-header-label i {
+  margin-right: 8px;
+}
+
+/*--- Video Access Request ---*/
+.request-box {
+  width: 100%;
+  max-width: 650px;
+  box-sizing: border-box;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+  margin-bottom: 30px;
+}
+
+.request-box h2 {
+  color: #173b70;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.request-box i {
+  color: #11be36;
+  margin-right: 5px;
+}
+
+#course-requestForm {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.video-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.video-form-group label {
+  color: #114388;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.video-form-group input,
+.video-form-group select {
+  width: 100%;
+  height: 40px;
+  padding: 0 13px;
+  box-sizing: border-box;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 13px;
+  outline: none;
+}
+
+.video-form-group input:focus,
+.video-form-group select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+#course-requestForm button {
+  grid-column: 1 / -1;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background: #2458a6;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#course-requestForm button:hover {
+  background: #173b70;
+}
+
+#responseMsg {
+  margin-top: 15px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/*--- Mobile Responsive ---*/
+@media (max-width: 600px) {
+
+    .request-box {
+        padding: 20px;
+    }
+
+    #course-requestForm {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    #course-requestForm button {
+        grid-column: 1;
+    }
+}
+
+
+/*--- Video Section Heading ---*/
+.video-library-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.video-library-heading h2 {
+  color: #134ba0;
+  font-size: 22px;
+  margin: 0;  
+}
+
+.video-library-heading i {
+  color: #0b8a27;
+  margin-right: 5px;
+}
+
+.video-library-heading span {
+  color: #076e18;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/*--- Video Grid ---*/
+.dash-video-container {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.video-item {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+  transition: transform 0.25s, box-shadow 0.25s;
+  min-width: 0;
+}
+
+.video-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 22px rgba(15, 23, 42, 0.10);
+}
+
+.video-item h2 {
+  font-size: 16px;
+  color: #173b70;
+  padding: 16px 17px;
+  margin: 0;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #edf1f7;
+}
+
+.video-item iframe,
+.video-item video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 8;
+  height: auto;
+  border: none;
+  background: #0f172a;
+}
+
+
+/*--- Tablet ---*/
+@media (max-width: 1100px) {
+
+    .dash-video-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/*--- Mobile ---*/
+@media (max-width: 650px) {
+
+    .dash-video-content {
+        padding: 20px 14px;
+    }
+
+    .video-page-header h1 {
+        font-size: 23px;
+    }
+
+    .video-page-header {
+        align-items: flex-start;
+    }
+
+    .request-box {
+        padding: 18px;
+    }
+
+    #course-requestForm {
+        grid-template-columns: 1fr;
+    }
+
+    #course-requestForm button {
+        grid-column: auto;
+    }
+
+    .dash-video-container {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .video-item h2 {
+        font-size: 15px;
+    }
+}
+
+    </style>
+  
+        
+</head>
+<body class="dashboard-page no-right-click-3470">
+
     <!-- top-header -->
     <header class="header-top-dash">
       <div class="left-section-dash">
-        <button type="submit" class="menu-toggle-dash" id="menuToggle">
-          ☰
-        </button>
-        <img
-          src="../picture/Logo3470-health3 (2).jpg"
-          alt="Logo"
-          class="logo-dash"
-        />
+        <button type="submit" class="menu-toggle-dash" id="menuToggle">☰</button>
+        <img src="../picture/Logo3470-health3 (2).jpg" alt="Logo" class="logo-dash"/>
       </div>
 
       <!-- Add title here -->
@@ -80,7 +361,6 @@
             >
           </li>
 
-
           <!-- Dropdown Topic -->
           <li class="dash-Topic-dropdown">
             <a class="Topic-dropdown-btn"><i class="fa-solid fa-layer-group"></i> Topics 
@@ -91,7 +371,6 @@
       </ul>
     </li>
 
-         
           <!-- Dropdown Course Materials -->
           <li class="dash-Topic-dropdown">
             <a class="Topic-dropdown-btn"><i class="fa-solid fa-folder-open"></i> Course Materials 
@@ -101,7 +380,6 @@
           <li><a href="course_materials_cpc.html">CPC Course</a></li>
       </ul>
     </li>
-
 
           <!-- Dropdown Course Videos -->
           <li class="dash-Topic-dropdown">
@@ -113,265 +391,255 @@
       </ul>
     </li>
 
+          <li><a href="tests_quiz_cpc.html"><i class="fa-solid fa-pen-to-square"></i> Test Assignments</a></li>
 
-
-          <li>
-            <a href="tests_quiz_cpc.html"
-              ><i class="fa-solid fa-pen-to-square"></i> Test Assignments</a
-            >
-          </li>
           <li><a href="mock_test_cpc.html"><i class="fa-solid fa-book-open"></i> Mock Test</a></li>
-          <li>
-            <a href="test_score_cpc.html"
-              ><i class="fa-solid fa-chart-line"></i> Score %</a
-            >
-          </li>
-          <li>
-            <a href="../login.html"
-              ><i class="fa-solid fa-right-from-bracket"></i> Logout</a
-            >
-          </li>
+          
+          <li><a href="test_score_cpc.html"><i class="fa-solid fa-chart-line"></i> Score %</a></li>
+
+          <li><a href="../login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+          
         </ul>
       </aside>
 
+      
       <main class="dash-video-content">
-        <h1>CPC - Course Videos</h1>
 
-        <!-- Permission Request Form -->
-        <div id="accessRequest" class="request-box">
-          <h2>Unlock Video Access</h2>
+          <!-- Page Heading -->
+          <div class="video-page-header">
 
-          <form id="course-requestForm">
-            <label>Username:</label>
-            <input type="text" name="username" required />
+              <div>
+                  <span class="materialsVideo-breadcrumb">Dashboard / Course Video</span> 
+                  <h1>CPC Course Videos</h1>
+                  <p>Access your CPC course video lessons and study modules.</p>
+              </div>
 
-            <label>Email:</label>
-            <input type="email" placeholder="example@gmail.com" name="email" required />
+              <div class="video-header-label"><i class="fa-solid fa-graduation-cap"></i>CPC Training</div>
 
-            <label>Course:</label>
-            <select name="course" required>
-              <option value="">-- Select Course --</option>
-              <option value="CPC - Certified Professional Coder">CPC - Course</option>
-            </select>
-
-            <label>Mobile:</label>
-            <input type="text" name="mobile" required />
-
-            <button type="submit">Request Access</button>
-          </form>
-
-          <p id="responseMsg"></p>
-        </div>
-
-        <!-- Course Videos - List -->
-        <div class="dash-video-container">
-
-          <div class="video-item">
-            <h2>0 SERIES - ANESTHESIA</h2>
-            <iframe
-              src="https://www.youtube.com/embed/IQDuRIFKD1o"
-              frameborder="0"
-              allowfullscreen
-            ></iframe>
           </div>
 
-          <!-- <iframe
-              width="560"
-              height="315"
-              src="https://www.youtube-nocookie.com/embed/l9hyhiHcGq0?rel=0&modestbranding=1&disablekb=1&iv_load_policy=3"
-              title="YouTube video"
-              frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen
-            ></iframe> -->
 
-          <!-- <div class="video-item">
-            <h2>1 SERIES PART 1</h2>
-            <video
-              src="pdf_file/screen_capture.mp4"
-              controls
-              controlsList="nodownload"
-              oncontextmenu="return false;"
-              style="width: 100%; height: auto"
-            ></video>
-          </div> -->
+          <!-- Access Request -->
+          <div id="accessRequest" class="request-box">
 
-          <div class="video-item">
-            <h2>1 SERIES PART 1</h2>
-            <iframe
-              src="https://www.youtube.com/embed/T57OcWFvvEk"
-              frameborder="0"
-              allowfullscreen
-            ></iframe>
+              <h2>
+                  <i class="fa-solid fa-lock"></i>
+                  Unlock Video Access
+              </h2>
+
+              <form id="course-requestForm">
+
+                  <div class="video-form-group">
+                      <label>Username</label>
+                      <input type="text" name="username" placeholder="Enter your username" required>
+                  </div>
+
+                  <div class="video-form-group">
+                      <label>Email</label>
+                      <input type="email" name="email" placeholder="example@gmail.com" required>
+                  </div>
+
+                  <div class="video-form-group">
+                      <label>Course</label>
+                      <select name="course" required>
+                          <option value="">-- Select Course --</option>
+                          <option value="CPC - Certified Professional Coder">CPC - Course</option>
+                      </select>
+                  </div>
+
+                  <div class="video-form-group">
+                      <label>Mobile</label>
+                      <input type="text" name="mobile" placeholder="Enter mobile number" required>
+                  </div>
+
+                  <button type="submit"><i class="fa-solid fa-paper-plane"></i>
+                      Request Access
+                  </button>
+
+              </form>
+
+              <p id="responseMsg"></p>
+
           </div>
 
-          <div class="video-item">
-            <h2>1 SERIES PART 2</h2>
-            <iframe
-              src="https://www.youtube.com/embed/RgceVDWJxjs"
-              allowfullscreen
-            ></iframe>
+
+          <!-- Video Library -->
+          <div class="video-library-heading">
+
+              <h2>
+                  <i class="fa-solid fa-circle-play"></i>
+                  Course Video Library
+              </h2>
+              <span>Watch your CPC learning sessions</span>
+
           </div>
 
-          <div class="video-item">
-            <h2>2 SERIES PART 1</h2>
-            <iframe
-              src="https://www.youtube.com/embed/Hfm5AHZ2XSM"
-              allowfullscreen
-            ></iframe>
+          <div class="dash-video-container">
+
+              <div class="video-item">
+                  <h2>0 SERIES</h2>
+                  <iframe src="https://www.youtube.com/embed/IQDuRIFKD1o" title="0 Series"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>1 SERIES PART - 1</h2>
+                  <iframe src="https://www.youtube.com/embed/T57OcWFvvEk" title="1 Series Part 1"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>1 SERIES PART - 2</h2>
+                  <iframe src="https://www.youtube.com/embed/RgceVDWJxjs" title="1 Series Part 2"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>2 SERIES PART - 1</h2>
+                  <iframe src="https://www.youtube.com/embed/Hfm5AHZ2XSM" title="2 Series Part 1"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>2 SERIES PART - 2</h2>
+                  <iframe src="https://www.youtube.com/embed/-_9c9HURDM4" title="2 Series Part 2"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>3 SERIES</h2>
+                  <iframe src="https://www.youtube.com/embed/HASrOB8meng" title="3 Series"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>4 SERIES</h2>
+                  <iframe src="https://www.youtube.com/embed/otCS4TH0Eh0" title="4 Series"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>5 SERIES</h2>
+                  <iframe src="https://www.youtube.com/embed/Zw2SGnKJvjo" title="5 Series"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>6 SERIES PART - 1</h2>
+                  <iframe src="https://www.youtube.com/embed/lw9ALNE7igQ" title="6 Series Part 1"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>6 SERIES PART - 2</h2>
+                  <iframe src="https://www.youtube.com/embed/UNC-HHa8OfE" title="6 Series Part 2"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>7 SERIES PART - 1</h2>
+                  <iframe src="https://www.youtube.com/embed/SJUyD79A3go" title="7 Series Part 1"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>7 SERIES PART - 2</h2>
+                  <iframe src="https://www.youtube.com/embed/FP0ukFBXZE4" title="7 Series Part 2"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>8 SERIES PART - 1</h2>
+                  <iframe src="https://www.youtube.com/embed/psF4iGrI9AI" title="8 Series Part 1"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>8 SERIES PART - 2</h2>
+                  <iframe src="https://www.youtube.com/embed/XdsB-4cCrS8" title="8 Series Part 2"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>9 SERIES PART - 1</h2>
+                  <iframe src="https://www.youtube.com/embed/EkKOHM27JRE" title="9 Series Part 1"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>9 SERIES PART - 2</h2>
+                  <iframe src="https://www.youtube.com/embed/MAmuYpOKN74" title="9 Series Part 2"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>9 SERIES PART - 3</h2>
+                  <iframe src="https://www.youtube.com/embed/CfLe9EuEEUE" title="9 Series Part 3"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>99 SERIES PART - 1</h2>
+                  <iframe src="https://www.youtube.com/embed/9ityErKQaUo" title="99 Series Part 1"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>99 SERIES PART - 2</h2>
+                  <iframe src="https://www.youtube.com/embed/uSQICq1GXz8" title="99 Series Part 2"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>COMPLIANCE</h2>
+                  <iframe src="https://www.youtube.com/embed/fXtT1pDZ5LI" title="Compliance"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>ICD 10 PART - 1</h2>
+                  <iframe src="https://www.youtube.com/embed/hbhHkg5oRLY" title="ICD 10 Part - 1"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
+              <div class="video-item">
+                  <h2>ICD 10 PART - 2</h2>
+                  <iframe src="https://www.youtube.com/embed/cDmT9ZLXz7Q" title="ICD 10 Part - 2"
+                      allowfullscreen>
+                  </iframe>
+              </div>
+
           </div>
 
-          <div class="video-item">
-            <h2>2 SERIES PART 2</h2>
-            <iframe
-              src="https://www.youtube.com/embed/-_9c9HURDM4"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>3 SERIES FULL</h2>
-            <iframe
-              src="https://www.youtube.com/embed/HASrOB8meng"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>4 SERIES FULL</h2>
-            <iframe
-              src="https://www.youtube.com/embed/otCS4TH0Eh0"
-              frameborder="0"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>5 SERIES</h2>
-            <iframe
-              src="https://www.youtube.com/embed/Zw2SGnKJvjo"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>6 SERIES PART 1</h2>
-            <iframe
-              src="https://www.youtube.com/embed/lw9ALNE7igQ"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>6 SERIES PART 2</h2>
-            <iframe
-              src="https://www.youtube.com/embed/UNC-HHa8OfE"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>7 SERIES PART 1</h2>
-            <iframe
-              src="https://www.youtube.com/embed/SJUyD79A3go"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>7 SERIES PART 2</h2>
-            <iframe
-              src="https://www.youtube.com/embed/FP0ukFBXZE4"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>8 SERIES PART 1</h2>
-            <iframe
-              src="https://www.youtube.com/embed/psF4iGrI9AI"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>8 SERIES PART 2</h2>
-            <iframe
-              src="https://www.youtube.com/embed/XdsB-4cCrS8"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>9 SERIES PART 1</h2>
-            <iframe
-              src="https://www.youtube.com/embed/EkKOHM27JRE"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>9 SERIES PART 2</h2>
-            <iframe
-              src="https://www.youtube.com/embed/MAmuYpOKN74"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>9 SERIES PART 3</h2>
-            <iframe
-              src="https://www.youtube.com/embed/CfLe9EuEEUE"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>99 SERIES PART 1</h2>
-            <iframe
-              src="https://www.youtube.com/embed/9ityErKQaUo"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>99 SERIES PART 2</h2>
-            <iframe
-              src="https://www.youtube.com/embed/uSQICq1GXz8"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>COMPLIANCE</h2>
-            <iframe
-              src="https://www.youtube.com/embed/fXtT1pDZ5LI"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>ICD 10 PART 1</h2>
-            <iframe
-              src="https://www.youtube.com/embed/hbhHkg5oRLY"
-              allowfullscreen
-            ></iframe>
-          </div>
-
-          <div class="video-item">
-            <h2>ICD 10 PART 2</h2>
-            <iframe
-              src="https://www.youtube.com/embed/cDmT9ZLXz7Q"
-              allowfullscreen
-            ></iframe>
-          </div>
-        </div>
       </main>
-    </div>
 
-    <!-- Javascript -->
-    <script src="../config.js" defer></script>
-    <script src="../main.js" defer></script>
+  </div>
+
+<!-- Javascript -->
+<script src="../config.js" defer></script>
+<script src="../main.js" defer></script>
+
 
     <!-- <script>
       // Disable right-click on iframe
@@ -521,8 +789,10 @@ document
 </script>
 
 
-    <!-- Dashboard  sidebar full - Dropdown  -->
-    <script>
+
+<!-- Dashboard  sidebar full - Dropdown  -->
+<script>
+
     document.addEventListener("DOMContentLoaded", () => {
 
       const dropdownButtons = document.querySelectorAll(".Topic-dropdown-btn");
@@ -539,7 +809,9 @@ document
   });
 
 });
+
 </script>
+
 
 <!-- ========= Disable Right-Click on All Page ========== -->
 <script>
@@ -565,20 +837,27 @@ document
 
 </script>
 
+
 <!-- Header Profile Id  -->
 <script>
+
 const user = localStorage.getItem("loggedUser");
 
 if(user){
   document.getElementById("username").textContent = user;
 }
+
 </script>
 
+
 <script>
+
 function logout(){
   localStorage.removeItem("loggedUser");
 }
+
 </script>
 
-  </body>
+
+</body>
 </html>
