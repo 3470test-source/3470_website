@@ -1,469 +1,960 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      3470 HealthCare & Medical Coding Training Institute | Dashboard - CPC-Tests
-      Scorse
-    </title>
+    <title>3470 HealthCare & Medical Coding Training Institute | Dashboard - CPC-Tests Scorse</title>
 
     <!-- Favicon -->
     <link rel="icon" href="../picture/Logo3470-health3 (2).jpg" type="image/x-icon">
-
-    <style>
-      
-      body {
-        background: linear-gradient(120deg, #87aca3, #9cdbd2);
-      }
-
-      #username{
-        font-size:18px;
-        margin-top:2px;
-        color: rgb(8, 128, 175);
-      }
-
-    </style>
 
     <!-- Css - Styles -->
     <link rel="stylesheet" href="../styles.css" />
 
     <!-- Font Awesome CDN -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-    
-  </head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
 
-  <body class="dashboard-page no-right-click-3470">
-    <!-- top-header -->
-    <header class="header-top-dash">
-      <div class="left-section-dash">
-        <button type="submit" class="menu-toggle-dash" id="menuToggle">
-          ☰
-        </button>
-        <img
-          src="../picture/Logo3470-health3 (2).jpg"
-          alt="Logo"
-          class="logo-dash"
-        />
-      </div>
+    <style>
 
-      <!-- Add title here -->
-      <h2 class="portal-title">Student Study Portal</h2>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }    
 
-      <div class="right-section-dash">
-        <!-- <input type="text" placeholder="Search..." class="search-bar" /> -->
+    body {
+      background: linear-gradient(120deg, #87aca3, #9cdbd2);
+    }
 
-        <div class="profile-dropdown">
-          <button id="profileBtn">
-            <i class="fa-solid fa-user-gear"></i>
-            <span id="username"></span>
-          </button>
+    #username {
+      font-size:18px;
+      margin-top:2px;
+      color: rgb(8, 128, 175);
+    }
 
-          <div class="dropdown-menu" id="profileMenu">
-            <a href="#"><i class="fas fa-cog"></i>Account Settings</a>
-            <a href="#"><i class="fas fa-user"></i>Profile</a>
-            <a href="../login.html" onclick="logout()"><i class="fas fa-sign-out-alt"></i>Logout</a>
+
+
+
+/* ============================================
+      CPC SERIES & MOCK TEST - MAIN CONTENT
+============================================ */    
+
+
+/*--- CPC SCORE PAGE ---*/
+.cpc-score-content {
+  flex: 1;
+  padding: 40px;
+}
+
+/*--- Header ---*/
+.cpc-score-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 28px 30px;
+  margin-bottom: 25px;
+  background: linear-gradient(120deg, #064e3b, #087f5b);
+  border-radius: 14px;
+  color: white;  
+  flex-wrap: wrap;
+}
+
+.CPC-TestScores-breadcrumb {
+  display: block;
+  margin-bottom: 12px;
+  color: #c7f9e5;
+  font-size: 13px;
+}
+
+.cpc-score-header h1 {
+  font-size: 28px;
+  margin: 0;
+  font-weight: 700;
+  color: #e7c60c;
+  text-align:justify;
+  margin-bottom: 5px;
+}
+
+.cpc-score-header p {
+  margin: 0;
+  font-size: 16px;
+  color: #e0f2eb;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+}
+
+.cpc-score-header-label {
+  background: #e0ecff;
+  color: #2458a6;
+  padding: 11px 17px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cpc-score-header-label i {
+  margin-right: 8px;
+}
+
+/*--- Sections ---*/
+.cpc-score-section {
+  padding: 25px;
+  background: #d3e8fc;
+  border-radius: 14px;
+  border: 1px solid #e5eaf1;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+  margin-bottom: 30px;
+}
+
+.cpc-score-section-heading {
+  margin-bottom: 20px;
+}
+
+.cpc-score-section-heading h2 {
+  margin: 0 0 8px;
+  color: #1b4a79;
+  font-size: 22px;
+}
+
+.cpc-score-section-heading h2::after {
+  display: none;
+}
+
+.cpc-score-section-heading h2 i {
+  color: #0ea322;
+  margin-right: 5px;
+}
+
+.cpc-score-section-heading p {
+  margin: 0;
+  color: #be8e08;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/*--- Cards Grid ---*/
+.cpc-score-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.score-card {
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: 0.25s ease;
+  min-width: 0;
+}
+
+.score-card:hover {
+  transform: translateY(-4px);
+  border-color: #0b8b64;
+  box-shadow: 0 8px 22px rgba(15,75,55,0.10);
+}
+
+.score-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;  
+}
+
+.score-card-top h3 {
+  color: #334155;
+  font-size: 16px;
+  font-weight: 600;   
+}
+
+.score-card-top i {
+  color: #2875c7;
+  font-size: 19px;
+}
+
+.score-value {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin-bottom: 14px;
+}
+
+.score-number {
+  font-size: 28px;
+  font-weight: 700;
+  color: #173b70;
+}
+
+.score-total {
+  color: #94a3b8;
+  font-size: 16px;
+}
+
+/*--- Progress ---*/
+.score-progress {
+  height: 7px;
+  background: #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.score-progress span {
+  display: block;
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #2563eb, #0d9488);
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+.score-status {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+
+/*--- Responsive ---*/
+@media (max-width: 1100px) {
+
+    .cpc-score-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+
+    .cpc-score-content {
+        padding: 22px 16px;
+    }
+
+    .cpc-score-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .cpc-score-header h1 {
+        font-size: 23px;
+    }
+
+    .cpc-score-section {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .cpc-score-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+  </style>
+
+  
+</head>
+<body class="dashboard-page no-right-click-3470">
+
+
+      <!-- top-header -->
+      <header class="header-top-dash">
+
+          <div class="left-section-dash">
+              <button type="submit" class="menu-toggle-dash" id="menuToggle">☰</button>
+              <img src="../picture/Logo3470-health3 (2).jpg" alt="Logo" class="logo-dash"/>
           </div>
-        </div>
+
+          <!-- Add title here -->
+          <h2 class="portal-title">Student Study Portal</h2>
+
+          <div class="right-section-dash">
+          
+              <div class="profile-dropdown">
+
+                  <button id="profileBtn"><i class="fa-solid fa-user-gear"></i>
+                      <span id="username"></span>
+                  </button>
+
+                  <div class="dropdown-menu" id="profileMenu">
+                      <a href="#"><i class="fas fa-cog"></i>Account Settings</a>
+                      <a href="#"><i class="fas fa-user"></i>Profile</a>
+                      <a href="../login.html" onclick="logout()"><i class="fas fa-sign-out-alt"></i>Logout</a>
+                  </div>
+
+              </div>
+
+          </div>
+
+      </header>
+
+      
+      <!-- Dashboard Sidebar -->
+      <div class="dashboard">
+
+          <aside class="sidebar" id="sidebar">
+
+              <ul>
+                  <li><a href="dashboard_cpc.html"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
+
+                  <!-- Dropdown Topic -->
+                  <li class="dash-Topic-dropdown">
+                      <a class="Topic-dropdown-btn"><i class="fa-solid fa-layer-group"></i> Topics 
+                          <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
+                      </a>
+
+                      <ul class="Topic-dropdown-content">
+                          <li><a href="topics_cpc.html">CPC Topic</a></li>
+                      </ul>
+                  </li>
+
+                  <!-- Dropdown Course Materials -->
+                  <li class="dash-Topic-dropdown">
+                      <a class="Topic-dropdown-btn"><i class="fa-solid fa-folder-open"></i> Course Materials 
+                          <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
+                      </a>
+
+                      <ul class="Topic-dropdown-content">
+                          <li><a href="course_materials_cpc.html">CPC Course</a></li>
+                      </ul>
+                  </li>
+
+                  <!-- Dropdown Course Videos -->
+                  <li class="dash-Topic-dropdown">
+                      <a class="Topic-dropdown-btn"><i class="fa-solid fa-video"></i> Course Videos 
+                          <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
+                      </a>
+
+                      <ul class="Topic-dropdown-content">
+                          <li><a href="course_video_cpc.html">CPC videos</a></li>
+                      </ul>  
+                  </li>
+
+                  <li><a href="tests_quiz_cpc.html"><i class="fa-solid fa-pen-to-square"></i> Test Assignments</a></li>
+                  <li><a href="mock_test_cpc.html"><i class="fa-solid fa-book-open"></i> Mock Test</a></li>
+                  <li><a href="test_score_cpc.html"><i class="fa-solid fa-chart-line"></i> Score %</a></li>
+                  <li><a href="../login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+              </ul>
+
+          </aside>
+
+
+          <!-- CPC Score Dashboard Main Content -->
+          <main class="cpc-score-content">
+
+              <!-- Page Header -->
+              <div class="cpc-score-header">
+
+                  <div>
+                      <span class="CPC-TestScores-breadcrumb">Dashboard / CPC Test Scores</span>
+                      <h1>My CPC Test Scores</h1>
+                      <p>Track your test assignment and mock test performance.</p>
+                  </div>
+
+                  <div class="cpc-score-header-label"><i class="fa-solid fa-chart-line"></i>Performance Overview</div>
+
+              </div>
+
+
+              <!-- Test Assignment Scores -->
+              <section class="cpc-score-section">
+
+                  <div class="cpc-score-section-heading">
+
+                      <div>
+                          <h2><i class="fa-solid fa-clipboard-check"></i> Test Assignment Scores</h2>
+                          <p>Your module-wise assessment results.</p>
+                      </div>
+
+                  </div>
+
+
+                  <div class="cpc-score-grid">
+
+                      <!-- Introduction to CPC -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Introduction to CPC</h3><i class="fa-solid fa-book-open"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Introduction-to-CPC">0</span>
+                              <span class="score-total">/ 25</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Introduction-to-CPC" data-total="25"></span></div>
+                          <p class="score-status" data-status="Introduction-to-CPC">Not attempted</p>
+
+                      </div>
+
+                      <!-- 0 Series -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>0 Series</h3><i class="fa-solid fa-file-lines"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="0-Series">0</span>
+                              <span class="score-total">/ 55</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="0-Series" data-total="55"></span></div>
+                          <p class="score-status" data-status="0-Series">Not attempted</p>
+
+                      </div>
+
+                      <!-- 1 Series -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>1 Series</h3><i class="fa-solid fa-file-lines"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="1-Series">0</span>
+                              <span class="score-total">/ 55</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="1-Series" data-total="55"></span></div>
+                          <p class="score-status" data-status="1-Series">Not attempted</p>
+
+                      </div>
+
+                      <!-- 2 Series -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>2 Series</h3><i class="fa-solid fa-file-lines"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="2-Series">0</span>
+                              <span class="score-total">/ 55</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="2-Series" data-total="55"></span></div>
+                          <p class="score-status" data-status="2-Series">Not attempted</p>
+
+                      </div>
+
+                      <!-- 3 Series Part - 1   -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>3 Series Part - 1</h3><i class="fa-solid fa-file-lines"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="3-Series-Part-1">0</span>
+                              <span class="score-total">/ 55</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="3-Series-Part-1" data-total="55"></span></div>
+                          <p class="score-status" data-status="3-Series-Part-1">Not attempted</p>
+
+                      </div>
+
+                      <!-- 3 Series Part - 2 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>3 Series Part - 2</h3><i class="fa-solid fa-file-lines"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="3-Series-Part-2">0</span>
+                              <span class="score-total">/ 55</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="3-Series-Part-2" data-total="55"></span></div>
+                          <p class="score-status" data-status="3-Series-Part-2">Not attempted</p>
+
+                      </div>
+
+                      <!-- 4 Series -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>4 Series</h3><i class="fa-solid fa-file-lines"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="4-Series">0</span>
+                              <span class="score-total">/ 55</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="4-Series" data-total="55"></span></div>
+                          <p class="score-status" data-status="4-Series">Not attempted</p>
+
+                      </div>
+
+                      <!-- 5 Series Part - 1 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>5 Series Part - 1</h3><i class="fa-solid fa-file-lines"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="5-Series-Part-1">0</span>
+                              <span class="score-total">/ 55</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="5-Series-Part-1" data-total="55"></span></div>
+                          <p class="score-status" data-status="5-Series-Part-1">Not attempted</p>
+
+                      </div>
+
+                      <!-- 5 Series Part - 2 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>5 Series Part - 2</h3><i class="fa-solid fa-file-lines"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="5-Series-Part-2">0</span>
+                              <span class="score-total">/ 55</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="5-Series-Part-2" data-total="55"></span></div>
+                          <p class="score-status" data-status="5-Series-Part-2">Not attempted</p>
+
+                      </div>
+
+                      <!-- 6 Series Part - 1 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>6 Series Part - 1</h3><i class="fa-solid fa-file-lines"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="6-Series-Part-1">0</span>
+                              <span class="score-total">/ 55</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="6-Series-Part-1" data-total="55"></span></div>
+                          <p class="score-status" data-status="6-Series-Part-1">Not attempted</p>
+
+                      </div> 
+
+                      <!-- 6 Series Part - 2 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>6 Series Part - 2</h3><i class="fa-solid fa-file-lines"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="6-Series-Part-2">0</span>
+                              <span class="score-total">/ 55</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="6-Series-Part-2" data-total="55"></span></div>
+                          <p class="score-status" data-status="6-Series-Part-2">Not attempted</p>
+
+                      </div>
+
+                      <!-- 7 Series -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>7 Series</h3><i class="fa-solid fa-file-lines"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="7-Series">0</span>
+                              <span class="score-total">/ 55</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="7-Series" data-total="55"></span></div>
+                          <p class="score-status" data-status="7-Series">Not attempted</p>
+
+                      </div>
+
+                      <!-- 8 Series -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>8 Series</h3><i class="fa-solid fa-file-lines"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="8-Series">0</span>
+                              <span class="score-total">/ 55</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="8-Series" data-total="55"></span></div>
+                          <p class="score-status" data-status="8-Series">Not attempted</p>
+
+                      </div>
+
+                      <!-- 9 Series -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>9 Series</h3><i class="fa-solid fa-file-lines"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="9-Series">0</span>
+                              <span class="score-total">/ 55</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="9-Series" data-total="55"></span></div>
+                          <p class="score-status" data-status="9-Series">Not attempted</p>
+
+                      </div>
+
+                      <!-- 99 Series -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>99 Series</h3><i class="fa-solid fa-file-lines"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="99-Series">0</span>
+                              <span class="score-total">/ 55</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="99-Series" data-total="55"></span></div>
+                          <p class="score-status" data-status="99-Series">Not attempted</p>
+
+                      </div>
+
+                      <!-- Revision -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Revision</h3><i class="fa-solid fa-rotate"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Revision">0</span>
+                              <span class="score-total">/ 124</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Revision" data-total="124"></span></div>
+                          <p class="score-status" data-status="Revision">Not attempted</p>
+
+                      </div>
+
+                      <!-- Repeated Questions -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Repeated Questions</h3><i class="fa-solid fa-repeat"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Repeated-Questions">0</span>
+                              <span class="score-total">/ 150</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Repeated-Questions" data-total="150"></span></div>
+                          <p class="score-status" data-status="Repeated-Questions">Not attempted</p>
+
+                      </div>
+
+                  </div>
+
+              </section>
+
+
+              <!-- Mock Test Scores -->
+              <section class="cpc-score-section">
+
+                  <div class="cpc-score-section-heading">
+
+                      <div>
+                          <h2><i class="fa-solid fa-graduation-cap"></i> Mock Test Scores</h2>
+                          <p>Your full-length CPC mock examination results.</p>
+                      </div>
+
+                  </div>
+
+                  <div class="cpc-score-grid">
+
+                      <!-- Mock Test - 1 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 1</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-1">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-1" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-1">Not attempted</p>
+
+                      </div>
+
+                      <!-- Mock Test - 2 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 2</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-2">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-2" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-2">Not attempted</p>
+
+                      </div>
+
+                      <!-- Mock Test - 3 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 3</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-3">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-3" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-3">Not attempted</p>
+
+                      </div>
+
+                      <!-- Mock Test - 4 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 4</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-4">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-4" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-4">Not attempted</p>
+
+                      </div>
+
+                      <!-- Mock Test - 5 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 5</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-5">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-5" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-5">Not attempted</p>
+
+                      </div>
+
+                      <!-- Mock Test - 6 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 6</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-6">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-6" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-6">Not attempted</p>
+
+                      </div>
+
+                      <!-- Mock Test - 7 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 7</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-7">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-7" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-7">Not attempted</p>
+
+                      </div>
+
+                      <!-- Mock Test - 8 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 8</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-8">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-8" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-8">Not attempted</p>
+
+                      </div>
+
+                      <!-- Mock Test - 9 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 9</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-9">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-9" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-9">Not attempted</p>
+
+                      </div>
+
+                      <!-- Mock Test - 10 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 10</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-10">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-10" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-10">Not attempted</p>
+
+                      </div>
+
+                      <!-- Mock Test - 11 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 11</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-11">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-11" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-11">Not attempted</p>
+
+                      </div>
+
+                      <!-- Mock Test - 12 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 12</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-12">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-12" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-12">Not attempted</p>
+
+                      </div>
+
+                      <!-- Mock Test - 13 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 13</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-13">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-13" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-13">Not attempted</p>
+
+                      </div>
+
+                      <!-- Mock Test - 14 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 14</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-14">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-14" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-14">Not attempted</p>
+
+                      </div>
+
+                      <!-- Mock Test - 15 -->
+                      <div class="score-card">
+
+                          <div class="score-card-top">
+                              <h3>Mock Test - 15</h3><i class="fa-solid fa-file-circle-check"></i>
+                          </div>
+
+                          <div class="score-value">
+                              <span class="score-number" id="Mock-Test-15">0</span>
+                              <span class="score-total">/ 100</span>
+                          </div>
+
+                          <div class="score-progress"><span data-score="Mock-Test-15" data-total="100"></span></div>
+                          <p class="score-status" data-status="Mock-Test-15">Not attempted</p>
+
+                      </div>
+
+                  </div>
+
+              </section>
+              
+          </main>
+
       </div>
-    </header>
-
-    <!-- Dashboard Sidebar -->
-    <div class="dashboard">
-      <aside class="sidebar" id="sidebar">
-        <ul>
-          <li><a href="dashboard_cpc.html"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
-
-          <!-- Dropdown Topic -->
-          <li class="dash-Topic-dropdown">
-            <a class="Topic-dropdown-btn"><i class="fa-solid fa-layer-group"></i> Topics 
-               <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
-            </a>
-            <ul class="Topic-dropdown-content">
-          <li><a href="topics_cpc.html">CPC Topic</a></li>
-      </ul>
-    </li>
 
 
-     <!-- Dropdown Course Materials -->
-          <li class="dash-Topic-dropdown">
-            <a class="Topic-dropdown-btn"><i class="fa-solid fa-folder-open"></i> Course Materials 
-               <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
-            </a>
-            <ul class="Topic-dropdown-content">
-          <li><a href="course_materials_cpc.html">CPC Course</a></li>
-      </ul>
-    </li>
-
-     <!-- Dropdown Course Videos -->
-          <li class="dash-Topic-dropdown">
-            <a class="Topic-dropdown-btn"><i class="fa-solid fa-video"></i> Course Videos 
-               <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
-            </a>
-            <ul class="Topic-dropdown-content">
-          <li><a href="course_video_cpc.html">CPC videos</a></li>
-      </ul>
-    </li>
+<!-- Javascript -->
+<script src="../config.js" defer></script>
+<script src="../main.js" defer></script>
 
 
-          <li><a href="tests_quiz_cpc.html"><i class="fa-solid fa-pen-to-square"></i> Test Assignments</a></li>
-          <li><a href="mock_test_cpc.html"><i class="fa-solid fa-book-open"></i> Mock Test</a></li>
-          <li><a href="test_score_cpc.html"><i class="fa-solid fa-chart-line"></i> Score %</a></li>
-          <li><a href="../login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
-        </ul>
-      </aside>
+<!-- Dashboard  sidebar full - Dropdown  -->
+<script>
 
-
-    <!-- CPC - Test Assignment Scores -->
-    <main class="test-quiz-content">
-
-     <h1>CPC - Test Assignment Scores</h1>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Introduction to CPC</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Introduction-to-CPC"></span> 
-            <span class="score-total"> / 25</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">0 Series</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="0-Series"></span> 
-            <span class="score-total"> / 55</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">1 Series</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="1-Series"></span> 
-            <span class="score-total"> / 55</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">2 Series</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="2-Series"></span> 
-            <span class="score-total"> / 55</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">3 Series Part - 1</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="3-Series-Part-1"></span> 
-            <span class="score-total"> / 55</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">3 Series Part - 2</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="3-Series-Part-2"></span> 
-            <span class="score-total"> / 55</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">4 Series</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="4-Series"></span> 
-            <span class="score-total"> / 55</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">5 Series Part - 1</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="5-Series-Part-1"></span> 
-            <span class="score-total"> / 55</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">5 Series Part - 2</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="5-Series-Part-2"></span> 
-            <span class="score-total"> / 55</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">6 Series Part - 1</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="6-Series-Part-1"></span> 
-            <span class="score-total"> / 55</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">6 Series Part - 2</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="6-Series-Part-2"></span> 
-            <span class="score-total"> / 55</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">7 Series</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="7-Series"></span> 
-            <span class="score-total"> / 55</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">8 Series</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="8-Series"></span> 
-            <span class="score-total"> / 55</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">9 Series</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="9-Series"></span> 
-            <span class="score-total"> / 55</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">99 Series</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="99-Series"></span> 
-            <span class="score-total"> / 55</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Modifiers</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Modifiers"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">ICD</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="ICD"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">HCPCS</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="HCPCS"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Coding Case Studies</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Coding-Case-Studies"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Revision</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Revision"></span> 
-            <span class="score-total"> / 124</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Repeated Questions</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Repeated-Questions"></span> 
-            <span class="score-total"> / 150</span>
-          </p>
-        </div>
-
-    </main>
-
-
-    <!-- CPC - Mock Test Scores -->
-    <main class="test-quiz-content">
-
-     <h1>CPC - Mock Test Scores</h1>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 1</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-1"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 2</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-2"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 3</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-3"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 4</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-4"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 5</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-5"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 6</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-6"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 7</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-7"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 8</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-8"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 9</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-9"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 10</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-10"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 11</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-11"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 12</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-12"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 13</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-13"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 14</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-14"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-        <div class="score-card">
-          <p>
-            <span class="test-name">Mock Test - 15</span>
-            <span class="colon">:</span>
-            <span class="score-number" id="Mock-Test-15"></span> 
-            <span class="score-total"> / 100</span>
-          </p>
-        </div>
-
-    </main>
-
-  </div>
-
-    <!-- Javascript -->
-    <script src="../config.js" defer></script>
-    <script src="../main.js" defer></script>
-
-    <!-- Dashboard  sidebar full - Dropdown  -->
-    <script>
     document.addEventListener("DOMContentLoaded", () => {
 
       const dropdownButtons = document.querySelectorAll(".Topic-dropdown-btn");
@@ -480,7 +971,9 @@
   });
 
 });
+
 </script>
+
 
 <!-- ========= Disable Right-Click on All Page ========== -->
 <script>
@@ -506,25 +999,31 @@
 
 </script>
 
+
 <!-- Header Profile Id  -->
 <script>
+
 const user = localStorage.getItem("loggedUser");
 
-if(user){
-  document.getElementById("username").textContent = user;
-}
+if(user){document.getElementById("username").textContent = user;}
+
 </script>
 
+
 <script>
-function logout(){
-  localStorage.removeItem("loggedUser");
-}
+
+function logout(){localStorage.removeItem("loggedUser");}
+
 </script>
+
+
+
+
+
 
 
 <!-- cpc Scores Test Assignment mark show  -->
-
-<script>
+<!-- <script>
 
 document.addEventListener("DOMContentLoaded", function(){
 
@@ -566,14 +1065,13 @@ element.textContent = score;
 
 });
 
-</script>
+</script> -->
 
 
 
 
 <!-- cpc Scores Mock Test mark show  -->
-
-<script>
+<!-- <script>
 
 document.addEventListener("DOMContentLoaded", function(){
 
@@ -609,8 +1107,89 @@ element.textContent = score;
 
 });
 
+</script> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const scoreTests = [
+        ["Introduction-to-CPC", 25],
+        ["0-Series", 55],
+        ["1-Series", 55],
+        ["2-Series", 55],
+        ["3-Series-Part-1", 55],
+        ["3-Series-Part-2", 55],
+        ["4-Series", 55],
+        ["5-Series-Part-1", 55],
+        ["5-Series-Part-2", 55],
+        ["6-Series-Part-1", 55],
+        ["6-Series-Part-2", 55],
+        ["7-Series", 55],
+        ["8-Series", 55],
+        ["9-Series", 55],
+        ["99-Series", 55],
+        ["Revision", 124],
+        ["Repeated-Questions", 150],
+
+        ...Array.from({ length: 15 }, (_, i) => [
+            `Mock-Test-${i + 1}`, 100
+        ])
+    ];
+
+    scoreTests.forEach(([test, total]) => {
+
+        const savedScore = localStorage.getItem(test + "Score");
+        const score = savedScore === null ? null : Number(savedScore);
+
+        const numberElement = document.getElementById(test);
+        const progressElement = document.querySelector(
+            `[data-score="${test}"]`
+        );
+        const statusElement = document.querySelector(
+            `[data-status="${test}"]`
+        );
+
+        if (numberElement) {
+            numberElement.textContent = score === null ? "—" : score;
+        }
+
+        if (progressElement) {
+            const percentage = score === null
+                ? 0
+                : Math.min(100, Math.max(0, (score / total) * 100));
+
+            progressElement.style.width = percentage + "%";
+        }
+
+        if (statusElement) {
+            if (score === null) {
+                statusElement.textContent = "Not attempted";
+            } else {
+                statusElement.textContent =
+                    "Completed • " + ((score / total) * 100).toFixed(1) + "%";
+            }
+        }
+
+    });
+
+});
+
 </script>
 
 
-  </body>
+</body>
 </html>

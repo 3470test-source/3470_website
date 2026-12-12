@@ -11083,8 +11083,8 @@ section h2::after {
 
 
 /* Main content */
-.cpc-mock-test {
-  margin-left: 200px; /* space for sidebar */
+/* .cpc-mock-test {
+  margin-left: 200px; 
   padding: 40px;
 }
 
@@ -11097,7 +11097,7 @@ section h2::after {
 
 .cpc-mock-test-links-container {
   display: grid;
-  grid-template-columns: repeat(2, 1fr); /* 2 equal-width columns */
+  grid-template-columns: repeat(2, 1fr);
   gap: 40px;
 }
 
@@ -11131,7 +11131,7 @@ section h2::after {
 
 .cpc-mock-test-assignment-card a:hover {
   background: #00695c;
-}
+} */
 
 
 /* ========================= */
