@@ -3939,21 +3939,17 @@ footer {
   display: flex;
 }
 
-.sidebar {
+/* .sidebar {
   width: 250px;
-  /* background-color: #34495e; */
-  /* background: linear-gradient(135deg, #01500e, #024e2f); */
-
   background: linear-gradient(180deg,#084a2a,#05352a);
   color: white;
   padding: 20px;
   min-height: calc(100vh - 60px);
   transition: transform 0.3s ease;
   flex-shrink: 0;
+} */
 
-}
-
-.sidebar ul {
+/* .sidebar ul {
   list-style: none;
   
 }
@@ -3982,14 +3978,14 @@ footer {
   text-align: center;
   color: #007bff;
   
-}
+} */
 
-  /* When hovered */
-.sidebar ul li a:hover {
+/* When hovered */
+/* .sidebar ul li a:hover {
   background-color: #026b38;
   border-radius: 5px;
 
-}
+} */
 
 /* Active link (optional highlight) */
 /* .sidebar ul li a.active {
@@ -3997,13 +3993,13 @@ footer {
 } */
 
 
-.sidebar ul li:nth-child(1) i { color: #00ff99; }  /* Dashboard */
-.sidebar ul li:nth-child(2) i { color: #00bfff; }  /* Topics */
-.sidebar ul li:nth-child(3) i { color: #ff9900; }  /* Course Materials */
-.sidebar ul li:nth-child(4) i { color: #ff6666; }  /* Videos */
-.sidebar ul li:nth-child(5) i { color: #c266ff; }  /* Tests */
-.sidebar ul li:nth-child(6) i { color: #33cc33; }  /* Score */
-.sidebar ul li:nth-child(7) i { color: #ff3333; }  /* Logout */
+/* .sidebar ul li:nth-child(1) i { color: #00ff99; } 
+.sidebar ul li:nth-child(2) i { color: #00bfff; } 
+.sidebar ul li:nth-child(3) i { color: #ff9900; } 
+.sidebar ul li:nth-child(4) i { color: #ff6666; } 
+.sidebar ul li:nth-child(5) i { color: #c266ff; } 
+.sidebar ul li:nth-child(6) i { color: #33cc33; } 
+.sidebar ul li:nth-child(7) i { color: #ff3333; }  */
 
 
 /* .sidebar ul li a:hover {

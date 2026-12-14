@@ -17,106 +17,27 @@
     <!-- KPI Chart  -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-    <style>
+<style>
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }    
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}    
 
-    body {
-      background: linear-gradient(120deg, #87aca3, #9cdbd2);
-    }
-
-    #username {
-      font-size:18px;
-      margin-top:2px;
-      color: rgb(8, 128, 175);
-    }
-
-    /* #welcomeUsername {
-      color:#087caf;
-      font-weight:600;
-    } */
-
-      .charts-container{
-        display:grid;
-        grid-template-columns:repeat(3,1fr);
-        gap:20px;
-        margin-top:30px;
-      }
-
-      .chart-box h3 {
-        margin-bottom:20px;
-        font-size: 22px;
-      }
-
-      .chart-box {
-        background:#fff;
-        padding:30px;
-        border-radius:10px;
-        box-shadow:0 2px 8px rgba(0,0,0,0.1);
-      }
-
-      .chart-box canvas {
-        width:100% !important;
-        max-height:250px;
-      }
-
-/* ========================= */
-/* 📱 TABLET (1024px & below) */
-/* ========================= */
-@media (max-width: 1024px) {
-  .charts-container {
-    grid-template-columns: repeat(2, 1fr);
-  }
+body {
+  background: linear-gradient(120deg, #87aca3, #9cdbd2);
 }
 
-/* ========================= */
-/* 📱 TABLET / LARGE MOBILE (768px) */
-/* ========================= */
-@media (max-width: 768px) {
-  .charts-container {
-    grid-template-columns: 1fr;
-  }
-
-  .chart-box {
-    padding: 20px;
-  }
-
-  .chart-box h3 {
-    font-size: 18px;
-  }
+#username {
+  font-size:18px;
+  margin-top:2px;
+  color: rgb(8, 128, 175);
 }
 
-/* ========================= */
-/* 📱 SMALL MOBILE (414px & below) */
-/* ========================= */
-@media (max-width: 414px) {
-  .charts-container {
-    grid-template-columns: 1fr;
-    gap: 15px;
-  }
+    
 
-  .chart-box {
-    padding: 15px;
-  }
-
-  .chart-box h3 {
-    font-size: 16px;
-  }
-}
-
-
-
-
-
-
-
-
-
-
+ 
 /* ===========================
       CPC MAIN DASHBOARD
 =========================== */
@@ -229,34 +150,19 @@
   height: 270px;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-/* =========================================
-   SECTION HEADINGS
-========================================= */
-
+/*--- SECTION HEADINGS ---*/
 .cpc-section-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
 }
 
 .cpc-section-heading h2 {
-    margin: 0 0 7px;
-    color: #173b65;
-    font-size: 23px;
-    font-weight: 700;
+  margin: 0 0 10px;
+  color: #173b65;
+  font-size: 23px;
+  font-weight: 700;
 }
 
 .cpc-section-heading h2::after {
@@ -264,232 +170,230 @@
 }
 
 .cpc-section-heading p {
-    margin: 0;
-    color: #718096;
-    font-size: 14px;
+  margin: 0;
+  color: #926608;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
 }
 
-/* =========================================
-   OVERVIEW CARDS
-========================================= */
-
+/*--- OVERVIEW CARDS ---*/
 .cpc-overview-section {
-    margin-bottom: 38px;
+  margin-bottom: 38px;
 }
 
 .cpc-overview-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
 }
 
 .cpc-overview-card {
-    display: flex;
-    align-items: flex-start;
-    gap: 18px;
-    min-width: 0;
-    padding: 25px 22px;
-    border: 1px solid #e8eef5;
-    border-radius: 13px;
-    background: #ffffff;
-    box-shadow: 0 4px 15px rgba(30, 64, 100, 0.05);
-    transition: 0.3s ease;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  min-width: 0;
+  padding: 25px 22px;
+  border: 1px solid #e8eef5;
+  border-radius: 13px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(30, 64, 100, 0.05);
+  transition: 0.3s ease;
 }
 
 .cpc-overview-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 9px 22px rgba(30, 64, 100, 0.11);
+  transform: translateY(-5px);
+  box-shadow: 0 9px 22px rgba(30, 64, 100, 0.11);
+  border-color: #760b8b;
 }
 
 .cpc-overview-icon {
-    display: flex;
-    flex-shrink: 0;
-    align-items: center;
-    justify-content: center;
-    width: 52px;
-    height: 52px;
-    border-radius: 12px;
-    font-size: 23px;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  font-size: 23px;
 }
 
 .topics-icon {
-    color: #2563eb;
-    background: #eaf1ff;
+  color: #2563eb;
+  background: #eaf1ff;
 }
 
 .materials-icon {
-    color: #dc623e;
-    background: #fff0e9;
+  color: #dc623e;
+  background: #fff0e9;
 }
 
 .videos-icon {
-    color: #089783;
-    background: #e5f8f3;
+  color: #089783;
+  background: #e5f8f3;
 }
 
 .cpc-overview-info {
-    min-width: 0;
+  min-width: 0;
 }
 
 .cpc-overview-info h3 {
-    margin: 2px 0 9px;
-    color: #203b5c;
-    font-size: 17px;
+  margin: 2px 0 9px;
+  color: #203b5c;
+  font-size: 17px;
 }
 
 .cpc-overview-info p {
-    min-height: 42px;
-    margin: 0 0 15px;
-    color: #758397;
-    font-size: 13px;
-    line-height: 1.6;
+  min-height: 40px;
+  margin: 0 0 15px;
+  color: #758397;
+  font-size: 13px;
+  line-height: 1.6;
 }
 
 .cpc-overview-info a {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    color: #087caf;
-    font-size: 13px;
-    font-weight: 700;
-    text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #087caf;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0.5px;
 }
 
 .cpc-overview-info a:hover {
-    color: #123c70;
+  color: #123c70;
 }
 
-/* =========================================
-   LEARNING JOURNEY
-========================================= */
-
+/*--- LEARNING JOURNEY ---*/
 .cpc-learning-section {
-    margin-bottom: 35px;
+  margin-bottom: 35px;
 }
 
 .cpc-learning-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 18px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
 }
 
 .cpc-learning-card {
-    position: relative;
-    min-width: 0;
-    padding: 24px 20px;
-    border: 1px solid #e8eef5;
-    border-radius: 13px;
-    background: #ffffff;
-    box-shadow: 0 4px 15px rgba(30, 64, 100, 0.04);
-    transition: 0.3s ease;
+  position: relative;
+  min-width: 0;
+  padding: 24px 20px;
+  border: 1px solid #e8eef5;
+  border-radius: 13px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(30, 64, 100, 0.04);
+  transition: 0.3s ease;
 }
 
 .cpc-learning-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 20px rgba(30, 64, 100, 0.09);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(30, 64, 100, 0.09);
+  border-color: #760b8b;
 }
 
 .cpc-step-number {
-    position: absolute;
-    top: 17px;
-    right: 18px;
-    color: #dce7f2;
-    font-size: 25px;
-    font-weight: 800;
+  position: absolute;
+  top: 17px;
+  right: 18px;
+  color: #cbdff3;
+  font-size: 25px;
+  font-weight: 800;
 }
 
 .cpc-learning-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 48px;
-    height: 48px;
-    margin-bottom: 18px;
-    border-radius: 11px;
-    background: #eaf5fb;
-    color: #087caf;
-    font-size: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 18px;
+  border-radius: 11px;
+  background: #eaf5fb;
+  color: #087caf;
+  font-size: 21px;
 }
 
 .cpc-learning-card h3 {
-    margin: 0 0 10px;
-    color: #203b5c;
-    font-size: 16px;
+  margin: 0 0 10px;
+  color: #203b5c;
+  font-size: 16px;
 }
 
 .cpc-learning-card p {
-    margin: 0;
-    color: #758397;
-    font-size: 13px;
-    line-height: 1.7;
+  margin: 0;
+  color: #758397;
+  font-size: 13px;
+  line-height: 1.7;
 }
 
-/* =========================================
-   STUDY REMINDER
-========================================= */
-
+/*--- STUDY REMINDER ---*/
 .cpc-study-reminder {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    padding: 23px 27px;
-    border: 1px solid #cceee6;
-    border-radius: 13px;
-    background: linear-gradient(110deg, #e9faf5, #f4fbff);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 23px 27px;
+  border: 1px solid #cceee6;
+  border-radius: 13px;
+  background: linear-gradient(110deg, #e9faf5, #f4fbff);
 }
 
 .cpc-reminder-icon {
-    display: flex;
-    flex-shrink: 0;
-    align-items: center;
-    justify-content: center;
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    background: #d2f3e9;
-    color: #07866e;
-    font-size: 22px;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #c7eee2;
+  color: #07866e;
+  font-size: 22px;
 }
 
 .cpc-reminder-content {
-    flex: 1;
-    min-width: 0;
+  flex: 1;
+  min-width: 0;
 }
 
 .cpc-reminder-content h3 {
-    margin: 0 0 6px;
-    color: #145c50;
-    font-size: 17px;
+  margin: 0 0 8px;
+  color: #145c50;
+  font-size: 17px;
 }
 
 .cpc-reminder-content p {
-    margin: 0;
-    color: #557a76;
-    font-size: 13px;
-    line-height: 1.6;
+  margin: 0;
+  color: #557a76;
+  font-size: 14px;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
 }
 
 .cpc-reminder-btn {
-    flex-shrink: 0;
-    padding: 11px 17px;
-    border-radius: 7px;
-    background: #087f70;
-    color: #ffffff;
-    font-size: 13px;
-    font-weight: 600;
-    text-decoration: none;
-    transition: 0.3s ease;
+  flex-shrink: 0;
+  padding: 10px 17px;
+  border-radius: 7px;
+  background: #087f70;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+  letter-spacing: 0.5px;
 }
 
 .cpc-reminder-btn:hover {
-    background: #075f55;
+  background: #075f55;
 }
 
-/* =========================================
-   TABLET RESPONSIVE
-========================================= */
 
+
+/*--- TABLET RESPONSIVE ---*/
 @media (max-width: 1024px) {
+
     .cpc-dashboard-main {
         padding: 25px;
     }
@@ -507,11 +411,10 @@
     }
 }
 
-/* =========================================
-   MOBILE RESPONSIVE
-========================================= */
 
+/*--- MOBILE RESPONSIVE ---*/
 @media (max-width: 768px) {
+
     .cpc-dashboard-main {
         padding: 20px 15px;
     }
@@ -558,11 +461,10 @@
     }
 }
 
-/* =========================================
-   SMALL MOBILE
-========================================= */
 
+/*--- SMALL MOBILE ---*/
 @media (max-width: 480px) {
+
     .cpc-dashboard-main {
         padding: 15px 12px;
     }
@@ -624,275 +526,650 @@
 
 
 
+/* =========================================
+    CPC PROFESSIONAL SIDEBAR DESIGN
+========================================= */
 
-    </style>
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  width: 265px;
+  min-height: calc(100vh - 78px);
+  padding: 15px 15px 15px;
+  background: linear-gradient(180deg, #033a2b 0%, #035c43 55%, #033f2e 100%) !important;
+  border-right: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 4px 0 18px rgba(16,43,73,0.10);
+  overflow-x: hidden;  
+}
+
+/*--- Sidebar Brand ---*/
+.cpc-sidebar-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 10px 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.384);
+  margin-bottom: 22px;
+}
+
+.cpc-sidebar-brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: linear-gradient(135deg,#066994,#18a9bd);
+  color: #ffffff;
+  font-size: 21px;
+}
+
+.cpc-sidebar-brand-text h3 {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.cpc-sidebar-brand-text p {
+  margin: 0;
+  color: #f8a305;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/*--- Section Labels ---*/
+.cpc-sidebar-section-title {
+  padding: 0 12px;
+  margin: 0 0 12px;
+  color: #f8a305;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/*--- Navigation ---*/
+.cpc-sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  padding: 0;
+  margin: 0 0 25px;
+  list-style: none;
+}
+
+.cpc-sidebar-menu li {
+  width: 100%;
+  list-style: none;
+}
+
+.cpc-sidebar-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  min-height: 40px;
+  padding: 12px 13px;
+  border-radius: 9px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.cpc-sidebar-link > i:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  flex-shrink: 0;
+  color: #8eacc9;
+  font-size: 16px;
+}
+
+.cpc-sidebar-link span {
+  flex: 1;
+}
+
+.cpc-sidebar-link:hover {
+  background: rgba(255,255,255,0.08);
+  color: #ffffff;
+}
+
+.cpc-sidebar-link:hover > i:first-child {
+  color: #ffffff;
+}
+
+/*--- Active Link ---*/
+.cpc-sidebar-link.active {
+  background: linear-gradient(110deg,#087caf,#139dbb);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 5px 14px rgba(0,0,0,0.15);
+}
+
+.cpc-sidebar-link.active > i:first-child {
+  color: #ffffff;
+}
+
+/*--- Dropdown Arrow ---*/
+.Topic-dropdown-arrow {
+  margin-left: auto;
+  color: #8da9c4;
+  font-size: 11px;
+  transition: transform 0.3s ease;
+}
+
+.Topic-dropdown-arrow.rotate {
+  transform: rotate(180deg);
+}
+
+/*--- Dropdown Submenu ---*/
+.Topic-dropdown-content {
+  display: none;
+  padding: 6px 0 5px 29px;
+  margin: 0;
+  list-style: none;
+}
+
+.Topic-dropdown-content.dash-topic-show {
+  display: block;
+}
+
+.Topic-dropdown-content li a {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 12px;
+  border-left: 2px solid #43a4f8;
+  border-radius: 0 7px 7px 0;
+  color: #b8cadd;
+  font-size: 12px;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.Topic-dropdown-content li a i {
+  color: #75b9d1;
+  font-size: 9px;
+}
+
+.Topic-dropdown-content li a:hover {
+  background: rgba(255,255,255,0.08);
+  border-left-color: #26c4d9;
+  color: #ffffff;
+}
+
+/*--- Sidebar Bottom ---*/
+.cpc-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 17px;
+  border-top: 1px solid rgba(255, 255, 255, 0.384);
+}
+
+.cpc-sidebar-support {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.123);
+}
+
+.cpc-support-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: rgba(8, 125, 175, 0.575);
+  color: #06d4f8;
+  font-size: 17px;
+}
+
+.cpc-sidebar-support h4 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.cpc-sidebar-support p {
+  margin: 0;
+  font-size: 11px;
+  color: #f8a305;
+  letter-spacing: 0.8px;
+  font-weight: 600;  
+}
+
+/*--- Logout ---*/
+.cpc-sidebar-logout {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 43px;
+  padding: 11px 13px;
+  border-radius: 8px;
+  color: #ffbcbc;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.cpc-sidebar-logout i {
+  width: 20px;
+  text-align: center;
+}
+
+.cpc-sidebar-logout:hover {
+  background: rgba(255,80,80,0.13);
+  color: #ffffff;
+}
+
+/*--- Version ---*/
+.cpc-sidebar-version {
+  padding: 15px 5px 3px;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: 0.8px;
+  color: #f8a305;
+}
+
+
+/*--- TABLET ---*/
+@media (max-width: 1024px) {
+
+    .sidebar {
+        width: 245px;
+    }
+}
+
+
+/*--- MOBILE SIDEBAR ---*/
+@media (max-width: 768px) {
+
+    .sidebar {
+        position: fixed !important;
+        top: 70px !important;
+        left: 0 !important;
+        z-index: 999 !important;
+
+        width: 270px !important;
+        height: calc(100dvh - 70px) !important;
+        min-height: 0 !important;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+
+    .sidebar.active {
+        transform: translateX(0) !important;
+    }
+
+    .cpc-sidebar-heading {
+        padding-bottom: 18px;
+    }
+
+    .cpc-sidebar-menu {
+        gap: 5px;
+    }
+}
+
+
+</style>
+
 
 </head>  
 <body class="dashboard-page no-right-click-3470">
 
-      <!-- top-header -->
-      <header class="header-top-dash">
+    <!-- top-header -->
+    <header class="header-top-dash">
 
-          <div class="left-section-dash">
-              <button type="button" class="menu-toggle-dash" id="menuToggle">☰</button>
-              <img src="../picture/Logo3470-health3 (2).jpg" alt="Logo" class="logo-dash"/>
-          </div>
+        <div class="left-section-dash">
+            <button type="button" class="menu-toggle-dash" id="menuToggle">☰</button>
+            <img src="../picture/Logo3470-health3 (2).jpg" alt="Logo" class="logo-dash"/>
+        </div>
 
-          <!-- Add title here -->
-          <h2 class="portal-title">Student Study Portal</h2>
+        <!-- Add title here -->
+        <h2 class="portal-title">Student Study Portal</h2>
 
-          <div class="right-section-dash">
+        <div class="right-section-dash">
         
-              <div class="profile-dropdown">
-                  <button id="profileBtn"><i class="fa-solid fa-user-gear"></i>
-                      <span id="username"></span>
-                  </button>
+            <div class="profile-dropdown">
+                <button id="profileBtn"><i class="fa-solid fa-user-gear"></i>
+                    <span id="username"></span>
+                </button>
 
-                  <div class="dropdown-menu" id="profileMenu">
-                      <a href="#"><i class="fas fa-cog"></i>Account Settings</a>
-                      <a href="#"><i class="fas fa-user"></i>Profile</a>
-                      <a href="../login.html" onclick="logout()"><i class="fas fa-sign-out-alt"></i>Logout</a>
-                  </div>
-              </div>
+                <div class="dropdown-menu" id="profileMenu">
+                    <a href="#"><i class="fas fa-cog"></i>Account Settings</a>
+                    <a href="#"><i class="fas fa-user"></i>Profile</a>
+                    <a href="../login.html" onclick="logout()"><i class="fas fa-sign-out-alt"></i>Logout</a>
+                </div>
+            </div>
 
-          </div>
+        </div>
 
-      </header>
-
-
-      <!-- Dashboard Sidebar -->
-      <div class="dashboard">
-
-          <aside class="sidebar" id="sidebar">
-
-              <ul>
-                  <li><a href="dashboard_cpc.html"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
-
-                  <!-- Dropdown Topic -->
-                  <li class="dash-Topic-dropdown">
-                      <a class="Topic-dropdown-btn"><i class="fa-solid fa-layer-group"></i> Topics 
-                          <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
-                      </a>
-
-                      <ul class="Topic-dropdown-content">
-                          <li><a href="topics_cpc.html">CPC Topic</a></li>
-                      </ul>
-                  </li>
-
-                  <!-- Dropdown Course Materials -->
-                  <li class="dash-Topic-dropdown">
-                      <a class="Topic-dropdown-btn"><i class="fa-solid fa-folder-open"></i> Course Materials 
-                          <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
-                      </a>
-
-                      <ul class="Topic-dropdown-content">
-                          <li><a href="course_materials_cpc.html">CPC Course</a></li>
-                      </ul>
-                  </li>
-
-                  <!-- Dropdown Course Videos -->
-                  <li class="dash-Topic-dropdown">
-                      <a class="Topic-dropdown-btn"><i class="fa-solid fa-video"></i> Course Videos 
-                          <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
-                      </a>
-
-                      <ul class="Topic-dropdown-content">
-                          <li><a href="course_video_cpc.html">CPC Videos</a></li>
-                      </ul>
-                  </li>
-
-                  <li><a href="tests_quiz_cpc.html"><i class="fa-solid fa-pen-to-square"></i> Test Assignments</a></li>
-                  <li><a href="mock_test_cpc.html"><i class="fa-solid fa-book-open"></i> Mock Test</a></li>
-                  <li><a href="test_score_cpc.html"><i class="fa-solid fa-chart-line"></i> Score %</a></li>
-                  <li><a href="../login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
-              </ul>
-
-          </aside>
+    </header>
 
 
-          <!-- =============== CPC MAIN DASHBOARD CONTENT =============== -->
-          <main class="cpc-dashboard-main">
+    <!-- Dashboard Sidebar -->
+    <div class="dashboard">
 
-              <!-- Welcome Section -->
-              <section class="cpc-welcome-section">
+        <!-- =============== CPC PROFESSIONAL SIDEBAR =============== -->
+        <aside class="sidebar" id="sidebar">
 
-                  <div class="cpc-welcome-content">
-                      <span class="cpc-welcome-label">3470 HEALTHCARE LEARNING PORTAL</span>
-                      <h1>Welcome back, <span id="welcomeUsername">Student</span> !</h1>
-                      <p>
+            <!-- Sidebar Header -->
+            <div class="cpc-sidebar-heading">
+
+                <div class="cpc-sidebar-brand-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <div class="cpc-sidebar-brand-text">
+                    <h3>3470 Healthcare</h3>
+                    <p>STUDENT LEARNING PORTAL</p>
+                </div>
+
+            </div>
+
+            <!-- Navigation Label -->
+            <div class="cpc-sidebar-section-title">MAIN MENU</div>
+
+                <ul class="cpc-sidebar-menu">
+
+                    <!-- Dashboard -->
+                    <li>
+                        <a href="dashboard_cpc.html" class="cpc-sidebar-link active"><i class="fa-solid fa-house"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+
+                    <!-- Topics -->
+                    <li class="dash-Topic-dropdown">
+                        <a class="Topic-dropdown-btn cpc-sidebar-link"><i class="fa-solid fa-layer-group"></i>
+                            <span>Topics</span><i class="fa-solid fa-chevron-down Topic-dropdown-arrow"></i>
+                        </a>
+
+                        <ul class="Topic-dropdown-content">
+                            <li>
+                                <a href="topics_cpc.html"><i class="fa-solid fa-circle-dot"></i>CPC Topic</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- Course Materials -->
+                    <li class="dash-Topic-dropdown">
+                        <a class="Topic-dropdown-btn cpc-sidebar-link"><i class="fa-solid fa-folder-open"></i>
+                            <span>Course Materials</span><i class="fa-solid fa-chevron-down Topic-dropdown-arrow"></i>
+                        </a>
+
+                        <ul class="Topic-dropdown-content">
+                            <li>
+                                <a href="course_materials_cpc.html"><i class="fa-solid fa-circle-dot"></i>CPC Course</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- Course Videos -->
+                    <li class="dash-Topic-dropdown">
+                        <a class="Topic-dropdown-btn cpc-sidebar-link"><i class="fa-solid fa-circle-play"></i>
+                            <span>Course Videos</span><i class="fa-solid fa-chevron-down Topic-dropdown-arrow"></i>
+                        </a>
+
+                        <ul class="Topic-dropdown-content">
+                            <li>
+                                <a href="course_video_cpc.html"><i class="fa-solid fa-circle-dot"></i>CPC Videos</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+            <!-- Assessment Section -->
+            <div class="cpc-sidebar-section-title">ASSESSMENTS</div>
+
+                <ul class="cpc-sidebar-menu">
+
+                    <li>
+                        <a href="tests_quiz_cpc.html" class="cpc-sidebar-link"><i class="fa-solid fa-clipboard-check"></i>
+                            <span>Test Assignments</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="mock_test_cpc.html" class="cpc-sidebar-link"><i class="fa-solid fa-file-circle-check"></i>
+                            <span>Mock Test</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="test_score_cpc.html" class="cpc-sidebar-link"><i class="fa-solid fa-chart-column"></i>
+                            <span>Score Report</span>
+                        </a>
+                    </li>
+
+                </ul>
+
+
+            <!-- Sidebar Bottom -->
+            <div class="cpc-sidebar-bottom">
+
+                <div class="cpc-sidebar-support">
+
+                    <div class="cpc-support-icon"><i class="fa-solid fa-book-medical"></i></div>
+                    <div>
+                        <h4>CPC Training</h4>
+                        <p>Keep learning every day!</p>
+                    </div>
+
+                </div>
+
+                <a href="../login.html" class="cpc-sidebar-logout" onclick="logout()">
+                    <i class="fa-solid fa-right-from-bracket"></i><span>Logout</span>
+                </a>
+
+                <div class="cpc-sidebar-version">3470 Healthcare &copy; 2026</div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- =============== CPC MAIN DASHBOARD CONTENT =============== -->
+        <main class="cpc-dashboard-main">
+
+            <!-- Welcome Section -->
+            <section class="cpc-welcome-section">
+
+                <div class="cpc-welcome-content">
+                    <span class="cpc-welcome-label">3470 HEALTHCARE LEARNING PORTAL</span>
+                    <h1>Welcome back, <span id="welcomeUsername">Student</span> !</h1>
+                    <p>
                         Continue your CPC learning journey. Access your topics,
                         study materials, and course videos from one place.
-                      </p>
+                    </p>
 
-                      <a href="topics_cpc.html" class="cpc-welcome-btn">Explore CPC Topics
-                          <i class="fa-solid fa-arrow-right"></i>
-                      </a>
-                  </div>
-
-                  <div class="cpc-welcome-illustration"><i class="fa-solid fa-graduation-cap"></i>
-                      <span class="cpc-illustration-circle circle-one"></span>
-                      <span class="cpc-illustration-circle circle-two"></span>
-                  </div>
-
-              </section>
-
-
-
-
-
-
-    <!-- Learning Overview -->
-    <section class="cpc-overview-section">
-
-        <div class="cpc-section-heading">
-            <div>
-                <h2>Learning Overview</h2>
-                <p>Your CPC learning resources at a glance.</p>
-            </div>
-        </div>
-
-        <div class="cpc-overview-grid">
-
-            <div class="cpc-overview-card">
-                <div class="cpc-overview-icon topics-icon">
-                    <i class="fa-solid fa-layer-group"></i>
-                </div>
-                <div class="cpc-overview-info">
-                    <h3>Course Topics</h3>
-                    <p>Explore your CPC modules and topics.</p>
-                    <a href="topics_cpc.html">
-                        View Topics <i class="fa-solid fa-arrow-right"></i>
+                    <a href="topics_cpc.html" class="cpc-welcome-btn">Explore CPC Topics
+                        <i class="fa-solid fa-arrow-right"></i>
                     </a>
                 </div>
-            </div>
 
-
-            <div class="cpc-overview-card">
-                <div class="cpc-overview-icon materials-icon">
-                    <i class="fa-solid fa-file-pdf"></i>
+                <div class="cpc-welcome-illustration"><i class="fa-solid fa-graduation-cap"></i>
+                    <span class="cpc-illustration-circle circle-one"></span>
+                    <span class="cpc-illustration-circle circle-two"></span>
                 </div>
-                <div class="cpc-overview-info">
-                    <h3>Course Materials</h3>
-                    <p>Access your PDF study notes and documents.</p>
-                    <a href="course_materials_cpc.html">
-                        View Materials <i class="fa-solid fa-arrow-right"></i>
-                    </a>
+
+            </section>
+
+
+            <!-- Learning Overview -->
+            <section class="cpc-overview-section">
+
+                <div class="cpc-section-heading">
+
+                    <div>
+                        <h2>Learning Overview</h2>
+                        <p>Your CPC learning resources at a glance.</p>
+                    </div>
+
                 </div>
-            </div>
+
+                <div class="cpc-overview-grid">
+
+                    <!-- Course Topics -->
+                    <div class="cpc-overview-card">
+                        <div class="cpc-overview-icon topics-icon">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+
+                        <div class="cpc-overview-info">
+                            <h3>Course Topics</h3>
+                            <p>Explore your CPC modules and topics.</p>
+                            <a href="topics_cpc.html">View Topics <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Course Materials -->
+                    <div class="cpc-overview-card">
+                        <div class="cpc-overview-icon materials-icon">
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </div>
+
+                        <div class="cpc-overview-info">
+                            <h3>Course Materials</h3>
+                            <p>Access your PDF study notes and documents.</p>
+                            <a href="course_materials_cpc.html">View Materials <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
 
 
-            <div class="cpc-overview-card">
-                <div class="cpc-overview-icon videos-icon">
-                    <i class="fa-solid fa-circle-play"></i>
+                    <div class="cpc-overview-card">
+                        <div class="cpc-overview-icon videos-icon">
+                            <i class="fa-solid fa-circle-play"></i>
+                        </div>
+
+                        <div class="cpc-overview-info">
+                            <h3>Course Videos</h3>
+                            <p>Watch CPC learning and training videos.</p>
+                            <a href="course_video_cpc.html">Watch Videos <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
                 </div>
-                <div class="cpc-overview-info">
-                    <h3>Course Videos</h3>
-                    <p>Watch CPC learning and training videos.</p>
-                    <a href="course_video_cpc.html">
-                        Watch Videos <i class="fa-solid fa-arrow-right"></i>
-                    </a>
+
+            </section>
+
+
+            <!-- Learning Journey -->
+            <section class="cpc-learning-section">
+
+                <div class="cpc-section-heading">
+
+                    <div>
+                        <h2>Your Learning Journey</h2>
+                        <p>Follow these steps to make the most of your CPC course.</p>
+                    </div>
+
                 </div>
-            </div>
 
-        </div>
-    </section>
+                <div class="cpc-learning-grid">
 
+                    <!-- Study Topics -->
+                    <div class="cpc-learning-card">
+                        <span class="cpc-step-number">01</span>
+                        <div class="cpc-learning-icon">
+                            <i class="fa-solid fa-book-open"></i>
+                        </div>
 
-    <!-- Learning Journey -->
-    <section class="cpc-learning-section">
+                        <h3>Study Topics</h3>
+                        <p>
+                            Start with your CPC topics and understand
+                            each learning module.
+                        </p>
+                    </div>
 
-        <div class="cpc-section-heading">
-            <div>
-                <h2>Your Learning Journey</h2>
-                <p>Follow these steps to make the most of your CPC course.</p>
-            </div>
-        </div>
+                    <!-- Read Materials -->
+                    <div class="cpc-learning-card">
+                        <span class="cpc-step-number">02</span>
+                        <div class="cpc-learning-icon">
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </div>
 
-        <div class="cpc-learning-grid">
+                        <h3>Read Materials</h3>
+                        <p>
+                            Review the PDF study materials to strengthen
+                            your course knowledge.
+                        </p>
+                    </div>
 
-            <div class="cpc-learning-card">
-                <span class="cpc-step-number">01</span>
-                <div class="cpc-learning-icon">
-                    <i class="fa-solid fa-book-open"></i>
+                    <!-- Watch Videos -->
+                    <div class="cpc-learning-card">
+                        <span class="cpc-step-number">03</span>
+                        <div class="cpc-learning-icon">
+                            <i class="fa-solid fa-video"></i>
+                        </div>
+
+                        <h3>Watch Videos</h3>
+                        <p>
+                            Learn through course videos and revise
+                            important concepts.
+                        </p>
+                    </div>
+
+                    <!-- Practice Tests -->
+                    <div class="cpc-learning-card">
+                        <span class="cpc-step-number">04</span>
+                        <div class="cpc-learning-icon">
+                            <i class="fa-solid fa-clipboard-check"></i>
+                        </div>
+
+                        <h3>Practice Tests</h3>
+                        <p>
+                            Complete your assignments and mock tests
+                            to evaluate your preparation.
+                        </p>
+                    </div>
+
                 </div>
-                <h3>Study Topics</h3>
-                <p>
-                    Start with your CPC topics and understand
-                    each learning module.
-                </p>
-            </div>
+
+            </section>
 
 
-            <div class="cpc-learning-card">
-                <span class="cpc-step-number">02</span>
-                <div class="cpc-learning-icon">
-                    <i class="fa-solid fa-file-pdf"></i>
+            <!-- Study Reminder -->
+            <section class="cpc-study-reminder">
+
+                <div class="cpc-reminder-icon">
+                    <i class="fa-solid fa-lightbulb"></i>
                 </div>
-                <h3>Read Materials</h3>
-                <p>
-                    Review the PDF study materials to strengthen
-                    your course knowledge.
-                </p>
-            </div>
 
-
-            <div class="cpc-learning-card">
-                <span class="cpc-step-number">03</span>
-                <div class="cpc-learning-icon">
-                    <i class="fa-solid fa-video"></i>
+                <div class="cpc-reminder-content">
+                    <h3>Keep Learning, Keep Growing!</h3>
+                    <p>
+                        Consistent study and regular revision will help you
+                        build confidence throughout your CPC training.
+                    </p>
                 </div>
-                <h3>Watch Videos</h3>
-                <p>
-                    Learn through course videos and revise
-                    important concepts.
-                </p>
-            </div>
 
+                <a href="course_materials_cpc.html" class="cpc-reminder-btn">Start Studying</a>
 
-            <div class="cpc-learning-card">
-                <span class="cpc-step-number">04</span>
-                <div class="cpc-learning-icon">
-                    <i class="fa-solid fa-clipboard-check"></i>
-                </div>
-                <h3>Practice Tests</h3>
-                <p>
-                    Complete your assignments and mock tests
-                    to evaluate your preparation.
-                </p>
-            </div>
+            </section>
 
-        </div>
-    </section>
+        </main>
 
-
-    <!-- Study Reminder -->
-    <section class="cpc-study-reminder">
-        <div class="cpc-reminder-icon">
-            <i class="fa-solid fa-lightbulb"></i>
-        </div>
-
-        <div class="cpc-reminder-content">
-            <h3>Keep Learning, Keep Growing!</h3>
-            <p>
-                Consistent study and regular revision will help you
-                build confidence throughout your CPC training.
-            </p>
-        </div>
-
-        <a href="course_materials_cpc.html" class="cpc-reminder-btn">
-            Start Studying
-        </a>
-    </section>
-
-</main>
-<!-- =============== END CPC MAIN DASHBOARD CONTENT =============== -->
-
-
-
-
-          
-      
-</div>
+    </div>
 
 
 <!-- Javascript -->
@@ -982,145 +1259,6 @@ localStorage.removeItem("loggedUserName");
 </script>
 
 
-<!-- KPI Chart -->
-<!-- <script>
-
-/*---- topicsChart ----*/
-new Chart(document.getElementById("topicsChart"), {
-type: "doughnut",
-data: {
-labels: ["Completed","Remaining"],
-datasets: [{
-data: [5,5],
-backgroundColor: ["#28a745","#dee2e6"]
-}]
-},
-
-options:{
-responsive:true,
-plugins:{
-legend:{
-position:"bottom"
-}
-}
-}
-});
-
-
-/*---- materialsChart ----*/
-new Chart(document.getElementById("materialsChart"), {
-type: "polarArea",
-data: {
-labels: ["PDF","Slides","Docs","Case Study"],
-datasets: [{
-data: [10,7,5,3],
-backgroundColor: [
-"#17a2b8",
-"#007bff",
-"#ffc107",
-"#28a745"
-]
-}]
-},
-options:{
-responsive:true,
-plugins:{
-legend:{
-position:"bottom"
-}
-}
-}
-});
-
-
-/*---- videosChart ----*/
-new Chart(document.getElementById("videosChart"), {
-type: "doughnut",
-data: {
-labels: ["Watched","Not Watched"],
-datasets: [{
-data: [7,3],
-backgroundColor: ["#ffc107","#dee2e6"]
-}]
-},
-options:{
-responsive:true,
-plugins:{
-legend:{
-position:"bottom"
-}
-}
-}
-});
-
-
-/*---- assignmentChart ----*/
-new Chart(document.getElementById("assignmentChart"), {
-type: "pie",
-data: {
-labels: ["Submitted","Pending"],
-datasets: [{
-data: [4,2],
-backgroundColor: ["#28a745","#dc3545"]
-}]
-},
-options:{
-responsive:true,
-plugins:{
-legend:{
-position:"bottom"
-}
-}
-}
-});
-
-
-/*---- mockChart ----*/
-new Chart(document.getElementById("mockChart"), {
-type: "bar",
-data: {
-labels: ["Mock 1","Mock 2","Mock 3"],
-datasets: [{
-label:"Marks",
-data:[65,75,82],
-backgroundColor:"#007bff"
-}]
-},
-options:{
-responsive:true,
-plugins:{
-legend:{
-position:"bottom"
-}
-}
-}
-});
-
-
-/*---- scoreChart ----*/
-new Chart(document.getElementById("scoreChart"), {
-type: "line",
-data: {
-labels: ["Test1","Test2","Test3","Test4"],
-datasets: [{
-label:"Score %",
-data:[70,75,80,82],
-borderColor:"#007bff",
-fill:false
-}]
-},
-options:{
-responsive:true,
-plugins:{
-legend:{
-position:"bottom"
-}
-}
-}
-});
-
-
-</script> -->
 
 
 <script>
