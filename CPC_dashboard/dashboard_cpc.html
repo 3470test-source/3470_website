@@ -29,11 +29,11 @@ body {
   background: linear-gradient(120deg, #87aca3, #9cdbd2);
 }
 
-#username {
+/* #username {
   font-size:18px;
   margin-top:2px;
   color: rgb(8, 128, 175);
-}
+} */
 
     
 
@@ -829,35 +829,430 @@ body {
 }
 
 
+
+
+
+/* =============================
+     PROFESSIONAL HEADER 
+============================= */
+
+.header-top-dash {
+  position: relative;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  min-height: 92px;
+  padding: 10px 28px;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+  gap: 15px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(6, 78, 59, 0.10);
+}
+
+/*--- LEFT SECTION ---*/
+.left-section-dash {
+  display: flex;
+  align-items: center;
+  gap: 120px;
+  min-width: 0;
+}
+
+/*--- MENU BUTTON ---*/
+.menu-toggle-dash {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 10px;
+  background: #ecfdf5;
+  color: #047857;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.menu-toggle-dash:hover {
+  background: #047857;
+  color: #ffffff;
+  transform: scale(1.04);
+}
+
+/*--- LOGO ---*/
+.header-logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo-dash {
+  display: block;
+  width: auto;
+  height: 85px;
+  object-fit: contain;
+}
+
+/*--- CENTER SECTION ---*/
+.header-title-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-width: 0;
+}
+
+.portal-title {
+  margin: 0;
+  color: #077230;
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.header-subtitle {
+  margin-top: 10px;
+  color: #059669;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/*--- RIGHT SECTION ---*/
+.right-section-dash {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 0;
+}
+
+.profile-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/*--- PROFILE BUTTON ---*/
+.profile-header-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border: 1px solid #d1fae5;
+  border-radius: 12px;
+  background: #f0fdf4;
+  color: #065f46;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.profile-header-btn:hover {
+  background: #dcfce7;
+  border-color: #10b981;
+}
+
+/*--- PROFILE ICON ---*/
+.profile-icon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #047857;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+/*--- PROFILE USER DETAILS ---*/
+.profile-user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  min-width: 0;
+}
+
+.profile-label {
+  color: #0b56c0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+#username {
+  display: block;
+  max-width: 160px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: #065f46;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.profile-arrow {
+  color: #047857;
+  font-size: 11px;
+  margin-left: 3px;
+}
+
+/*--- PROFILE DROPDOWN ---*/
+.profile-dropdown .dropdown-menu {
+  display: none !important;
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 2000;
+  width: 220px;
+  padding: 10px;
+  border: 1px solid #e1eee7;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(0, 60, 40, 0.452);
+}
+
+.profile-dropdown .dropdown-menu a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 7px;
+  color: #334155;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.profile-dropdown .dropdown-menu.show {
+  display: block !important;
+}
+
+.profile-dropdown .dropdown-menu a i {
+  width: 18px;
+  color: #059669;
+}
+
+.profile-dropdown .dropdown-menu a:hover {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.profile-menu-divider {
+  height: 1px;
+  margin: 6px 5px;
+  background: #c8dcf5;
+}
+
+
+
+/*--- TABLET RESPONSIVE ---*/
+@media (max-width: 768px) {
+
+    .header-top-dash {
+        min-height: 72px;
+        padding: 8px 15px;
+        grid-template-columns: auto 1fr auto;
+        gap: 10px;
+    }
+
+    .left-section-dash {
+        gap: 8px;
+    }
+
+    .menu-toggle-dash {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+    }
+
+    .logo-dash {
+        width: 42px;
+        height: 42px;
+    }
+
+    .portal-title {
+        font-size: 12px;
+    }
+
+    .header-subtitle {
+        font-size: 8px;
+        letter-spacing: 1.3px;
+    }
+
+    .profile-header-btn {
+        padding: 5px;
+        border-radius: 50%;
+    }
+
+    .profile-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .profile-user-info,
+    .profile-arrow {
+        display: none;
+    }
+}
+
+
+/*--- SMALL MOBILE ---*/
+@media (max-width: 480px) {
+
+    .header-top-dash {
+        min-height: 65px;
+        padding: 7px 10px;
+        gap: 5px;
+    }
+
+    .left-section-dash {
+        gap: 6px;
+    }
+
+    .menu-toggle-dash {
+        width: 34px;
+        height: 34px;
+        font-size: 17px;
+    }
+
+    .logo-dash {
+        width: 35px;
+        height: 35px;
+    }
+
+    .portal-title {
+        font-size: 12px;
+        letter-spacing: 0;
+    }
+
+    .header-subtitle {
+        margin-top: 3px;
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .profile-icon {
+        width: 33px;
+        height: 33px;
+        font-size: 14px;
+    }
+}
+
+
+/*--- MOBILE HEADER AND SIDEBAR LAYERING ---*/
+@media (max-width: 768px) {
+
+    .header-top-dash {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .sidebar {
+        z-index: 900;
+    }
+
+    .menu-toggle-dash {
+        position: relative;
+        z-index: 1001;
+    }
+}
+
+
+
+/*--- MOBILE SIDEBAR POSITION FIX ---*/
+@media (max-width: 768px) {
+  
+    .sidebar {
+        position: fixed !important;
+
+        top: 84px !important;
+        left: 0;
+
+        height: calc(100dvh - 74px) !important;
+        max-height: calc(100dvh - 74px);
+
+        width: 250px;
+        max-width: 85vw;
+
+        z-index: 4000 !important;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+    }
+
+    .cpc-dashboard-main {
+        min-width: 0;
+        width: 100%;
+    }
+}
+
+
 </style>
 
 
 </head>  
 <body class="dashboard-page no-right-click-3470">
 
-    <!-- top-header -->
+    <!-- ================ PROFESSIONAL HEADER ================ -->
     <header class="header-top-dash">
 
+        <!-- LEFT SECTION -->
         <div class="left-section-dash">
-            <button type="button" class="menu-toggle-dash" id="menuToggle">☰</button>
-            <img src="../picture/Logo3470-health3 (2).jpg" alt="Logo" class="logo-dash"/>
+
+            <!-- Mobile Menu Button -->
+            <button type="button" class="menu-toggle-dash" id="menuToggle" aria-label="Toggle sidebar">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Institute Logo -->
+            <a href="dashboard_cpc.html" class="header-logo-link">
+                <img src="../picture/Logo3470-health3-removebg-preview.png" alt="3470 Healthcare Logo" class="logo-dash">
+            </a>
+
         </div>
 
-        <!-- Add title here -->
-        <h2 class="portal-title">Student Study Portal</h2>
+        <!-- CENTER SECTION -->
+        <div class="header-title-section">
 
+            <h2 class="portal-title">Student Learning Management System</h2>
+            <span class="header-subtitle">CPC TRAINING PROGRAM</span>
+
+        </div>
+
+        <!-- RIGHT SECTION -->
         <div class="right-section-dash">
-        
+
             <div class="profile-dropdown">
-                <button id="profileBtn"><i class="fa-solid fa-user-gear"></i>
-                    <span id="username"></span>
+
+                <button type="button" id="profileBtn" class="profile-header-btn">
+                    <span class="profile-icon"><i class="fa-solid fa-user"></i></span>
+
+                    <span class="profile-user-info">
+                        <span class="profile-label">Welcome</span>
+                        <span id="username">Student</span>
+                    </span>
+
+                    <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
                 </button>
 
+                <!-- Profile Dropdown -->
                 <div class="dropdown-menu" id="profileMenu">
-                    <a href="#"><i class="fas fa-cog"></i>Account Settings</a>
-                    <a href="#"><i class="fas fa-user"></i>Profile</a>
-                    <a href="../login.html" onclick="logout()"><i class="fas fa-sign-out-alt"></i>Logout</a>
+
+                    <a href="#"><i class="fa-solid fa-gear"></i>Account Settings</a>
+                    <a href="#"><i class="fa-solid fa-user"></i>My Profile</a>
+
+                    <div class="profile-menu-divider"></div>
+
+                    <a href="../login.html" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i>Logout</a>
+
                 </div>
+
             </div>
 
         </div>
@@ -1267,6 +1662,68 @@ localStorage.removeItem("loggedUserName");
 if(nameElement){
     nameElement.textContent = userName || "Student";
 }
+</script>
+
+
+
+
+
+
+
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+
+    const profileBtn = document.getElementById("profileBtn");
+    const profileMenu = document.getElementById("profileMenu");
+
+    if (!profileBtn || !profileMenu) return;
+
+    // Initially keep dropdown closed
+    profileMenu.classList.remove("show");
+    profileBtn.classList.remove("active");
+    profileBtn.setAttribute("aria-expanded", "false");
+
+    // Toggle dropdown on button click
+    profileBtn.addEventListener("click", function (event) {
+
+        event.stopPropagation();
+
+        const isOpen = profileMenu.classList.toggle("show");
+
+        profileBtn.classList.toggle("active", isOpen);
+        profileBtn.setAttribute("aria-expanded", String(isOpen));
+
+    });
+
+    // Close dropdown when clicking outside
+    document.addEventListener("click", function (event) {
+
+        if (!event.target.closest(".profile-dropdown")) {
+
+            profileMenu.classList.remove("show");
+            profileBtn.classList.remove("active");
+            profileBtn.setAttribute("aria-expanded", "false");
+
+        }
+
+    });
+
+    // Close dropdown using Escape key
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") {
+
+            profileMenu.classList.remove("show");
+            profileBtn.classList.remove("active");
+            profileBtn.setAttribute("aria-expanded", "false");
+
+        }
+
+    });
+
+});
 </script>
 
 

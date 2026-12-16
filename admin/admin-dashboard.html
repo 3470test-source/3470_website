@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3470 HealthCare & Medical Coding Training Institute | LMS Admin Dashboard</title>
+
+    <!-- Css - Styles -->
+    <link rel="stylesheet" href="css/admin-styles.css">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="../picture/Logo3470-health3 (2).jpg" type="image/x-icon">
+
+    <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .lms-admin-body {
+      background: linear-gradient(120deg, #87aca3, #9cdbd2);
+    }
+
+    .lms-admin-layout {
+      display: flex;
+      min-height: 100vh;
+    }
+
+
+
+
+
+
+
+
+
+
+/*--- SIDEBAR ---*/
+.lms-admin-sidebar {
+  width: 270px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #103d2b, #092c20);
+  color: #fff;
+  overflow-y: auto;
+  transition: transform 0.3s ease;
+}
+
+.lms-admin-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 24px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.226);
+}
+
+.lms-admin-brand img {
+  object-fit: contain;
+  background: #fff;
+  border-radius: 10px;
+  padding: 3px;
+  width: auto;
+  height: 50px;
+}
+
+.lms-admin-brand h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.5px;
+}
+
+.lms-admin-brand p {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  margin-top: 8px;
+  color: #ffe711;
+}
+
+.lms-admin-menu-title {
+  padding: 20px 20px 9px;
+  color: #ffe711;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.lms-admin-nav {
+  padding: 0 12px;
+}
+
+.lms-admin-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 46px;
+  padding: 11px 13px;
+  margin-bottom: 5px;
+  color: #d3e5da;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: 0.25s ease;
+  letter-spacing: 0.8px;
+}
+
+.lms-admin-nav-link i {
+  width: 19px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.lms-admin-nav-link:hover {
+  background: rgba(255,255,255,0.10);
+  color: white;
+}
+
+.lms-admin-nav-link.active {
+  background: #1c9b64;
+  color: white;
+  box-shadow: 0 5px 14px rgba(0,0,0,0.15);
+}
+
+.lms-admin-menu-count {
+  margin-left: auto;
+  background: #e5a63b;
+  color: #ff0000;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 7px;
+  border-radius: 20px;
+}
+
+.lms-admin-sidebar-bottom {
+  margin-top: auto;
+  padding: 15px 12px 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.226);
+}
+
+.lms-admin-logout {
+  color: #ffc5bd;
+}
+
+.lms-admin-logout:hover {
+  background: rgba(255,90,70,0.15);
+  color: #fff;
+}
+
+
+
+
+/*--- MAIN AREA ---*/
+.lms-admin-main-area {
+  flex: 1;
+  min-width: 0;
+  margin-left: 270px;
+}
+
+/*--- HEADER ---*/
+.lms-admin-header {
+  min-height: 82px;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #fff;
+  border-bottom: 1px solid #e4ece7;
+  box-shadow: 0 2px 10px rgba(20,60,40,0.04);
+}
+
+.lms-admin-header-left,
+.lms-admin-header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.lms-admin-header-left h1 {
+  color: #11814f;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.lms-admin-header-left p {
+  margin-top: 8px;
+  color: #a17909;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.lms-admin-menu-toggle {
+  display: none;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background: #eaf5ee;
+  color: #17613d;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.lms-admin-notification {
+  width: 40px;
+  height: 40px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  color: #315b46;
+  background: #e1f5e8;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.lms-admin-notification:hover {
+  color: white;
+  background-color: rgb(123, 156, 235);
+}
+
+.lms-admin-notification span {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  display: grid;
+  place-items: center;
+  background: #e34f4f;
+  color: #fff;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.lms-admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 17px;
+  border-left: 1px solid #e4ece7;
+}
+
+.lms-admin-avatar {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  background: #d9f1e3;
+  color: #17613d;
+  border-radius: 50%;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.lms-admin-profile h4 {
+  color: #11814f;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.lms-admin-profile p {
+  margin-top: 5px;
+  color: #a17909;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*--- DASHBOARD CONTENT ---*/
+.lms-admin-content {
+  padding: 30px;
+  max-width: 1600px;
+  margin: auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.lms-admin-welcome {
+  min-height: 190px;
+  padding: 30px 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: linear-gradient(110deg, #124c34, #19895b);
+
+  /* background: linear-gradient(120deg, #123c70, #087caf); */
+  border-radius: 15px;
+  color: #fff;
+  box-shadow: 0 8px 22px rgba(19,91,57,0.13);
+}
+
+
+
+
+
+
+.lms-admin-welcome span {
+  color: #b9e6ca;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.lms-admin-welcome h2 {
+  margin: 13px 0 9px;
+  font-size: 25px;
+}
+
+.lms-admin-welcome p {
+  max-width: 600px;
+  color: #e1f1e7;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.lms-admin-welcome-icon {
+  width: 105px;
+  height: 105px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(255,255,255,0.13);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 25px;
+  color: #fff;
+  font-size: 48px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* SUMMARY CARDS */
+.lms-admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.lms-admin-stat-card {
+  min-width: 0;
+  padding: 21px 17px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #fff;
+  border: 1px solid #e8efea;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(25,65,43,0.04);
+}
+
+.lms-admin-stat-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  font-size: 19px;
+}
+
+.lms-admin-stat-icon.students {
+  background: #e6f0ff;
+  color: #3975cf;
+}
+
+.lms-admin-stat-icon.active {
+  background: #e1f7e9;
+  color: #199456;
+}
+
+.lms-admin-stat-icon.requests {
+  background: #fff1df;
+  color: #dc8b28;
+}
+
+.lms-admin-stat-icon.results {
+  background: #f0eaff;
+  color: #8656c9;
+}
+
+.lms-admin-stat-card p {
+  color: #748279;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.lms-admin-stat-card h3 {
+  margin: 6px 0 4px;
+  color: #174d35;
+  font-size: 25px;
+}
+
+.lms-admin-stat-card span {
+  color: #9aa59e;
+  font-size: 10px;
+}
+
+/* SECTIONS */
+
+.lms-admin-section {
+  margin-top: 30px;
+}
+
+.lms-admin-section-heading {
+  margin-bottom: 17px;
+}
+
+.lms-admin-section-heading h2 {
+  color: #194c35;
+  font-size: 19px;
+}
+
+.lms-admin-section-heading p {
+  margin-top: 6px;
+  color: #849188;
+  font-size: 12px;
+}
+
+/* QUICK ACTIONS */
+
+.lms-admin-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.lms-admin-action-card {
+  min-width: 0;
+  padding: 22px 18px;
+  background: #fff;
+  border: 1px solid #e6eee8;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.lms-admin-action-card:hover {
+  transform: translateY(-4px);
+  border-color: #7ac49a;
+  box-shadow: 0 9px 22px rgba(20,90,55,0.08);
+}
+
+.lms-admin-action-card > i {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  background: #e6f5eb;
+  color: #198653;
+  border-radius: 11px;
+  font-size: 18px;
+}
+
+.lms-admin-action-card h3 {
+  margin-top: 17px;
+  color: #28533b;
+  font-size: 13px;
+}
+
+.lms-admin-action-card p {
+  margin-top: 8px;
+  color: #87938b;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* RECENT ACTIVITIES */
+
+.lms-admin-empty-state {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #e6eee8;
+  border-radius: 12px;
+  text-align: center;
+  padding: 25px;
+}
+
+.lms-admin-empty-state i {
+  color: #91bda2;
+  font-size: 30px;
+}
+
+.lms-admin-empty-state h3 {
+  margin-top: 13px;
+  color: #345944;
+  font-size: 14px;
+}
+
+.lms-admin-empty-state p {
+  margin-top: 7px;
+  color: #8c9991;
+  font-size: 11px;
+}
+
+.lms-admin-footer {
+  padding: 25px 0 5px;
+  color: #87938b;
+  font-size: 11px;
+  text-align: center;
+}
+
+/* MOBILE OVERLAY */
+
+.lms-admin-overlay {
+  display: none;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .lms-admin-stats-grid,
+  .lms-admin-actions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lms-admin-content {
+    padding: 24px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .lms-admin-sidebar {
+    transform: translateX(-100%);
+    box-shadow: 8px 0 25px rgba(0,0,0,0.12);
+  }
+
+  .lms-admin-sidebar.show {
+    transform: translateX(0);
+  }
+
+  .lms-admin-main-area {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .lms-admin-menu-toggle {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+
+  .lms-admin-header {
+    min-height: 72px;
+    padding: 12px 16px;
+    position: sticky;
+    top: 0;
+    z-index: 800;
+  }
+
+  .lms-admin-header-left {
+    gap: 10px;
+  }
+
+  .lms-admin-header-left h1 {
+    font-size: 15px;
+  }
+
+  .lms-admin-header-left p {
+    font-size: 10px;
+  }
+
+  .lms-admin-header-right {
+    gap: 10px;
+  }
+
+  .lms-admin-profile {
+    padding-left: 10px;
+  }
+
+  .lms-admin-profile h4 {
+    display: none;
+  }
+
+  .lms-admin-profile p {
+    display: none;
+  }
+
+  .lms-admin-content {
+    padding: 18px 14px;
+  }
+
+  .lms-admin-welcome {
+    min-height: 160px;
+    padding: 23px 19px;
+  }
+
+  .lms-admin-welcome h2 {
+    font-size: 20px;
+  }
+
+  .lms-admin-welcome p {
+    font-size: 11px;
+  }
+
+  .lms-admin-welcome-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 28px;
+    border-radius: 16px;
+  }
+
+  .lms-admin-overlay.show {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 900;
+    background: rgba(0,0,0,0.45);
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+  .lms-admin-stats-grid,
+  .lms-admin-actions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lms-admin-stat-card {
+    padding: 17px;
+  }
+
+  .lms-admin-welcome-icon {
+    display: none;
+  }
+
+  .lms-admin-header-left h1 {
+    font-size: 13px;
+  }
+
+  .lms-admin-notification {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+</style>
+
+
+
+
+
+</head>
+<body class="lms-admin-body">
+
+    <div class="lms-admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="lms-admin-sidebar" id="adminSidebar">
+
+            <div class="lms-admin-brand">
+                <img src="../picture/Logo3470-health3-removebg-preview.png" alt="3470 Healthcare Logo">
+        
+                <div>
+                  <h2>3470 Healthcare</h2>
+                  <p>LMS ADMIN PANEL</p>
+                </div>
+
+            </div>
+
+            <!-- MAIN MENU -->
+            <div class="lms-admin-menu-title">MAIN MENU</div>
+
+                <nav class="lms-admin-nav">
+
+                    <a href="admin-dashboard.html" class="lms-admin-nav-link active"><i class="fa-solid fa-gauge-high"></i>
+                        <span>Dashboard</span>
+                    </a>
+
+                    <a href="student-management.html" class="lms-admin-nav-link"><i class="fa-solid fa-users"></i>
+                        <span>Student Management</span>
+                    </a>
+
+                    <a href="create-student-login.html" class="lms-admin-nav-link"><i class="fa-solid fa-user-plus"></i>
+                        <span>Create Student Login</span>
+                    </a>
+
+                    <a href="course-video-requests.html" class="lms-admin-nav-link"><i class="fa-solid fa-video"></i>
+                        <span>Course Video Requests</span>
+                    </a>
+
+                <!-- ACADEMIC MANAGEMENT -->
+                <div class="lms-admin-menu-title">ACADEMIC MANAGEMENT</div>
+
+                    <a href="test-assignments.html" class="lms-admin-nav-link"><i class="fa-solid fa-clipboard-list"></i>
+                        <span>Test Assignments</span>
+                    </a>
+
+                    <a href="mock-test-management.html" class="lms-admin-nav-link"><i class="fa-solid fa-file-circle-check"></i>
+                        <span>Mock Test Management</span>
+                    </a>
+
+                    <a href="student-results.html" class="lms-admin-nav-link"><i class="fa-solid fa-chart-column"></i>
+                        <span>Student Results & Reports</span>
+                    </a>
+
+                    <a href="course-completion.html" class="lms-admin-nav-link"><i class="fa-solid fa-graduation-cap"></i>
+                        <span>Course Completion</span>
+                    </a>
+
+                <!-- SYSTEM -->
+                <div class="lms-admin-menu-title">SYSTEM</div>
+
+                    <a href="notifications.html" class="lms-admin-nav-link"><i class="fa-solid fa-bell"></i>
+                        <span>Notifications</span>
+                        <span class="lms-admin-menu-count">5</span>
+                    </a>
+
+                    <a href="settings.html" class="lms-admin-nav-link"><i class="fa-solid fa-gear"></i>
+                        <span>Settings</span>
+                    </a>
+
+                </nav>
+
+              <div class="lms-admin-sidebar-bottom">
+
+                  <a href="#" class="lms-admin-nav-link lms-admin-logout" id="adminLogout">
+                      <i class="fa-solid fa-right-from-bracket"></i><span>Logout</span>
+                  </a>
+
+              </div>
+
+        </aside>
+
+
+        <!-- MAIN AREA -->
+        <div class="lms-admin-main-area">
+
+            <!-- HEADER -->
+            <header class="lms-admin-header">
+
+                <div class="lms-admin-header-left">
+                    <button class="lms-admin-menu-toggle" id="adminMenuToggle" aria-label="Open navigation menu" aria-expanded="false">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                    <div>
+                        <h1>LMS Admin Dashboard</h1>
+                        <p>Manage students, courses and academic activities</p>
+                    </div>
+                </div>
+
+                <div class="lms-admin-header-right">
+
+                    <a href="notifications.html" class="lms-admin-notification" aria-label="Notifications">
+                        <i class="fa-regular fa-bell"></i><span>0</span>
+                    </a>
+
+                    <div class="lms-admin-profile">
+
+                        <div class="lms-admin-avatar">A</div>
+                        <div>
+                            <h4>Administrator</h4>
+                            <p>Super Admin</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+        <!-- MOBILE SIDEBAR OVERLAY -->
+        <div class="lms-admin-overlay" id="adminOverlay"></div>
+
+            <!-- DASHBOARD CONTENT -->
+            <main class="lms-admin-content">
+
+                <section class="lms-admin-welcome">
+
+                    <div>
+                        <span>3470 HEALTHCARE LEARNING MANAGEMENT SYSTEM</span>
+                        <h2>Welcome to Admin Dashboard</h2>
+                        <p>
+                          Monitor student accounts, course activities,
+                          test results and learning progress.
+                        </p>
+                    </div>
+
+                    <div class="lms-admin-welcome-icon">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+
+                </section>
+
+
+                <!-- SUMMARY CARDS -->
+                <section class="lms-admin-stats-grid">
+
+                    <!-- Total Students -->
+                    <div class="lms-admin-stat-card">
+
+                        <div class="lms-admin-stat-icon students"><i class="fa-solid fa-users"></i></div>
+                        <div>
+                            <p>Total Students</p>
+                            <h3 id="totalStudents">--</h3>
+                            <span>Registered students</span>
+                        </div>
+
+                    </div>
+
+                    <!-- Active Accounts -->
+                    <div class="lms-admin-stat-card">
+
+                        <div class="lms-admin-stat-icon active"><i class="fa-solid fa-user-check"></i></div>
+                        <div>
+                            <p>Active Accounts</p>
+                            <h3 id="activeStudents">--</h3>
+                            <span>Students with active login</span>
+                        </div>
+
+                    </div>
+
+                    <!-- Video Requests -->
+                    <div class="lms-admin-stat-card">
+
+                        <div class="lms-admin-stat-icon requests"><i class="fa-solid fa-video"></i></div>
+                        <div>
+                            <p>Video Requests</p>
+                            <h3 id="pendingVideoRequests">--</h3>
+                            <span>Pending requests</span>
+                        </div>
+
+                    </div>
+
+                    <!-- Test Submissions -->
+                    <div class="lms-admin-stat-card">
+
+                        <div class="lms-admin-stat-icon results"><i class="fa-solid fa-chart-line"></i></div>
+                        <div>
+                            <p>Test Submissions</p>
+                            <h3 id="totalTestSubmissions">--</h3>
+                            <span>Submitted test results</span>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                
+
+        <!-- QUICK ACTIONS -->
+        <!-- <section class="lms-admin-section">
+
+          <div class="lms-admin-section-heading">
+            <div>
+              <h2>Quick Actions</h2>
+              <p>Access frequently used admin functions</p>
+            </div>
+          </div>
+
+          <div class="lms-admin-actions-grid">
+
+            <a href="create-student-login.html"
+               class="lms-admin-action-card">
+              <i class="fa-solid fa-user-plus"></i>
+              <h3>Create Student Login</h3>
+              <p>Create a new student account and login credentials.</p>
+            </a>
+
+            <a href="student-management.html"
+               class="lms-admin-action-card">
+              <i class="fa-solid fa-users-gear"></i>
+              <h3>Manage Students</h3>
+              <p>View, update and manage student accounts.</p>
+            </a>
+
+            <a href="course-video-requests.html"
+               class="lms-admin-action-card">
+              <i class="fa-solid fa-video"></i>
+              <h3>Video Requests</h3>
+              <p>Review and manage student course video requests.</p>
+            </a>
+
+            <a href="student-results.html"
+               class="lms-admin-action-card">
+              <i class="fa-solid fa-square-poll-vertical"></i>
+              <h3>Student Results</h3>
+              <p>Check assignment and mock test marks.</p>
+            </a>
+
+          </div>
+        </section> -->
+
+        <!-- RECENT ACTIVITY -->
+        <!-- <section class="lms-admin-section">
+          <div class="lms-admin-section-heading">
+            <div>
+              <h2>Recent Activities</h2>
+              <p>Latest LMS activity will appear here</p>
+            </div>
+          </div>
+
+          <div class="lms-admin-empty-state">
+            <i class="fa-solid fa-inbox"></i>
+            <h3>No activities available</h3>
+            <p>Recent student and course activities will be displayed here.</p>
+          </div>
+        </section>
+
+        <footer class="lms-admin-footer">
+          © 2026 3470 Healthcare. All Rights Reserved.
+        </footer>
+
+      </main> -->
+    </div>
+  </div>
+
+  <script src="js/admin-dashboard.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script>
+
+// =====================================
+// 3470 HEALTHCARE LMS ADMIN DASHBOARD
+// =====================================
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const sidebar = document.getElementById("adminSidebar");
+  const menuToggle = document.getElementById("adminMenuToggle");
+  const overlay = document.getElementById("adminOverlay");
+
+  // OPEN / CLOSE SIDEBAR
+  function openSidebar() {
+    sidebar.classList.add("show");
+    overlay.classList.add("show");
+    menuToggle.setAttribute("aria-expanded", "true");
+  }
+
+  function closeSidebar() {
+    sidebar.classList.remove("show");
+    overlay.classList.remove("show");
+    menuToggle.setAttribute("aria-expanded", "false");
+  }
+
+  if (menuToggle && sidebar && overlay) {
+
+    menuToggle.addEventListener("click", function () {
+
+      if (sidebar.classList.contains("show")) {
+        closeSidebar();
+      } else {
+        openSidebar();
+      }
+
+    });
+
+    overlay.addEventListener("click", closeSidebar);
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        closeSidebar();
+      }
+    });
+
+    // Close sidebar after selecting a menu link on mobile
+    sidebar.querySelectorAll(".lms-admin-nav-link").forEach(function (link) {
+      link.addEventListener("click", function () {
+        if (window.innerWidth <= 768) {
+          closeSidebar();
+        }
+      });
+    });
+
+    // Reset mobile sidebar state when returning to desktop
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 768) {
+        closeSidebar();
+      }
+    });
+  }
+
+  // LOGOUT PLACEHOLDER
+  const logoutButton = document.getElementById("adminLogout");
+
+  if (logoutButton) {
+    logoutButton.addEventListener("click", function (event) {
+      event.preventDefault();
+
+      const confirmLogout = confirm(
+        "Are you sure you want to logout?"
+      );
+
+      if (confirmLogout) {
+        // Connect this to the admin authentication
+        // and session-clearing logic in a later step.
+        alert("Admin logout will be connected in the authentication step.");
+      }
+    });
+  }
+
+});
+
+</script>
+
+
+</body>
+</html>

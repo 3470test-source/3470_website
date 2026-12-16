@@ -14,79 +14,26 @@
     <!-- Font Awesome CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
 
-    <style>
+<style>
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    body {
-      background: linear-gradient(120deg, #87aca3, #9cdbd2);
-    }
+body {
+  background: linear-gradient(120deg, #87aca3, #9cdbd2);
+}
 
-    #username {
-      font-size:18px;
-      margin-top:2px;
-      color: rgb(8, 128, 175);
-    }
+/* #username {
+  font-size:18px;
+  margin-top:2px;
+  color: rgb(8, 128, 175);
+} */
 
 
-      /*--- Enter the test score ---*/
-
-      /* .cpc-test-assignment-card .score-box {
-        display:flex;
-        gap:10px;
-        margin-top:10px;
-      }
-
-      .cpc-test-assignment-card .score-input {
-        width:150px;
-        padding:8px;
-        border:1px solid #ccc;
-        border-radius:6px;
-        font-size:13px;
-      }
-
-      .cpc-test-assignment-card .score-input:focus {
-        border: 1px solid #0aa06e;   
-        outline: none;               
-        box-shadow: 0 0 0 3px rgba(10, 160, 110, 0.15); 
-      }
-
-      .cpc-test-assignment-card .save-btn {
-        width:150px;
-        padding:8px;
-        background:#007bff;
-        color:white;
-        border:none;
-        border-radius:5px;
-        cursor:pointer;
-      }
-
-      .cpc-test-assignment-card .save-btn:hover {
-        background:#0056b3;
-      }
-
-      .score-box p{
-        margin-top:12px;
-        padding:10px 14px;
-        background:#e8f5e9;
-        border-left:4px solid #2e7d32;
-        border-radius:6px;
-        font-size:16px;
-        font-weight:600;
-        color:#1b5e20;
-        display:inline-block;
-      } */
-    
       
-
-
-
-
-
 /* =========================================
     CPC TEST ASSIGNMENTS - MAIN CONTENT
 ========================================= */
@@ -324,90 +271,862 @@
 }
 
 
+
+
+/* =========================================
+    CPC PROFESSIONAL SIDEBAR DESIGN
+========================================= */
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  width: 265px;
+  min-height: calc(100vh - 78px);
+  padding: 15px 15px 15px;
+  background: linear-gradient(180deg, #033a2b 0%, #035c43 55%, #033f2e 100%) !important;
+  border-right: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 4px 0 18px rgba(16,43,73,0.10);
+  overflow-x: hidden;  
+}
+
+/*--- Sidebar Brand ---*/
+.cpc-sidebar-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 10px 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.384);
+  margin-bottom: 22px;
+}
+
+.cpc-sidebar-brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: linear-gradient(135deg,#066994,#18a9bd);
+  color: #ffffff;
+  font-size: 21px;
+}
+
+.cpc-sidebar-brand-text h3 {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.cpc-sidebar-brand-text p {
+  margin: 0;
+  color: #f8a305;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/*--- Section Labels ---*/
+.cpc-sidebar-section-title {
+  padding: 0 12px;
+  margin: 0 0 12px;
+  color: #f8a305;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/*--- Navigation ---*/
+.cpc-sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  padding: 0;
+  margin: 0 0 25px;
+  list-style: none;
+}
+
+.cpc-sidebar-menu li {
+  width: 100%;
+  list-style: none;
+}
+
+.cpc-sidebar-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  min-height: 40px;
+  padding: 12px 13px;
+  border-radius: 9px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.cpc-sidebar-link > i:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  flex-shrink: 0;
+  color: #8eacc9;
+  font-size: 16px;
+}
+
+.cpc-sidebar-link span {
+  flex: 1;
+}
+
+.cpc-sidebar-link:hover {
+  background: rgba(255,255,255,0.08);
+  color: #ffffff;
+}
+
+.cpc-sidebar-link:hover > i:first-child {
+  color: #ffffff;
+}
+
+/*--- Active Link ---*/
+.cpc-sidebar-link.active {
+  background: linear-gradient(110deg,#087caf,#139dbb);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 5px 14px rgba(0,0,0,0.15);
+}
+
+.cpc-sidebar-link.active > i:first-child {
+  color: #ffffff;
+}
+
+/*--- Dropdown Arrow ---*/
+.Topic-dropdown-arrow {
+  margin-left: auto;
+  color: #8da9c4;
+  font-size: 11px;
+  transition: transform 0.3s ease;
+}
+
+.Topic-dropdown-arrow.rotate {
+  transform: rotate(180deg);
+}
+
+/*--- Dropdown Submenu ---*/
+.Topic-dropdown-content {
+  display: none;
+  padding: 6px 0 5px 29px;
+  margin: 0;
+  list-style: none;
+}
+
+.Topic-dropdown-content.dash-topic-show {
+  display: block;
+}
+
+.Topic-dropdown-content li a {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 12px;
+  border-left: 2px solid #43a4f8;
+  border-radius: 0 7px 7px 0;
+  color: #b8cadd;
+  font-size: 12px;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.Topic-dropdown-content li a i {
+  color: #75b9d1;
+  font-size: 9px;
+}
+
+.Topic-dropdown-content li a:hover {
+  background: rgba(255,255,255,0.08);
+  border-left-color: #26c4d9;
+  color: #ffffff;
+}
+
+/*--- Sidebar Bottom ---*/
+.cpc-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 17px;
+  border-top: 1px solid rgba(255, 255, 255, 0.384);
+}
+
+.cpc-sidebar-support {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.123);
+}
+
+.cpc-support-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: rgba(8, 125, 175, 0.575);
+  color: #06d4f8;
+  font-size: 17px;
+}
+
+.cpc-sidebar-support h4 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.cpc-sidebar-support p {
+  margin: 0;
+  font-size: 11px;
+  color: #f8a305;
+  letter-spacing: 0.8px;
+  font-weight: 600;  
+}
+
+/*--- Logout ---*/
+.cpc-sidebar-logout {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 43px;
+  padding: 11px 13px;
+  border-radius: 8px;
+  color: #ffbcbc;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.cpc-sidebar-logout i {
+  width: 20px;
+  text-align: center;
+}
+
+.cpc-sidebar-logout:hover {
+  background: rgba(255,80,80,0.13);
+  color: #ffffff;
+}
+
+/*--- Version ---*/
+.cpc-sidebar-version {
+  padding: 15px 5px 3px;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: 0.8px;
+  color: #f8a305;
+}
+
+
+/*--- TABLET ---*/
+@media (max-width: 1024px) {
+
+    .sidebar {
+        width: 245px;
+    }
+}
+
+
+/*--- MOBILE SIDEBAR ---*/
+@media (max-width: 768px) {
+
+    .sidebar {
+        position: fixed !important;
+        top: 70px !important;
+        left: 0 !important;
+        z-index: 999 !important;
+
+        width: 270px !important;
+        height: calc(100dvh - 70px) !important;
+        min-height: 0 !important;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+
+    .sidebar.active {
+        transform: translateX(0) !important;
+    }
+
+    .cpc-sidebar-heading {
+        padding-bottom: 18px;
+    }
+
+    .cpc-sidebar-menu {
+        gap: 5px;
+    }
+}
+
+
+
+
+
+
+/* =============================
+     PROFESSIONAL HEADER 
+============================= */
+
+.header-top-dash {
+  position: relative;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  min-height: 92px;
+  padding: 10px 28px;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+  gap: 15px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(6, 78, 59, 0.10);
+}
+
+/*--- LEFT SECTION ---*/
+.left-section-dash {
+  display: flex;
+  align-items: center;
+  gap: 120px;
+  min-width: 0;
+}
+
+/*--- MENU BUTTON ---*/
+.menu-toggle-dash {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 10px;
+  background: #ecfdf5;
+  color: #047857;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.menu-toggle-dash:hover {
+  background: #047857;
+  color: #ffffff;
+  transform: scale(1.04);
+}
+
+/*--- LOGO ---*/
+.header-logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo-dash {
+  display: block;
+  width: auto;
+  height: 85px;
+  object-fit: contain;
+}
+
+/*--- CENTER SECTION ---*/
+.header-title-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-width: 0;
+}
+
+.portal-title {
+  margin: 0;
+  color: #077230;
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.header-subtitle {
+  margin-top: 10px;
+  color: #059669;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/*--- RIGHT SECTION ---*/
+.right-section-dash {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 0;
+}
+
+.profile-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/*--- PROFILE BUTTON ---*/
+.profile-header-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border: 1px solid #d1fae5;
+  border-radius: 12px;
+  background: #f0fdf4;
+  color: #065f46;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.profile-header-btn:hover {
+  background: #dcfce7;
+  border-color: #10b981;
+}
+
+/*--- PROFILE ICON ---*/
+.profile-icon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #047857;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+/*--- PROFILE USER DETAILS ---*/
+.profile-user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  min-width: 0;
+}
+
+.profile-label {
+  color: #0b56c0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+#username {
+  display: block;
+  max-width: 160px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: #065f46;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.profile-arrow {
+  color: #047857;
+  font-size: 11px;
+  margin-left: 3px;
+}
+
+/*--- PROFILE DROPDOWN ---*/
+.profile-dropdown .dropdown-menu {
+  display: none !important;
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  z-index: 2000;
+  width: 220px;
+  padding: 10px;
+  border: 1px solid #e1eee7;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(0, 60, 40, 0.452);
+}
+
+.profile-dropdown .dropdown-menu a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 7px;
+  color: #334155;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.profile-dropdown .dropdown-menu.show {
+  display: block !important;
+}
+
+.profile-dropdown .dropdown-menu a i {
+  width: 18px;
+  color: #059669;
+}
+
+.profile-dropdown .dropdown-menu a:hover {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.profile-menu-divider {
+  height: 1px;
+  margin: 6px 5px;
+  background: #c8dcf5;
+}
+
+
+
+/*--- TABLET RESPONSIVE ---*/
+@media (max-width: 768px) {
+
+    .header-top-dash {
+        min-height: 72px;
+        padding: 8px 15px;
+        grid-template-columns: auto 1fr auto;
+        gap: 10px;
+    }
+
+    .left-section-dash {
+        gap: 8px;
+    }
+
+    .menu-toggle-dash {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+    }
+
+    .logo-dash {
+        width: 42px;
+        height: 42px;
+    }
+
+    .portal-title {
+        font-size: 12px;
+    }
+
+    .header-subtitle {
+        font-size: 8px;
+        letter-spacing: 1.3px;
+    }
+
+    .profile-header-btn {
+        padding: 5px;
+        border-radius: 50%;
+    }
+
+    .profile-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .profile-user-info,
+    .profile-arrow {
+        display: none;
+    }
+}
+
+
+/*--- SMALL MOBILE ---*/
+@media (max-width: 480px) {
+
+    .header-top-dash {
+        min-height: 65px;
+        padding: 7px 10px;
+        gap: 5px;
+    }
+
+    .left-section-dash {
+        gap: 6px;
+    }
+
+    .menu-toggle-dash {
+        width: 34px;
+        height: 34px;
+        font-size: 17px;
+    }
+
+    .logo-dash {
+        width: 35px;
+        height: 35px;
+    }
+
+    .portal-title {
+        font-size: 12px;
+        letter-spacing: 0;
+    }
+
+    .header-subtitle {
+        margin-top: 3px;
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .profile-icon {
+        width: 33px;
+        height: 33px;
+        font-size: 14px;
+    }
+}
+
+
+/*--- MOBILE HEADER AND SIDEBAR LAYERING ---*/
+@media (max-width: 768px) {
+
+    .header-top-dash {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .sidebar {
+        z-index: 900;
+    }
+
+    .menu-toggle-dash {
+        position: relative;
+        z-index: 1001;
+    }
+}
+
+
+
+/*--- MOBILE SIDEBAR POSITION FIX ---*/
+@media (max-width: 768px) {
+  
+    .sidebar {
+        position: fixed !important;
+
+        top: 84px !important;
+        left: 0;
+
+        height: calc(100dvh - 74px) !important;
+        max-height: calc(100dvh - 74px);
+
+        width: 250px;
+        max-width: 85vw;
+
+        z-index: 4000 !important;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+    }
+
+    .cpc-dashboard-main {
+        min-width: 0;
+        width: 100%;
+    }
+}
+
 </style>
 
     
 </head>
 <body class="dashboard-page no-right-click-3470">
 
-        <!-- top-header -->
+        <!-- ================ PROFESSIONAL HEADER ================ -->
         <header class="header-top-dash">
 
+            <!-- LEFT SECTION -->
             <div class="left-section-dash">
-                <button type="submit" class="menu-toggle-dash" id="menuToggle">☰</button>
-                <img src="../picture/Logo3470-health3 (2).jpg" alt="Logo" class="logo-dash"/>
+
+                <!-- Mobile Menu Button -->
+                <button type="button" class="menu-toggle-dash" id="menuToggle" aria-label="Toggle sidebar">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <!-- Institute Logo -->
+                <a href="dashboard_cpc.html" class="header-logo-link">
+                    <img src="../picture/Logo3470-health3-removebg-preview.png" alt="3470 Healthcare Logo" class="logo-dash">
+                </a>
+
             </div>
 
-            <!-- Add title here -->
-            <h2 class="portal-title">Student Study Portal</h2>
+            <!-- CENTER SECTION -->
+            <div class="header-title-section">
 
-                <div class="right-section-dash">
+                <h2 class="portal-title">Student Learning Management System</h2>
+                <span class="header-subtitle">CPC TRAINING PROGRAM</span>
 
-                    <div class="profile-dropdown">
-                        <button id="profileBtn"><i class="fa-solid fa-user-gear"></i>
-                            <span id="username"></span>
-                        </button>
+            </div>
 
-                        <div class="dropdown-menu" id="profileMenu">
-                            <a href="#"><i class="fas fa-cog"></i>Account Settings</a>
-                            <a href="#"><i class="fas fa-user"></i>Profile</a>
-                            <a href="../login.html" onclick="logout()"><i class="fas fa-sign-out-alt"></i>Logout</a>
-                        </div>
+            <!-- RIGHT SECTION -->
+            <div class="right-section-dash">
+
+                <div class="profile-dropdown">
+
+                    <button type="button" id="profileBtn" class="profile-header-btn">
+                        <span class="profile-icon"><i class="fa-solid fa-user"></i></span>
+
+                        <span class="profile-user-info">
+                            <span class="profile-label">Welcome</span>
+                            <span id="username">Student</span>
+                        </span>
+
+                        <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+                    </button>
+
+                    <!-- Profile Dropdown -->
+                    <div class="dropdown-menu" id="profileMenu">
+
+                        <a href="#"><i class="fa-solid fa-gear"></i>Account Settings</a>
+                        <a href="#"><i class="fa-solid fa-user"></i>My Profile</a>
+
+                        <div class="profile-menu-divider"></div>
+
+                        <a href="../login.html" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i>Logout</a>
+ 
                     </div>
 
                 </div>
 
+            </div>
+
         </header>
-
-
+ 
+        
         <!-- Dashboard Sidebar -->
         <div class="dashboard">
 
+            <!-- =============== CPC PROFESSIONAL SIDEBAR =============== -->
             <aside class="sidebar" id="sidebar">
-                <ul>
-                    <li><a href="dashboard_cpc.html"><i class="fa-solid fa-chart-pie"></i> Dashboard</a></li>
 
-                    <!-- Dropdown Topic -->
-                    <li class="dash-Topic-dropdown">
-                        <a class="Topic-dropdown-btn"><i class="fa-solid fa-layer-group"></i> Topics 
-                            <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
-                        </a>
+                <!-- Sidebar Header -->
+                <div class="cpc-sidebar-heading">
 
-                        <ul class="Topic-dropdown-content">
-                            <li><a href="topics_cpc.html">CPC Topic</a></li>
-                        </ul>
-                    </li>
+                    <div class="cpc-sidebar-brand-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <div class="cpc-sidebar-brand-text">
+                        <h3>3470 Healthcare</h3>
+                        <p>STUDENT LEARNING PORTAL</p>
+                    </div>
+
+                </div>
+
+                <!-- Navigation Label -->
+                <div class="cpc-sidebar-section-title">MAIN MENU</div>
+
+                    <ul class="cpc-sidebar-menu">
+
+                        <!-- Dashboard -->
+                        <li>
+                            <a href="dashboard_cpc.html" class="cpc-sidebar-link active"><i class="fa-solid fa-house"></i>
+                                <span>Dashboard</span>
+                            </a>
+                        </li>
+
+                        <!-- Topics -->
+                        <li class="dash-Topic-dropdown">
+                            <a class="Topic-dropdown-btn cpc-sidebar-link"><i class="fa-solid fa-layer-group"></i>
+                                <span>Topics</span><i class="fa-solid fa-chevron-down Topic-dropdown-arrow"></i>
+                            </a>
+
+                            <ul class="Topic-dropdown-content">
+                                <li>
+                                    <a href="topics_cpc.html"><i class="fa-solid fa-circle-dot"></i>CPC Topic</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Course Materials -->
+                        <li class="dash-Topic-dropdown">
+                            <a class="Topic-dropdown-btn cpc-sidebar-link"><i class="fa-solid fa-folder-open"></i>
+                                <span>Course Materials</span><i class="fa-solid fa-chevron-down Topic-dropdown-arrow"></i>
+                            </a>
+
+                            <ul class="Topic-dropdown-content">
+                                <li>
+                                    <a href="course_materials_cpc.html"><i class="fa-solid fa-circle-dot"></i>CPC Course</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- Course Videos -->
+                        <li class="dash-Topic-dropdown">
+                            <a class="Topic-dropdown-btn cpc-sidebar-link"><i class="fa-solid fa-circle-play"></i>
+                                <span>Course Videos</span><i class="fa-solid fa-chevron-down Topic-dropdown-arrow"></i>
+                            </a>
+
+                            <ul class="Topic-dropdown-content">
+                                <li>
+                                    <a href="course_video_cpc.html"><i class="fa-solid fa-circle-dot"></i>CPC Videos</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                    </ul>
+
+                <!-- Assessment Section -->
+                <div class="cpc-sidebar-section-title">ASSESSMENTS</div>
+
+                    <ul class="cpc-sidebar-menu">
+
+                        <li>
+                            <a href="tests_quiz_cpc.html" class="cpc-sidebar-link"><i class="fa-solid fa-clipboard-check"></i>
+                                <span>Test Assignments</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="mock_test_cpc.html" class="cpc-sidebar-link"><i class="fa-solid fa-file-circle-check"></i>
+                                <span>Mock Test</span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="test_score_cpc.html" class="cpc-sidebar-link"><i class="fa-solid fa-chart-column"></i>
+                                <span>Score Report</span>
+                            </a>
+                        </li> 
+
+                    </ul>
 
 
-                    <!-- Dropdown Course Materials -->
-                    <li class="dash-Topic-dropdown">
-                        <a class="Topic-dropdown-btn"><i class="fa-solid fa-folder-open"></i> Course Materials 
-                            <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
-                        </a>
+                    <!-- Sidebar Bottom -->
+                    <div class="cpc-sidebar-bottom">
 
-                        <ul class="Topic-dropdown-content">
-                            <li><a href="course_materials_cpc.html">CPC Course</a></li>
-                        </ul>
-                    </li>
+                        <div class="cpc-sidebar-support">
 
+                        <div class="cpc-support-icon"><i class="fa-solid fa-book-medical"></i></div>
+                        <div>
+                            <h4>CPC Training</h4>
+                            <p>Keep learning every day!</p>
+                        </div>
 
-                    <!-- Dropdown Course Videos -->
-                    <li class="dash-Topic-dropdown">
-                        <a class="Topic-dropdown-btn"><i class="fa-solid fa-video"></i> Course Videos 
-                            <i class="fa-solid fa-angle-down Topic-dropdown-arrow"></i>
-                        </a>
+                    </div>
 
-                        <ul class="Topic-dropdown-content">
-                            <li><a href="course_video_cpc.html">CPC videos</a></li>
-                        </ul>
-                    </li>
+                    <a href="../login.html" class="cpc-sidebar-logout" onclick="logout()">
+                        <i class="fa-solid fa-right-from-bracket"></i><span>Logout</span>
+                    </a>
 
+                    <div class="cpc-sidebar-version">3470 Healthcare &copy; 2026</div>
 
-                    <li><a href="tests_quiz_cpc.html"><i class="fa-solid fa-pen-to-square"></i> Test Assignments</a></li>
-                    <li><a href="mock_test_cpc.html"><i class="fa-solid fa-book-open"></i> Mock Test</a></li>
-                    <li><a href="test_score_cpc.html"><i class="fa-solid fa-chart-line"></i> Score %</a></li>
-                    <li><a href="../login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
-                </ul>
+                </div>
+
             </aside>
 
 
@@ -907,6 +1626,66 @@ document.addEventListener("DOMContentLoaded", () => {
 </script>
 
 
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+
+    const profileBtn = document.getElementById("profileBtn");
+    const profileMenu = document.getElementById("profileMenu");
+
+    if (!profileBtn || !profileMenu) return;
+
+    // Initially keep dropdown closed
+    profileMenu.classList.remove("show");
+    profileBtn.classList.remove("active");
+    profileBtn.setAttribute("aria-expanded", "false");
+
+    // Toggle dropdown on button click
+    profileBtn.addEventListener("click", function (event) {
+
+        event.stopPropagation();
+
+        const isOpen = profileMenu.classList.toggle("show");
+
+        profileBtn.classList.toggle("active", isOpen);
+        profileBtn.setAttribute("aria-expanded", String(isOpen));
+
+    });
+
+    // Close dropdown when clicking outside
+    document.addEventListener("click", function (event) {
+
+        if (!event.target.closest(".profile-dropdown")) {
+
+            profileMenu.classList.remove("show");
+            profileBtn.classList.remove("active");
+            profileBtn.setAttribute("aria-expanded", "false");
+
+        }
+
+    });
+
+    // Close dropdown using Escape key
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") {
+
+            profileMenu.classList.remove("show");
+            profileBtn.classList.remove("active");
+            profileBtn.setAttribute("aria-expanded", "false");
+
+        }
+
+    });
+
+});
+</script>
+
+
 </body>
 </html>
+
+
+
 
