@@ -1,0 +1,1769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3470 HealthCare & Medical Coding Training Institute | Student Management</title>
+
+    <!-- Css - Styles -->
+    <link rel="stylesheet" href="css/admin-styles.css">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="../picture/Logo3470-health3 (2).jpg" type="image/x-icon">
+
+    <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .lms-admin-body {
+      background: linear-gradient(120deg, #87aca3, #9cdbd2);
+    }
+
+    .lms-admin-layout {
+      display: flex;
+      min-height: 100vh;
+    }
+
+
+
+
+
+
+
+
+
+
+/*--- SIDEBAR ---*/
+.lms-admin-sidebar {
+  width: 270px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #103d2b, #092c20);
+  color: #fff;
+  overflow-y: auto;
+  transition: transform 0.3s ease;
+}
+
+.lms-admin-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 24px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.226);
+}
+
+.lms-admin-brand img {
+  object-fit: contain;
+  background: #fff;
+  border-radius: 10px;
+  padding: 3px;
+  width: auto;
+  height: 50px;
+}
+
+.lms-admin-brand h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.5px;
+}
+
+.lms-admin-brand p {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  margin-top: 8px;
+  color: #ffe711;
+}
+
+.lms-admin-menu-title {
+  padding: 20px 20px 9px;
+  color: #ffe711;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.lms-admin-nav {
+  padding: 0 12px;
+}
+
+.lms-admin-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 46px;
+  padding: 11px 13px;
+  margin-bottom: 5px;
+  color: #d3e5da;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: 0.25s ease;
+  letter-spacing: 0.8px;
+}
+
+.lms-admin-nav-link i {
+  width: 19px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.lms-admin-nav-link:hover {
+  background: rgba(255,255,255,0.10);
+  color: white;
+}
+
+.lms-admin-nav-link.active {
+  background: #1c9b64;
+  color: white;
+  box-shadow: 0 5px 14px rgba(0,0,0,0.15);
+}
+
+.lms-admin-menu-count {
+  margin-left: auto;
+  background: #e5a63b;
+  color: #ff0000;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 7px;
+  border-radius: 20px;
+}
+
+.lms-admin-sidebar-bottom {
+  margin-top: auto;
+  padding: 15px 12px 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.226);
+}
+
+.lms-admin-logout {
+  color: #ffc5bd;
+}
+
+.lms-admin-logout:hover {
+  background: rgba(255,90,70,0.15);
+  color: #fff;
+}
+
+
+
+
+/*--- MAIN AREA ---*/
+.lms-admin-main-area {
+  flex: 1;
+  min-width: 0;
+  margin-left: 270px;
+}
+
+/*--- HEADER ---*/
+.lms-admin-header {
+  min-height: 82px;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #fff;
+  border-bottom: 1px solid #e4ece7;
+  box-shadow: 0 2px 10px rgba(20,60,40,0.04);
+}
+
+.lms-admin-header-left,
+.lms-admin-header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.lms-admin-header-left h1 {
+  color: #11814f;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.lms-admin-header-left p {
+  margin-top: 8px;
+  color: #a17909;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.lms-admin-menu-toggle {
+  display: none;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background: #eaf5ee;
+  color: #17613d;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.lms-admin-notification {
+  width: 40px;
+  height: 40px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  color: #315b46;
+  background: #e1f5e8;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.lms-admin-notification:hover {
+  color: white;
+  background-color: rgb(123, 156, 235);
+}
+
+.lms-admin-notification span {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  display: grid;
+  place-items: center;
+  background: #e34f4f;
+  color: #fff;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.lms-admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 17px;
+  border-left: 1px solid #e4ece7;
+}
+
+.lms-admin-avatar {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  background: #d9f1e3;
+  color: #17613d;
+  border-radius: 50%;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.lms-admin-profile h4 {
+  color: #11814f;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.lms-admin-profile p {
+  margin-top: 5px;
+  color: #a17909;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*--- STUDENT MANAGEMENT PAGE ---*/
+.lms-admin-content {
+  padding: 30px;
+  max-width: 1600px;
+  margin: auto;
+}
+
+.sm-page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.sm-page-heading h2 {
+  color: #0a356e;
+  font-size: 24px;
+  margin-bottom: 7px;
+}
+
+.sm-page-heading p {
+  color: #8d6507;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.sm-add-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  background: #198653;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.sm-add-btn:hover {
+  background: #116c41;
+}
+
+/*--- SUMMARY CARDS ---*/
+.sm-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 27px;
+}
+
+.sm-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e5eee8;
+  border-radius: 11px;
+  box-shadow: 0 4px 15px rgba(25,65,43,0.04);
+}
+
+.sm-stat-icon {
+  width: 47px;
+  height: 47px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  font-size: 19px;
+}
+
+.sm-stat-icon.total {
+  background: #e6f0ff;
+  color: #3975cf;
+}
+
+.sm-stat-icon.active {
+  background: #e1f7e9;
+  color: #199456;
+}
+
+.sm-stat-icon.disabled {
+  background: #fff0ed;
+  color: #d65b4c;
+}
+
+.sm-stat-icon.completed {
+  background: #f0eaff;
+  color: #8656c9;
+}
+
+.sm-stat-card p {
+  color: #0d4fa5;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sm-stat-card h3 {
+  margin-top: 7px;
+  color: #174d35;
+  font-size: 25px;
+}
+
+/*--- TABLE SECTION ---*/
+.sm-table-section {
+  padding: 23px;
+  background: #fff;
+  border: 1px solid #e5eee8;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(25,65,43,0.04);
+}
+
+.sm-table-heading {
+  margin-bottom: 20px;
+}
+
+.sm-table-heading h3 {
+  font-size: 19px;
+  color: #0d4fa5;
+}
+
+.sm-table-heading p {
+  margin-top: 6px;
+  color: #9e720c;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+/*--- FILTER BAR ---*/
+.sm-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.sm-search-box {
+  flex: 1;
+  min-width: 220px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  border: 1px solid #dce8df;
+  border-radius: 7px;
+  background: #fbfdfb;
+  color: #1061cc;
+}
+
+.sm-search-box input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #354d3e;
+  font-size: 12px;
+}
+
+.sm-filter-bar select {
+  height: 40px;
+  min-width: 135px;
+  padding: 0 12px;
+  border: 1px solid #dce8df;
+  border-radius: 7px;
+  outline: none;
+  background: #fbfdfb;
+  color: #535567;
+  font-size: 12px;
+}
+
+.sm-reset-filter {
+  height: 40px;
+  padding: 0 14px;
+  border: 1px solid #dce8df;
+  border-radius: 7px;
+  background: #edf5ef;
+  color: #28734b;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sm-reset-filter i {
+  margin-right: 5px;
+}
+
+.sm-reset-filter:hover {
+  background: #dcefe2;
+}
+
+/*--- STUDENT TABLE ---*/
+.sm-table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.sm-student-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.sm-student-table th {
+  padding: 14px 12px;
+  background: #d6f0dc;
+  color: #1061cc;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  border-bottom: 1px solid #dce9df;
+}
+
+.sm-student-table td {
+  padding: 14px 12px;
+  color: #64746a;
+  font-size: 12px;
+  border-bottom: 1px solid #dbe7de;
+  white-space: nowrap;
+}
+
+.sm-student-table tbody tr:hover {
+  background: #dce6df;
+}
+
+.sm-student-name {
+  color: #037436;
+  font-weight: 700;
+}
+
+.sm-student-email {
+  display: block;
+  margin-top: 5px;
+  color: #85680b;
+  font-size: 12px;
+}
+
+.sm-course-label {
+  display: inline-block;
+  padding: 5px 9px;
+  background: #e8f3ed;
+  color: #037436;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/*--- ACCOUNT STATUS ---*/
+.sm-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.sm-status.active {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.sm-status.disabled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.sm-status.completed {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+/*--- ACTION BUTTONS ---*/
+.sm-action-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.sm-action-btn {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.sm-view-btn {
+  background: #e7f1ff;
+  color: #3975cf;
+}
+
+.sm-disable-btn {
+  background: #fff0ed;
+  color: #d65b4c;
+}
+
+.sm-enable-btn {
+  background: #e1f7e9;
+  color: #199456;
+}
+
+.sm-action-btn:hover {
+  filter: brightness(0.95);
+}
+
+/*--- EMPTY STATE ---*/
+.sm-empty-state {
+  padding: 45px 15px;
+  text-align: center;
+  color: #87978c;
+}
+
+.sm-empty-state i {
+  font-size: 32px;
+  color: #9bbba6;
+}
+
+.sm-empty-state h3 {
+  margin-top: 13px;
+  color: #45624e;
+  font-size: 18px;
+}
+
+.sm-empty-state p {
+  margin-top: 7px;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+/*--- TABLE FOOTER AND PAGINATION ---*/
+.sm-table-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding-top: 18px;
+}
+
+.sm-table-footer p {
+  color: #144999;
+  font-size: 14px;
+}
+
+.sm-pagination {
+  display: flex;
+  gap: 6px;
+}
+
+.sm-pagination button {
+  min-width: 30px;
+  height: 30px;
+  padding: 0 8px;
+  border: 1px solid #dce8df;
+  border-radius: 5px;
+  background: #fff;
+  color: #54715e;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.sm-pagination button.active {
+  background: #198653;
+  border-color: #198653;
+  color: #fff;
+}
+
+.sm-pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/*--- STUDENT DETAILS MODAL ---*/
+.sm-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: rgba(9,35,22,0.55);
+}
+
+.sm-modal.show {
+  display: flex;
+}
+
+.sm-modal-content {
+  width: 100%;
+  max-width: 540px;
+  max-height: 85vh;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 13px;
+  box-shadow: 0 15px 45px rgba(0,0,0,0.18);
+}
+
+.sm-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid #9fc0a9;
+}
+
+.sm-modal-header h3 {
+  color: #24543a;
+  font-size: 20px;
+}
+
+.sm-modal-header p {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #85680b;
+  letter-spacing: 0.5px;
+}
+
+.sm-modal-close {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 7px;
+  background: #dee9e1;
+  color: #42644e;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.sm-modal-close:hover {
+  background: #eee2e2;
+  color: #dd0909;
+}
+
+.sm-modal-body {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding: 22px;
+}
+
+.sm-detail-item span {
+  display: block;
+  margin-bottom: 6px;
+  color: #65756a;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.sm-detail-item strong {
+  color: #096933;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+/*--- Student Management - Mobile Responsive ---*/
+@media (max-width: 1100px) {
+  .sm-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .sm-page-heading h2 {
+    font-size: 20px;
+  }
+
+  .sm-page-heading {
+    align-items: flex-start;
+  }
+
+  .sm-table-section {
+    padding: 15px 12px;
+  }
+
+  .sm-filter-bar {
+    align-items: stretch;
+  }
+
+  .sm-search-box {
+    flex-basis: 100%;
+  }
+
+  .sm-filter-bar select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .sm-reset-filter {
+    flex: 1;
+  }
+
+  .sm-modal-body {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .sm-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sm-add-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .sm-table-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*--- MOBILE OVERLAY ---*/
+.lms-admin-overlay {
+  display: none;
+}
+
+
+/*--- TABLET ---*/
+@media (max-width: 1100px) {
+
+  .lms-admin-stats-grid,
+  .lms-admin-actions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lms-admin-content {
+    padding: 24px;
+  }
+}
+
+
+/*--- MOBILE ---*/
+@media (max-width: 768px) {
+
+  .lms-admin-sidebar {
+    transform: translateX(-100%);
+    box-shadow: 8px 0 25px rgba(0,0,0,0.12);
+  }
+
+  .lms-admin-sidebar.show {
+    transform: translateX(0);
+  }
+
+  .lms-admin-main-area {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .lms-admin-menu-toggle {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+
+  .lms-admin-header {
+    min-height: 72px;
+    padding: 12px 16px;
+    position: sticky;
+    top: 0;
+    z-index: 800;
+  }
+
+  .lms-admin-header-left {
+    gap: 10px;
+  }
+
+  .lms-admin-header-left h1 {
+    font-size: 15px;
+  }
+
+  .lms-admin-header-left p {
+    font-size: 10px;
+  }
+
+  .lms-admin-header-right {
+    gap: 10px;
+  }
+
+  .lms-admin-profile {
+    padding-left: 10px;
+  }
+
+  .lms-admin-profile h4 {
+    display: none;
+  }
+
+  .lms-admin-profile p {
+    display: none;
+  }
+
+  .lms-admin-content {
+    padding: 18px 14px;
+  }
+
+  .lms-admin-welcome {
+    min-height: 160px;
+    padding: 23px 19px;
+  }
+
+  .lms-admin-welcome h2 {
+    font-size: 20px;
+  }
+
+  .lms-admin-welcome p {
+    font-size: 11px;
+  }
+
+  .lms-admin-welcome-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 28px;
+    border-radius: 16px;
+  }
+
+  .lms-admin-overlay.show {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 900;
+    background: rgba(0,0,0,0.45);
+  }
+}
+
+
+/*--- SMALL MOBILE ---*/
+@media (max-width: 480px) {
+
+  .lms-admin-stats-grid,
+  .lms-admin-actions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lms-admin-stat-card {
+    padding: 17px;
+  }
+
+  .lms-admin-welcome-icon {
+    display: none;
+  }
+
+  .lms-admin-header-left h1 {
+    font-size: 13px;
+  }
+
+  .lms-admin-notification {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+</style>
+
+
+</head>
+<body class="lms-admin-body">
+
+    <div class="lms-admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="lms-admin-sidebar" id="adminSidebar">
+
+            <div class="lms-admin-brand">
+                <img src="../picture/Logo3470-health3-removebg-preview.png" alt="3470 Healthcare Logo">
+        
+                <div>
+                  <h2>3470 Healthcare</h2>
+                  <p>LMS ADMIN PANEL</p>
+                </div>
+
+            </div>
+
+            <!-- MAIN MENU -->
+            <div class="lms-admin-menu-title">MAIN MENU</div>
+
+                <nav class="lms-admin-nav">
+
+                    <a href="admin-dashboard.html" class="lms-admin-nav-link active"><i class="fa-solid fa-gauge-high"></i>
+                        <span>Dashboard</span>
+                    </a>
+
+                    <a href="student-management.html" class="lms-admin-nav-link"><i class="fa-solid fa-users"></i>
+                        <span>Student Management</span>
+                    </a>
+
+                    <a href="create-student-login.html" class="lms-admin-nav-link"><i class="fa-solid fa-user-plus"></i>
+                        <span>Create Student Login</span>
+                    </a>
+
+                    <a href="course-video-requests.html" class="lms-admin-nav-link"><i class="fa-solid fa-video"></i>
+                        <span>Course Video Requests</span>
+                    </a>
+
+                <!-- ACADEMIC MANAGEMENT -->
+                <div class="lms-admin-menu-title">ACADEMIC MANAGEMENT</div>
+
+                    <a href="test-assignments.html" class="lms-admin-nav-link"><i class="fa-solid fa-clipboard-list"></i>
+                        <span>Test Assignments</span>
+                    </a>
+
+                    <a href="mock-test-management.html" class="lms-admin-nav-link"><i class="fa-solid fa-file-circle-check"></i>
+                        <span>Mock Test Management</span>
+                    </a>
+
+                    <a href="student-results.html" class="lms-admin-nav-link"><i class="fa-solid fa-chart-column"></i>
+                        <span>Student Results & Reports</span>
+                    </a>
+
+                    <a href="course-completion.html" class="lms-admin-nav-link"><i class="fa-solid fa-graduation-cap"></i>
+                        <span>Course Completion</span>
+                    </a>
+
+                <!-- SYSTEM -->
+                <div class="lms-admin-menu-title">SYSTEM</div>
+
+                    <a href="notifications.html" class="lms-admin-nav-link"><i class="fa-solid fa-bell"></i>
+                        <span>Notifications</span>
+                        <span class="lms-admin-menu-count">5</span>
+                    </a>
+
+                    <a href="settings.html" class="lms-admin-nav-link"><i class="fa-solid fa-gear"></i>
+                        <span>Settings</span>
+                    </a>
+
+                </nav>
+
+              <div class="lms-admin-sidebar-bottom">
+
+                  <a href="#" class="lms-admin-nav-link lms-admin-logout" id="adminLogout">
+                      <i class="fa-solid fa-right-from-bracket"></i><span>Logout</span>
+                  </a>
+
+              </div>
+
+        </aside>
+
+
+        <!-- MAIN AREA -->
+        <div class="lms-admin-main-area">
+
+            <!-- HEADER -->
+            <header class="lms-admin-header">
+
+                <div class="lms-admin-header-left">
+                    <button class="lms-admin-menu-toggle" id="adminMenuToggle" aria-label="Open navigation menu" aria-expanded="false">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                    <div>
+                        <h1>LMS Admin Dashboard</h1>
+                        <p>Manage students, courses and academic activities</p>
+                    </div>
+                </div>
+
+                <div class="lms-admin-header-right">
+
+                    <a href="notifications.html" class="lms-admin-notification" aria-label="Notifications">
+                        <i class="fa-regular fa-bell"></i><span>0</span>
+                    </a>
+
+                    <div class="lms-admin-profile">
+
+                        <div class="lms-admin-avatar">A</div>
+                        <div>
+                            <h4>Administrator</h4>
+                            <p>Super Admin</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+        <!-- MOBILE SIDEBAR OVERLAY -->
+        <div class="lms-admin-overlay" id="adminOverlay"></div>
+
+            <main class="lms-admin-content">
+
+                <!-- PAGE HEADING -->
+                <section class="sm-page-heading">
+
+                    <div>
+                        <h2>Student Management</h2>
+                        <p>View, search and manage all registered student accounts.</p>
+                    </div>
+
+                    <a href="create-student-login.html" class="sm-add-btn"><i class="fa-solid fa-user-plus"></i>Add New Student</a>
+
+                </section>
+
+
+                <!-- SUMMARY CARDS -->
+                <section class="sm-stats-grid">
+
+                    <!-- Total Students -->
+                    <div class="sm-stat-card">
+                        <div class="sm-stat-icon total"><i class="fa-solid fa-users"></i></div>
+
+                        <div>
+                            <p>Total Students</p>
+                            <h3 id="smTotalStudents">0</h3>
+                        </div>
+                    </div>
+
+                    <!-- Active Students -->
+                    <div class="sm-stat-card">
+                        <div class="sm-stat-icon active"><i class="fa-solid fa-user-check"></i></div>
+      
+                        <div>
+                            <p>Active Students</p>
+                            <h3 id="smActiveStudents">0</h3>
+                        </div>
+                    </div>
+
+                    <!-- Disabled Students -->
+                    <div class="sm-stat-card">
+                        <div class="sm-stat-icon disabled"><i class="fa-solid fa-user-lock"></i></div>
+
+                        <div>
+                            <p>Disabled Students</p>
+                            <h3 id="smDisabledStudents">0</h3>
+                        </div>
+                    </div>
+
+                    <div class="sm-stat-card">
+                        <div class="sm-stat-icon completed"><i class="fa-solid fa-graduation-cap"></i></div>
+
+                        <div>
+                            <p>Completed Students</p>
+                            <h3 id="smCompletedStudents">0</h3>
+                        </div>
+                    </div>
+
+                </section>
+
+
+                <!-- STUDENT TABLE SECTION -->
+                <section class="sm-table-section">
+
+                    <div class="sm-table-heading">
+                        <div>
+                            <h3>All Students</h3>
+                            <p>Student account details and login status</p>
+                        </div>
+                    </div>
+
+                    <!-- SEARCH AND FILTERS -->
+                    <div class="sm-filter-bar">
+
+                        <div class="sm-search-box">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="search" id="smSearch" placeholder="Search name, login ID or mobile...">
+                        </div>
+
+                        <select id="smCourseFilter">
+                            <option value="">-- All Courses --</option>
+                            <option value="CPC">CPC</option>
+                            <option value="BMCT">BMCT</option>
+                        </select>
+
+                        <select id="smStatusFilter">
+                            <option value="">-- All Status --</option>
+                            <option value="Active">Active</option>
+                            <option value="Disabled">Disabled</option>
+                            <option value="Completed">Completed</option>
+                        </select>
+
+                        <button type="button" id="smResetFilters"
+                            class="sm-reset-filter"><i class="fa-solid fa-rotate-left"></i>Reset
+                        </button>
+
+                    </div>
+
+                    <!-- TABLE -->
+                    <div class="sm-table-responsive">
+
+                        <table class="sm-student-table">
+
+                            <thead>
+                                <tr>
+                                    <th>S.No</th>
+                                    <th>Student Details</th>
+                                    <th>Login ID</th>
+                                    <th>Course</th>
+                                    <th>Mobile Number</th>
+                                    <th>Enrollment Date</th>
+                                    <th>Account Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="smStudentTableBody"></tbody>
+
+                        </table>
+
+                        <div class="sm-empty-state" id="smEmptyState" style="display:none;">
+                            <i class="fa-solid fa-users"></i>
+                            <h3>No Students Found</h3>
+                            <p>Try changing your search or filter options.</p>
+                        </div>
+
+                    </div>
+
+                    <!-- TABLE FOOTER -->
+                    <div class="sm-table-footer">
+                        <p id="smShowingInfo">Showing 0 students</p>
+                        <div class="sm-pagination" id="smPagination"></div>
+                    </div>
+
+                </section>
+
+                <!-- STUDENT DETAILS MODAL -->
+                <div class="sm-modal" id="smViewModal">
+
+                    <div class="sm-modal-content">
+
+                        <div class="sm-modal-header">
+                            <div>
+                                <h3>Student Details</h3>
+                                <p>Student account information</p>
+                            </div>
+
+                            <button type="button" id="smCloseModal" class="sm-modal-close" aria-label="Close">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </div>
+
+                        <div class="sm-modal-body" id="smStudentDetails">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</div>
+
+
+<!-- JS Script   -->
+<script src="js/admin-dashboard.js"></script>
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const sidebar = document.getElementById("adminSidebar");
+  const menuToggle = document.getElementById("adminMenuToggle");
+  const overlay = document.getElementById("adminOverlay");
+
+  /*-- OPEN / CLOSE SIDEBAR --*/
+  function openSidebar() {
+    sidebar.classList.add("show");
+    overlay.classList.add("show");
+    menuToggle.setAttribute("aria-expanded", "true");
+  }
+
+  function closeSidebar() {
+    sidebar.classList.remove("show");
+    overlay.classList.remove("show");
+    menuToggle.setAttribute("aria-expanded", "false");
+  }
+
+  if (menuToggle && sidebar && overlay) {
+
+    menuToggle.addEventListener("click", function () {
+
+      if (sidebar.classList.contains("show")) {
+        closeSidebar();
+      } else {
+        openSidebar();
+      }
+
+    });
+
+    overlay.addEventListener("click", closeSidebar);
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        closeSidebar();
+      }
+    });
+
+    /*-- Close sidebar after selecting a menu link on mobile --*/
+    sidebar.querySelectorAll(".lms-admin-nav-link").forEach(function (link) {
+      link.addEventListener("click", function () {
+        if (window.innerWidth <= 768) {
+          closeSidebar();
+        }
+      });
+    });
+
+    /*-- Reset mobile sidebar state when returning to desktop --*/
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 768) {
+        closeSidebar();
+      }
+    });
+  }
+
+  /*-- LOGOUT PLACEHOLDER --*/
+  const logoutButton = document.getElementById("adminLogout");
+
+  if (logoutButton) {
+    logoutButton.addEventListener("click", function (event) {
+      event.preventDefault();
+
+      const confirmLogout = confirm(
+        "Are you sure you want to logout?"
+      );
+
+      if (confirmLogout) {
+        alert("Admin logout will be connected in the authentication step.");
+      }
+    });
+  }
+
+});
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const tableBody = document.getElementById("smStudentTableBody");
+  if (!tableBody) return;
+
+  // TEMPORARY SAMPLE DATA
+  // Replace with Google Apps Script data later.
+  let students = [
+    {
+      id: "STU001",
+      name: "Arun Kumar",
+      email: "arun@example.com",
+      loginId: "34701001",
+      mobile: "9876543210",
+      course: "CPC",
+      date: "2026-12-01",
+      status: "Active"
+    },
+    {
+      id: "STU002",
+      name: "Priya Devi",
+      email: "priya@example.com",
+      loginId: "34701002",
+      mobile: "9876543211",
+      course: "BMCT",
+      date: "2026-12-03",
+      status: "Active"
+    },
+    {
+      id: "STU003",
+      name: "Rahul Kumar",
+      email: "rahul@example.com",
+      loginId: "34701003",
+      mobile: "9876543212",
+      course: "CPC",
+      date: "2026-12-04",
+      status: "Disabled"
+    },
+    {
+      id: "STU004",
+      name: "Meena S",
+      email: "meena@example.com",
+      loginId: "34701004",
+      mobile: "9876543213",
+      course: "BMCT",
+      date: "2026-12-05",
+      status: "Completed"
+    },
+    {
+      id: "STU005",
+      name: "Karthik R",
+      email: "karthik@example.com",
+      loginId: "34701005",
+      mobile: "9876543214",
+      course: "CPC",
+      date: "2026-12-07",
+      status: "Active"
+    }
+  ];
+
+  const searchInput = document.getElementById("smSearch");
+  const courseFilter = document.getElementById("smCourseFilter");
+  const statusFilter = document.getElementById("smStatusFilter");
+  const resetButton = document.getElementById("smResetFilters");
+
+  const emptyState = document.getElementById("smEmptyState");
+  const pagination = document.getElementById("smPagination");
+  const showingInfo = document.getElementById("smShowingInfo");
+
+  const viewModal = document.getElementById("smViewModal");
+  const detailsContainer = document.getElementById("smStudentDetails");
+  const closeModal = document.getElementById("smCloseModal");
+
+  const rowsPerPage = 5;
+  let currentPage = 1;
+
+  // UPDATE SUMMARY CARDS
+  function updateStats() {
+
+    document.getElementById("smTotalStudents").textContent =
+      students.length;
+
+    document.getElementById("smActiveStudents").textContent =
+      students.filter(s => s.status === "Active").length;
+
+    document.getElementById("smDisabledStudents").textContent =
+      students.filter(s => s.status === "Disabled").length;
+
+    document.getElementById("smCompletedStudents").textContent =
+      students.filter(s => s.status === "Completed").length;
+  }
+
+  // FILTER STUDENTS
+  function getFilteredStudents() {
+
+    const search = searchInput.value.trim().toLowerCase();
+    const course = courseFilter.value;
+    const status = statusFilter.value;
+
+    return students.filter(student => {
+
+      const matchesSearch =
+        student.name.toLowerCase().includes(search) ||
+        student.loginId.toLowerCase().includes(search) ||
+        student.mobile.includes(search);
+
+      const matchesCourse =
+        !course || student.course === course;
+
+      const matchesStatus =
+        !status || student.status === status;
+
+      return matchesSearch && matchesCourse && matchesStatus;
+    });
+  }
+
+  // DISPLAY STUDENTS
+  function renderStudents() {
+
+    const filteredStudents = getFilteredStudents();
+
+    const totalPages = Math.ceil(
+      filteredStudents.length / rowsPerPage
+    );
+
+    if (currentPage > totalPages) {
+      currentPage = Math.max(1, totalPages);
+    }
+
+    const startIndex = (currentPage - 1) * rowsPerPage;
+
+    const pageStudents = filteredStudents.slice(
+      startIndex,
+      startIndex + rowsPerPage
+    );
+
+    tableBody.innerHTML = "";
+
+    emptyState.style.display =
+      filteredStudents.length === 0 ? "block" : "none";
+
+    if (filteredStudents.length === 0) {
+      showingInfo.textContent = "Showing 0 students";
+      pagination.innerHTML = "";
+      return;
+    }
+
+    pageStudents.forEach((student, index) => {
+
+      const statusClass = student.status.toLowerCase();
+
+      const statusAction =
+        student.status === "Active"
+          ? `<button class="sm-action-btn sm-disable-btn"
+               data-action="disable" data-id="${student.id}"
+               title="Disable account">
+               <i class="fa-solid fa-user-lock"></i>
+             </button>`
+          : student.status === "Disabled"
+          ? `<button class="sm-action-btn sm-enable-btn"
+               data-action="enable" data-id="${student.id}"
+               title="Enable account">
+               <i class="fa-solid fa-user-check"></i>
+             </button>`
+          : "";
+
+      const row = document.createElement("tr");
+
+      row.innerHTML = `
+        <td>${startIndex + index + 1}</td>
+
+        <td>
+          <span class="sm-student-name">${student.name}</span>
+          <span class="sm-student-email">${student.email || "-"}</span>
+        </td>
+
+        <td>${student.loginId}</td>
+
+        <td>
+          <span class="sm-course-label">${student.course}</span>
+        </td>
+
+        <td>${student.mobile}</td>
+
+        <td>${formatDate(student.date)}</td>
+
+        <td>
+          <span class="sm-status ${statusClass}">
+            ${student.status}
+          </span>
+        </td>
+
+        <td>
+          <div class="sm-action-buttons">
+            <button class="sm-action-btn sm-view-btn"
+              data-action="view" data-id="${student.id}"
+              title="View student">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+
+            ${statusAction}
+          </div>
+        </td>
+      `;
+
+      tableBody.appendChild(row);
+    });
+
+    const first = startIndex + 1;
+    const last = startIndex + pageStudents.length;
+
+    showingInfo.textContent =
+      `Showing ${first} to ${last} of ${filteredStudents.length} students`;
+
+    renderPagination(totalPages);
+    updateStats();
+  }
+
+  // FORMAT DATE
+  function formatDate(date) {
+
+    if (!date) return "-";
+
+    const parts = date.split("-");
+    return `${parts[2]}-${parts[1]}-${parts[0]}`;
+  }
+
+  // PAGINATION
+  function renderPagination(totalPages) {
+
+    pagination.innerHTML = "";
+
+    if (totalPages <= 1) return;
+
+    const previous = document.createElement("button");
+    previous.textContent = "‹";
+    previous.disabled = currentPage === 1;
+
+    previous.addEventListener("click", function () {
+      currentPage--;
+      renderStudents();
+    });
+
+    pagination.appendChild(previous);
+
+    for (let page = 1; page <= totalPages; page++) {
+
+      const button = document.createElement("button");
+      button.textContent = page;
+
+      if (page === currentPage) {
+        button.classList.add("active");
+      }
+
+      button.addEventListener("click", function () {
+        currentPage = page;
+        renderStudents();
+      });
+
+      pagination.appendChild(button);
+    }
+
+    const next = document.createElement("button");
+    next.textContent = "›";
+    next.disabled = currentPage === totalPages;
+
+    next.addEventListener("click", function () {
+      currentPage++;
+      renderStudents();
+    });
+
+    pagination.appendChild(next);
+  }
+
+  // VIEW STUDENT DETAILS
+  function viewStudent(student) {
+
+    detailsContainer.innerHTML = `
+      <div class="sm-detail-item">
+        <span>Student Name</span>
+        <strong>${student.name}</strong>
+      </div>
+
+      <div class="sm-detail-item">
+        <span>Student ID</span>
+        <strong>${student.id}</strong>
+      </div>
+
+      <div class="sm-detail-item">
+        <span>Email Address</span>
+        <strong>${student.email || "-"}</strong>
+      </div>
+
+      <div class="sm-detail-item">
+        <span>Login ID</span>
+        <strong>${student.loginId}</strong>
+      </div>
+
+      <div class="sm-detail-item">
+        <span>Mobile Number</span>
+        <strong>${student.mobile}</strong>
+      </div>
+
+      <div class="sm-detail-item">
+        <span>Course</span>
+        <strong>${student.course}</strong>
+      </div>
+
+      <div class="sm-detail-item">
+        <span>Enrollment Date</span>
+        <strong>${formatDate(student.date)}</strong>
+      </div>
+
+      <div class="sm-detail-item">
+        <span>Account Status</span>
+        <strong>${student.status}</strong>
+      </div>
+    `;
+
+    viewModal.classList.add("show");
+  }
+
+  // TABLE ACTIONS
+  tableBody.addEventListener("click", function (event) {
+
+    const button = event.target.closest("button[data-action]");
+    if (!button) return;
+
+    const student = students.find(
+      s => s.id === button.dataset.id
+    );
+
+    if (!student) return;
+
+    const action = button.dataset.action;
+
+    if (action === "view") {
+      viewStudent(student);
+    }
+
+    if (action === "disable") {
+
+      if (confirm(`Disable ${student.name}'s account?`)) {
+        student.status = "Disabled";
+        renderStudents();
+      }
+    }
+
+    if (action === "enable") {
+
+      if (confirm(`Enable ${student.name}'s account?`)) {
+        student.status = "Active";
+        renderStudents();
+      }
+    }
+  });
+
+  // CLOSE MODAL
+  closeModal.addEventListener("click", function () {
+    viewModal.classList.remove("show");
+  });
+
+  viewModal.addEventListener("click", function (event) {
+    if (event.target === viewModal) {
+      viewModal.classList.remove("show");
+    }
+  });
+
+  // SEARCH AND FILTER EVENTS
+  searchInput.addEventListener("input", function () {
+    currentPage = 1;
+    renderStudents();
+  });
+
+  courseFilter.addEventListener("change", function () {
+    currentPage = 1;
+    renderStudents();
+  });
+
+  statusFilter.addEventListener("change", function () {
+    currentPage = 1;
+    renderStudents();
+  });
+
+  resetButton.addEventListener("click", function () {
+    searchInput.value = "";
+    courseFilter.value = "";
+    statusFilter.value = "";
+    currentPage = 1;
+    renderStudents();
+  });
+
+  // INITIAL LOAD
+  updateStats();
+  renderStudents();
+
+});
+
+</script>
+
+
+</body>
+</html>

@@ -281,21 +281,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /*--- DASHBOARD CONTENT ---*/
 .lms-admin-content {
   padding: 30px;
@@ -303,54 +288,36 @@
   margin: auto;
 }
 
-
-
-
-
-
-
-
-
-
-
-
 .lms-admin-welcome {
-  min-height: 190px;
   padding: 30px 35px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
   background: linear-gradient(110deg, #124c34, #19895b);
-
-  /* background: linear-gradient(120deg, #123c70, #087caf); */
   border-radius: 15px;
   color: #fff;
   box-shadow: 0 8px 22px rgba(19,91,57,0.13);
 }
 
-
-
-
-
-
 .lms-admin-welcome span {
-  color: #b9e6ca;
-  font-size: 10px;
+  color: rgb(247, 213, 213);
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 1.5px;
+  letter-spacing: 1.8px;
 }
 
 .lms-admin-welcome h2 {
   margin: 13px 0 9px;
-  font-size: 25px;
+  font-size: 28px;
 }
 
 .lms-admin-welcome p {
   max-width: 600px;
-  color: #e1f1e7;
-  font-size: 13px;
-  line-height: 1.7;
+  color: #ffbb00;
+  font-size: 16px;
+  line-height: 1.9;
+  letter-spacing: 0.8px;
 }
 
 .lms-admin-welcome-icon {
@@ -366,18 +333,7 @@
   font-size: 48px;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-/* SUMMARY CARDS */
+/*--- SUMMARY CARDS ---*/
 .lms-admin-stats-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -428,8 +384,8 @@
 }
 
 .lms-admin-stat-card p {
-  color: #748279;
-  font-size: 11px;
+  color: #0d4fa5;
+  font-size: 13px;
   font-weight: 600;
 }
 
@@ -440,12 +396,13 @@
 }
 
 .lms-admin-stat-card span {
-  color: #9aa59e;
-  font-size: 10px;
+  color: #b3780a;
+  font-size: 12px;
+  letter-spacing: 0.8px;
+  font-weight: 600;
 }
 
-/* SECTIONS */
-
+/*--- SECTIONS ---*/
 .lms-admin-section {
   margin-top: 30px;
 }
@@ -455,18 +412,19 @@
 }
 
 .lms-admin-section-heading h2 {
-  color: #194c35;
-  font-size: 19px;
+  color: #0a356e;
+  font-size: 21px;
 }
 
 .lms-admin-section-heading p {
-  margin-top: 6px;
-  color: #849188;
-  font-size: 12px;
+  margin-top: 8px;
+  color: #8d6507;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
 }
 
-/* QUICK ACTIONS */
-
+/*--- QUICK ACTIONS ---*/
 .lms-admin-actions-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -485,7 +443,7 @@
 
 .lms-admin-action-card:hover {
   transform: translateY(-4px);
-  border-color: #7ac49a;
+  border-color: #9e14aa;
   box-shadow: 0 9px 22px rgba(20,90,55,0.08);
 }
 
@@ -502,21 +460,22 @@
 
 .lms-admin-action-card h3 {
   margin-top: 17px;
-  color: #28533b;
-  font-size: 13px;
+  color: #0a773b;
+  font-size: 14px;
 }
 
 .lms-admin-action-card p {
   margin-top: 8px;
-  color: #87938b;
-  font-size: 11px;
+  color: #b3780a;
+  font-size: 12px;
   line-height: 1.6;
+  letter-spacing: 0.8px;
+  font-weight: 600;
 }
 
-/* RECENT ACTIVITIES */
-
+/*--- RECENT ACTIVITIES ---*/
 .lms-admin-empty-state {
-  min-height: 190px;
+  min-height: 100px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -535,32 +494,37 @@
 
 .lms-admin-empty-state h3 {
   margin-top: 13px;
-  color: #345944;
-  font-size: 14px;
+  color: #0a773b;
+  font-size: 15px;
 }
 
 .lms-admin-empty-state p {
   margin-top: 7px;
-  color: #8c9991;
-  font-size: 11px;
+  color: #b3780a;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
 }
 
 .lms-admin-footer {
   padding: 25px 0 5px;
-  color: #87938b;
-  font-size: 11px;
+  color: #0a07a8;
+  font-size: 14px;
   text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.5px;
 }
 
-/* MOBILE OVERLAY */
-
+/*--- MOBILE OVERLAY ---*/
 .lms-admin-overlay {
   display: none;
 }
 
-/* TABLET */
 
+
+/*--- TABLET ---*/
 @media (max-width: 1100px) {
+
   .lms-admin-stats-grid,
   .lms-admin-actions-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -571,9 +535,10 @@
   }
 }
 
-/* MOBILE */
 
+/*--- MOBILE ---*/
 @media (max-width: 768px) {
+
   .lms-admin-sidebar {
     transform: translateX(-100%);
     box-shadow: 8px 0 25px rgba(0,0,0,0.12);
@@ -663,9 +628,10 @@
   }
 }
 
-/* SMALL MOBILE */
 
+/*--- SMALL MOBILE ---*/
 @media (max-width: 480px) {
+
   .lms-admin-stats-grid,
   .lms-admin-actions-grid {
     grid-template-columns: 1fr;
@@ -690,9 +656,6 @@
 }
 
 </style>
-
-
-
 
 
 </head>
@@ -893,94 +856,74 @@
                 </section>
 
 
-                
+                <!-- QUICK ACTIONS -->
+                <section class="lms-admin-section">
 
-        <!-- QUICK ACTIONS -->
-        <!-- <section class="lms-admin-section">
+                    <div class="lms-admin-section-heading">
+                        <div>
+                            <h2>Quick Actions</h2>
+                            <p>Access frequently used admin functions</p>
+                        </div>
+                    </div>
 
-          <div class="lms-admin-section-heading">
-            <div>
-              <h2>Quick Actions</h2>
-              <p>Access frequently used admin functions</p>
-            </div>
-          </div>
+                    <div class="lms-admin-actions-grid">
 
-          <div class="lms-admin-actions-grid">
+                        <a href="create-student-login.html" class="lms-admin-action-card"><i class="fa-solid fa-user-plus"></i>
+                            <h3>Create Student Login</h3>
+                            <p>Create a new student account and login credentials.</p>
+                        </a>
 
-            <a href="create-student-login.html"
-               class="lms-admin-action-card">
-              <i class="fa-solid fa-user-plus"></i>
-              <h3>Create Student Login</h3>
-              <p>Create a new student account and login credentials.</p>
-            </a>
+                        <a href="student-management.html" class="lms-admin-action-card"><i class="fa-solid fa-users-gear"></i>
+                            <h3>Manage Students</h3>
+                            <p>View, update and manage student accounts.</p>
+                        </a>
 
-            <a href="student-management.html"
-               class="lms-admin-action-card">
-              <i class="fa-solid fa-users-gear"></i>
-              <h3>Manage Students</h3>
-              <p>View, update and manage student accounts.</p>
-            </a>
+                        <a href="course-video-requests.html" class="lms-admin-action-card"><i class="fa-solid fa-video"></i>
+                            <h3>Video Requests</h3>
+                            <p>Review and manage student course video requests.</p>
+                        </a>
 
-            <a href="course-video-requests.html"
-               class="lms-admin-action-card">
-              <i class="fa-solid fa-video"></i>
-              <h3>Video Requests</h3>
-              <p>Review and manage student course video requests.</p>
-            </a>
+                        <a href="student-results.html" class="lms-admin-action-card"><i class="fa-solid fa-square-poll-vertical"></i>
+                            <h3>Student Results</h3>
+                            <p>Check assignment and mock test marks.</p>
+                        </a>
 
-            <a href="student-results.html"
-               class="lms-admin-action-card">
-              <i class="fa-solid fa-square-poll-vertical"></i>
-              <h3>Student Results</h3>
-              <p>Check assignment and mock test marks.</p>
-            </a>
+                    </div>
 
-          </div>
-        </section> -->
+                </section>
 
-        <!-- RECENT ACTIVITY -->
-        <!-- <section class="lms-admin-section">
-          <div class="lms-admin-section-heading">
-            <div>
-              <h2>Recent Activities</h2>
-              <p>Latest LMS activity will appear here</p>
-            </div>
-          </div>
 
-          <div class="lms-admin-empty-state">
-            <i class="fa-solid fa-inbox"></i>
-            <h3>No activities available</h3>
-            <p>Recent student and course activities will be displayed here.</p>
-          </div>
-        </section>
+                <!-- RECENT ACTIVITY -->
+                <section class="lms-admin-section">
 
-        <footer class="lms-admin-footer">
-          © 2026 3470 Healthcare. All Rights Reserved.
-        </footer>
+                    <div class="lms-admin-section-heading">
+                        <div>
+                            <h2>Recent Activities</h2>
+                            <p>Latest LMS activity will appear here</p>
+                        </div>
+                    </div>
 
-      </main> -->
+                    <div class="lms-admin-empty-state"><i class="fa-solid fa-inbox"></i>
+                        <h3>No activities available</h3>
+                        <p>Recent student and course activities will be displayed here.</p>
+                    </div>
+
+                </section>
+
+                <footer class="lms-admin-footer">© 2026 3470 Healthcare. All Rights Reserved.</footer>
+
+            </main>
+
+        </div>
+
     </div>
-  </div>
-
-  <script src="js/admin-dashboard.js"></script>
 
 
+<!-- JS Script   -->
+<script src="js/admin-dashboard.js"></script>
 
 
-
-
-
-
-
-
-
-
-
-  <script>
-
-// =====================================
-// 3470 HEALTHCARE LMS ADMIN DASHBOARD
-// =====================================
+<script>
 
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -988,7 +931,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const menuToggle = document.getElementById("adminMenuToggle");
   const overlay = document.getElementById("adminOverlay");
 
-  // OPEN / CLOSE SIDEBAR
+  /*-- OPEN / CLOSE SIDEBAR --*/
   function openSidebar() {
     sidebar.classList.add("show");
     overlay.classList.add("show");
@@ -1021,7 +964,7 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
 
-    // Close sidebar after selecting a menu link on mobile
+    /*-- Close sidebar after selecting a menu link on mobile --*/
     sidebar.querySelectorAll(".lms-admin-nav-link").forEach(function (link) {
       link.addEventListener("click", function () {
         if (window.innerWidth <= 768) {
@@ -1030,7 +973,7 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     });
 
-    // Reset mobile sidebar state when returning to desktop
+    /*-- Reset mobile sidebar state when returning to desktop --*/
     window.addEventListener("resize", function () {
       if (window.innerWidth > 768) {
         closeSidebar();
@@ -1038,7 +981,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // LOGOUT PLACEHOLDER
+  /*-- LOGOUT PLACEHOLDER --*/
   const logoutButton = document.getElementById("adminLogout");
 
   if (logoutButton) {
@@ -1050,8 +993,6 @@ document.addEventListener("DOMContentLoaded", function () {
       );
 
       if (confirmLogout) {
-        // Connect this to the admin authentication
-        // and session-clearing logic in a later step.
         alert("Admin logout will be connected in the authentication step.");
       }
     });
