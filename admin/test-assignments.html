@@ -1,0 +1,1899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3470 HealthCare & Medical Coding Training Institute | Test Assignments</title>
+
+    <!-- Css - Styles -->
+    <link rel="stylesheet" href="css/admin-styles.css">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="../picture/Logo3470-health3 (2).jpg" type="image/x-icon">
+
+    <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .lms-admin-body {
+      background: linear-gradient(120deg, #87aca3, #9cdbd2);
+    }
+
+    .lms-admin-layout {
+      display: flex;
+      min-height: 100vh;
+    }
+
+
+
+
+
+
+
+
+
+
+/*--- SIDEBAR ---*/
+.lms-admin-sidebar {
+  width: 270px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #103d2b, #092c20);
+  color: #fff;
+  overflow-y: auto;
+  transition: transform 0.3s ease;
+}
+
+.lms-admin-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 24px 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.226);
+}
+
+.lms-admin-brand img {
+  object-fit: contain;
+  background: #fff;
+  border-radius: 10px;
+  padding: 3px;
+  width: auto;
+  height: 50px;
+}
+
+.lms-admin-brand h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.5px;
+}
+
+.lms-admin-brand p {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  margin-top: 8px;
+  color: #ffe711;
+}
+
+.lms-admin-menu-title {
+  padding: 20px 20px 9px;
+  color: #ffe711;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.lms-admin-nav {
+  padding: 0 12px;
+}
+
+.lms-admin-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 46px;
+  padding: 11px 13px;
+  margin-bottom: 5px;
+  color: #d3e5da;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: 0.25s ease;
+  letter-spacing: 0.8px;
+}
+
+.lms-admin-nav-link i {
+  width: 19px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.lms-admin-nav-link:hover {
+  background: rgba(255,255,255,0.10);
+  color: white;
+}
+
+.lms-admin-nav-link.active {
+  background: #1c9b64;
+  color: white;
+  box-shadow: 0 5px 14px rgba(0,0,0,0.15);
+}
+
+.lms-admin-menu-count {
+  margin-left: auto;
+  background: #e5a63b;
+  color: #ff0000;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 7px;
+  border-radius: 20px;
+}
+
+.lms-admin-sidebar-bottom {
+  margin-top: auto;
+  padding: 15px 12px 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.226);
+}
+
+.lms-admin-logout {
+  color: #ffc5bd;
+}
+
+.lms-admin-logout:hover {
+  background: rgba(255,90,70,0.15);
+  color: #fff;
+}
+
+
+
+
+/*--- MAIN AREA ---*/
+.lms-admin-main-area {
+  flex: 1;
+  min-width: 0;
+  margin-left: 270px;
+}
+
+/*--- HEADER ---*/
+.lms-admin-header {
+  min-height: 82px;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #fff;
+  border-bottom: 1px solid #e4ece7;
+  box-shadow: 0 2px 10px rgba(20,60,40,0.04);
+}
+
+.lms-admin-header-left,
+.lms-admin-header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.lms-admin-header-left h1 {
+  color: #11814f;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.lms-admin-header-left p {
+  margin-top: 8px;
+  color: #a17909;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.lms-admin-menu-toggle {
+  display: none;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background: #eaf5ee;
+  color: #17613d;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.lms-admin-notification {
+  width: 40px;
+  height: 40px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  color: #315b46;
+  background: #e1f5e8;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.lms-admin-notification:hover {
+  color: white;
+  background-color: rgb(123, 156, 235);
+}
+
+.lms-admin-notification span {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  display: grid;
+  place-items: center;
+  background: #e34f4f;
+  color: #fff;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.lms-admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 17px;
+  border-left: 1px solid #e4ece7;
+}
+
+.lms-admin-avatar {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  background: #d9f1e3;
+  color: #17613d;
+  border-radius: 50%;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.lms-admin-profile h4 {
+  color: #11814f;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.lms-admin-profile p {
+  margin-top: 5px;
+  color: #a17909;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*--- TEST ASSIGNMENTS MANAGEMENT PAGE ---*/
+.lms-admin-content {
+  padding: 30px;
+  max-width: 1600px;
+  margin: auto;
+}
+
+.ta-page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.ta-page-heading h2 {
+  color: #0a356e;
+  font-size: 24px;
+  margin-bottom: 7px;
+}
+
+.ta-page-heading p {
+  color: #8d6507;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.ta-add-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  background: #198653;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.ta-add-btn:hover {
+  background: #116c41;
+}
+
+/*--- SUMMARY CARDS ---*/
+.ta-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 27px;
+}
+
+.ta-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e5eee8;
+  border-radius: 11px;
+  box-shadow: 0 4px 15px rgba(25,65,43,0.04);
+}
+
+.ta-stat-icon {
+  width: 47px;
+  height: 47px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  font-size: 19px;
+}
+
+.ta-stat-icon.total {
+  background: #e6f0ff;
+  color: #3975cf;
+}
+
+.ta-stat-icon.active {
+  background: #e1f7e9;
+  color: #199456;
+}
+
+.ta-stat-icon.inactive {
+  background: #fff0ed;
+  color: #d65b4c;
+}
+
+.ta-stat-icon.courses {
+  background: #f0eaff;
+  color: #8656c9;
+}
+
+.ta-stat-card p {
+  color: #0d4fa5;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ta-stat-card h3 {
+  margin-top: 7px;
+  color: #174d35;
+  font-size: 25px;
+}
+
+/*--- TABLE SECTION ---*/
+.ta-table-section {
+  padding: 23px;
+  background: #fff;
+  border: 1px solid #e5eee8;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(25,65,43,0.04);
+}
+
+.ta-table-heading {
+  margin-bottom: 20px;
+}
+
+.ta-table-heading h3 {
+  font-size: 19px;
+  color: #0d4fa5;
+}
+
+.ta-table-heading p {
+  margin-top: 6px;
+  color: #9e720c;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+/*--- FILTERS ---*/
+.ta-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.ta-search-box {
+  flex: 1;
+  min-width: 220px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  border: 1px solid #dce8df;
+  border-radius: 7px;
+  background: #fbfdfb;
+  color: #1061cc;
+}
+
+.ta-search-box input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #354d3e;
+  font-size: 12px;
+}
+
+.ta-filter-bar select {
+  height: 40px;
+  min-width: 135px;
+  padding: 0 12px;
+  border: 1px solid #dce8df;
+  border-radius: 7px;
+  outline: none;
+  background: #fbfdfb;
+  color: #535567;
+  font-size: 12px;
+}
+
+.ta-reset-btn {
+  height: 40px;
+  padding: 0 14px;
+  border: 1px solid #dce8df;
+  border-radius: 7px;
+  background: #edf5ef;
+  color: #28734b;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ta-reset-btn i {
+  margin-right: 5px;
+}
+
+.ta-reset-btn:hover {
+  background: #dcefe2;
+}
+
+/*--- TABLE ---*/
+.ta-table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ta-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.ta-table th {
+  padding: 14px 12px;
+  background: #d6f0dc;
+  color: #1061cc;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  border-bottom: 1px solid #dce9df;
+}
+
+.ta-table td {
+  padding: 14px 12px;
+  color: #64746a;
+  font-size: 12px;
+  border-bottom: 1px solid #dbe7de;
+  white-space: nowrap;
+}
+
+.ta-table tbody tr:hover {
+  background: #dce6df;
+}
+
+.ta-assignment-name {
+  color: #037436;
+  font-weight: 700;
+}
+
+.ta-course-label {
+  display: inline-block;
+  padding: 5px 9px;
+  background: #e8f3ed;
+  color: #037436;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ta-link {
+  color: #3975cf;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.ta-link:hover {
+  text-decoration: underline;
+}
+
+/*--- STATUS ---*/
+.ta-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ta-status.active {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.ta-status.inactive {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/*--- ACTIONS ---*/
+.ta-action-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.ta-action-btn {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.ta-view-btn {
+  background: #e7f1ff;
+  color: #3975cf;
+}
+
+.ta-edit-btn {
+  background: #fff4df;
+  color: #c08322;
+}
+
+.ta-toggle-btn {
+  background: #fff0ed;
+  color: #d65b4c;
+}
+
+.ta-enable-btn {
+  background: #e1f7e9;
+  color: #199456;
+}
+
+.ta-table th:last-child,
+.ta-table td:last-child {
+  text-align: center;
+}
+
+/*--- EMPTY STATE ---*/
+.ta-empty-state {
+  padding: 45px 15px;
+  text-align: center;
+  color: #87978c;
+}
+
+.ta-empty-state i {
+  font-size: 32px;
+  color: #9bbba6;
+}
+
+.ta-empty-state h3 {
+  margin-top: 13px;
+  color: #45624e;
+  font-size: 18px;
+}
+
+.ta-empty-state p {
+  margin-top: 7px;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+/*--- FOOTER ---*/
+.ta-table-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding-top: 18px;
+}
+
+.ta-table-footer p {
+  color: #144999;
+  font-size: 14px;
+}
+
+.ta-pagination {
+  display: flex;
+  gap: 6px;
+}
+
+.ta-pagination button {
+  min-width: 30px;
+  height: 30px;
+  padding: 0 8px;
+  border: 1px solid #dce8df;
+  border-radius: 5px;
+  background: #fff;
+  color: #54715e;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.ta-pagination button.active {
+  background: #198653;
+  border-color: #198653;
+  color: #fff;
+}
+
+.ta-pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/*--- ADD / EDIT MODAL ---*/
+.ta-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: rgba(9,35,22,0.55);
+}
+
+.ta-modal.show {
+  display: flex;
+}
+
+.ta-modal-content {
+  width: 100%;
+  max-width: 620px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 13px;
+  box-shadow: 0 15px 45px rgba(0,0,0,0.18);
+}
+
+.ta-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid #9fc0a9;
+}
+
+.ta-modal-header h3 {
+  color: #24543a;
+  font-size: 20px;
+}
+
+.ta-modal-header p {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #85680b;
+  letter-spacing: 0.5px;
+}
+
+.ta-close-btn {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 7px;
+  background: #dee9e1;
+  color: #42644e;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.ta-close-btn:hover {
+  background: #eee2e2;
+  color: #dd0909;
+}
+
+.ta-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding: 22px;
+}
+
+.ta-form-group {
+  min-width: 0;
+}
+
+.ta-form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #09418b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ta-form-group input,
+.ta-form-group select {
+  width: 100%;
+  height: 40px;
+  padding: 0 11px;
+  border: 1px solid #dce8df;
+  border-radius: 7px;
+  outline: none;
+  background: #fbfdfb;
+  color: #354d3e;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.ta-form-group input:focus,
+.ta-form-group select:focus {
+  border-color: #239b61;
+}
+
+.ta-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 0 22px 22px;
+}
+
+.ta-form-actions button {
+  min-height: 39px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ta-form-actions i {
+  margin-right: 5px;
+}
+
+.ta-cancel-btn {
+  background: #edf5ef;
+  color: #42644e;
+}
+
+.ta-cancel-btn:hover {
+  background: #f0dbdb;
+  color: black;
+}
+
+.ta-save-btn {
+  background: #198653;
+  color: #fff;
+}
+
+.ta-save-btn:hover {
+  background: #10643d;
+}
+
+/*--- RESPONSIVE - Test Assignments ---*/
+@media (max-width: 1100px) {
+  .ta-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .ta-page-heading h2 {
+    font-size: 20px;
+  }
+
+  .ta-add-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .ta-table-section {
+    padding: 15px 12px;
+  }
+
+  .ta-filter-bar {
+    align-items: stretch;
+  }
+
+  .ta-search-box {
+    flex-basis: 100%;
+  }
+
+  .ta-filter-bar select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .ta-reset-btn {
+    flex: 1;
+  }
+
+  .ta-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ta-table-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 420px) {
+  .ta-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*--- MOBILE OVERLAY ---*/
+.lms-admin-overlay {
+  display: none;
+}
+
+
+/*--- TABLET ---*/
+@media (max-width: 1100px) {
+
+  .lms-admin-stats-grid,
+  .lms-admin-actions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lms-admin-content {
+    padding: 24px;
+  }
+}
+
+
+/*--- MOBILE ---*/
+@media (max-width: 768px) {
+
+  .lms-admin-sidebar {
+    transform: translateX(-100%);
+    box-shadow: 8px 0 25px rgba(0,0,0,0.12);
+  }
+
+  .lms-admin-sidebar.show {
+    transform: translateX(0);
+  }
+
+  .lms-admin-main-area {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .lms-admin-menu-toggle {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+
+  .lms-admin-header {
+    min-height: 72px;
+    padding: 12px 16px;
+    position: sticky;
+    top: 0;
+    z-index: 800;
+  }
+
+  .lms-admin-header-left {
+    gap: 10px;
+  }
+
+  .lms-admin-header-left h1 {
+    font-size: 15px;
+  }
+
+  .lms-admin-header-left p {
+    font-size: 10px;
+  }
+
+  .lms-admin-header-right {
+    gap: 10px;
+  }
+
+  .lms-admin-profile {
+    padding-left: 10px;
+  }
+
+  .lms-admin-profile h4 {
+    display: none;
+  }
+
+  .lms-admin-profile p {
+    display: none;
+  }
+
+  .lms-admin-content {
+    padding: 18px 14px;
+  }
+
+  .lms-admin-welcome {
+    min-height: 160px;
+    padding: 23px 19px;
+  }
+
+  .lms-admin-welcome h2 {
+    font-size: 20px;
+  }
+
+  .lms-admin-welcome p {
+    font-size: 11px;
+  }
+
+  .lms-admin-welcome-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 28px;
+    border-radius: 16px;
+  }
+
+  .lms-admin-overlay.show {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 900;
+    background: rgba(0,0,0,0.45);
+  }
+}
+
+
+/*--- SMALL MOBILE ---*/
+@media (max-width: 480px) {
+
+  .lms-admin-stats-grid,
+  .lms-admin-actions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lms-admin-stat-card {
+    padding: 17px;
+  }
+
+  .lms-admin-welcome-icon {
+    display: none;
+  }
+
+  .lms-admin-header-left h1 {
+    font-size: 13px;
+  }
+
+  .lms-admin-notification {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+</style>
+
+
+</head>
+<body class="lms-admin-body">
+
+    <div class="lms-admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="lms-admin-sidebar" id="adminSidebar">
+
+            <div class="lms-admin-brand">
+                <img src="../picture/Logo3470-health3-removebg-preview.png" alt="3470 Healthcare Logo">
+        
+                <div>
+                  <h2>3470 Healthcare</h2>
+                  <p>LMS ADMIN PANEL</p>
+                </div>
+
+            </div>
+
+            <!-- MAIN MENU -->
+            <div class="lms-admin-menu-title">MAIN MENU</div>
+
+                <nav class="lms-admin-nav">
+
+                    <a href="admin-dashboard.html" class="lms-admin-nav-link active"><i class="fa-solid fa-gauge-high"></i>
+                        <span>Dashboard</span>
+                    </a>
+
+                    <a href="student-management.html" class="lms-admin-nav-link"><i class="fa-solid fa-users"></i>
+                        <span>Student Management</span>
+                    </a>
+
+                    <a href="create-student-login.html" class="lms-admin-nav-link"><i class="fa-solid fa-user-plus"></i>
+                        <span>Create Student Login</span>
+                    </a>
+
+                    <a href="course-video-requests.html" class="lms-admin-nav-link"><i class="fa-solid fa-video"></i>
+                        <span>Course Video Requests</span>
+                    </a>
+
+                <!-- ACADEMIC MANAGEMENT -->
+                <div class="lms-admin-menu-title">ACADEMIC MANAGEMENT</div>
+
+                    <a href="test-assignments.html" class="lms-admin-nav-link"><i class="fa-solid fa-clipboard-list"></i>
+                        <span>Test Assignments</span>
+                    </a>
+
+                    <a href="mock-test-management.html" class="lms-admin-nav-link"><i class="fa-solid fa-file-circle-check"></i>
+                        <span>Mock Test Management</span>
+                    </a>
+
+                    <a href="student-results.html" class="lms-admin-nav-link"><i class="fa-solid fa-chart-column"></i>
+                        <span>Student Results & Reports</span>
+                    </a>
+
+                    <a href="course-completion.html" class="lms-admin-nav-link"><i class="fa-solid fa-graduation-cap"></i>
+                        <span>Course Completion</span>
+                    </a>
+
+                <!-- SYSTEM -->
+                <div class="lms-admin-menu-title">SYSTEM</div>
+
+                    <a href="notifications.html" class="lms-admin-nav-link"><i class="fa-solid fa-bell"></i>
+                        <span>Notifications</span>
+                        <span class="lms-admin-menu-count">5</span>
+                    </a>
+
+                    <a href="settings.html" class="lms-admin-nav-link"><i class="fa-solid fa-gear"></i>
+                        <span>Settings</span>
+                    </a>
+
+                </nav>
+
+              <div class="lms-admin-sidebar-bottom">
+
+                  <a href="#" class="lms-admin-nav-link lms-admin-logout" id="adminLogout">
+                      <i class="fa-solid fa-right-from-bracket"></i><span>Logout</span>
+                  </a>
+
+              </div>
+
+        </aside>
+
+
+        <!-- MAIN AREA -->
+        <div class="lms-admin-main-area">
+
+            <!-- HEADER -->
+            <header class="lms-admin-header">
+
+                <div class="lms-admin-header-left">
+                    <button class="lms-admin-menu-toggle" id="adminMenuToggle" aria-label="Open navigation menu" aria-expanded="false">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                    <div>
+                        <h1>LMS Admin Dashboard</h1>
+                        <p>Manage students, courses and academic activities</p>
+                    </div>
+                </div>
+
+                <div class="lms-admin-header-right">
+
+                    <a href="notifications.html" class="lms-admin-notification" aria-label="Notifications">
+                        <i class="fa-regular fa-bell"></i><span>0</span>
+                    </a>
+
+                    <div class="lms-admin-profile">
+
+                        <div class="lms-admin-avatar">A</div>
+                        <div>
+                            <h4>Administrator</h4>
+                            <p>Super Admin</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+        <!-- MOBILE SIDEBAR OVERLAY -->
+        <div class="lms-admin-overlay" id="adminOverlay"></div>
+
+            <main class="lms-admin-content">
+
+                <!-- PAGE HEADING -->
+                <section class="ta-page-heading">
+
+                    <div>
+                        <h2>Test Assignments</h2>
+                        <p>Create, manage and publish student test assignments.</p>
+                    </div>
+
+                    <button type="button" class="ta-add-btn" id="taAddBtn"><i class="fa-solid fa-plus"></i>Add Assignment</button>
+
+                </section>
+
+                <!-- SUMMARY CARDS -->
+                <section class="ta-stats-grid">
+
+                    <!-- Total Assignments -->
+                    <div class="ta-stat-card">
+                           
+                        <div class="ta-stat-icon total"><i class="fa-solid fa-clipboard-list"></i></div>
+                        <div>
+                            <p>Total Assignments</p>
+                            <h3 id="taTotal">0</h3>
+                        </div>
+
+                    </div>
+
+                    <!-- Active Assignments -->
+                    <div class="ta-stat-card">
+
+                        <div class="ta-stat-icon active"><i class="fa-solid fa-circle-check"></i></div>
+                        <div>
+                            <p>Active Assignments</p>
+                            <h3 id="taActive">0</h3>
+                        </div>
+
+                    </div>
+
+                    <!-- Inactive Assignments -->
+                    <div class="ta-stat-card">
+
+                        <div class="ta-stat-icon inactive"><i class="fa-solid fa-circle-pause"></i></div>
+                        <div>
+                            <p>Inactive Assignments</p>
+                            <h3 id="taInactive">0</h3>
+                        </div>
+
+                    </div>
+
+
+                    <div class="ta-stat-card">
+
+                        <div class="ta-stat-icon courses"><i class="fa-solid fa-book-open"></i></div>
+                        <div>
+                            <p>Courses</p>
+                            <h3 id="taCourses">0</h3>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                
+                <!-- ASSIGNMENT TABLE -->
+                <section class="ta-table-section">
+
+                    <div class="ta-table-heading">
+                        <div>
+                            <h3>All Test Assignments</h3>
+                            <p>Manage assignments available to students.</p>
+                        </div>
+                    </div>
+
+                    <!-- FILTERS -->
+                    <div class="ta-filter-bar">
+
+                        <div class="ta-search-box"><i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="search" id="taSearch" placeholder="Search assignment name...">
+                        </div>
+
+                        <select id="taCourseFilter">
+                            <option value="">-- All Courses --</option>
+                            <option value="CPC">CPC</option>
+                            <option value="BMCT">BMCT</option>
+                        </select>
+
+                        <select id="taStatusFilter">
+                            <option value="">-- All Status --</option>
+                            <option value="Active">Active</option>
+                            <option value="Inactive">Inactive</option>
+                        </select>
+
+                        <button type="button" id="taReset" class="ta-reset-btn"><i class="fa-solid fa-rotate-left"></i>Reset</button>
+
+                    </div>
+
+                    <!-- TABLE -->
+                    <div class="ta-table-responsive">
+
+                        <table class="ta-table">
+
+                            <thead>
+                                <tr>
+                                    <th>S.No</th>
+                                    <th>Assignment ID</th>
+                                    <th>Assignment Name</th>
+                                    <th>Course</th>
+                                    <th>Maximum Marks</th>
+                                    <th>Test Link</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="taTableBody"></tbody>
+
+                        </table>
+
+                        <div class="ta-empty-state" id="taEmpty" style="display:none;">
+                            <i class="fa-solid fa-clipboard-list"></i>
+                            <h3>No Assignments Found</h3>
+                            <p>Add a new assignment or change your filters.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="ta-table-footer">
+                        <p id="taShowingInfo">Showing 0 assignments</p>
+                        <div class="ta-pagination" id="taPagination"></div>
+                    </div>
+
+                </section>
+
+
+                <!-- ADD / EDIT ASSIGNMENT MODAL -->
+                <div class="ta-modal" id="taModal">
+
+                    <div class="ta-modal-content">
+
+                        <div class="ta-modal-header">
+                            <div>
+                                <h3 id="taModalTitle">Add New Assignment</h3>
+                                <p>Enter the assignment information below.</p>
+                            </div>
+
+                            <button type="button" id="taCloseModal" class="ta-close-btn" aria-label="Close">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </div>
+
+                        <form id="taForm">
+
+                            <input type="hidden" id="taEditId">
+
+                            <div class="ta-form-grid">
+
+                                <div class="ta-form-group">
+                                    <label for="taName">Assignment Name *</label>
+                                    <input type="text" id="taName" required placeholder="Enter assignment name">
+                                </div>
+
+                                <div class="ta-form-group">
+                                    <label for="taCourse">Course *</label>
+                                    <select id="taCourse" required>
+                                        <option value="">-- Select Course --</option>
+                                        <option value="CPC">CPC</option>
+                                        <option value="BMCT">BMCT</option>
+                                    </select>
+                                </div>
+
+                                <div class="ta-form-group">
+                                    <label for="taMarks">Maximum Marks *</label>
+                                    <input type="number" id="taMarks" min="1" max="1000" required placeholder="Enter maximum marks">
+                                </div>
+
+                                <div class="ta-form-group">
+                                    <label for="taLink">Google Form / Test URL *</label>
+                                    <input type="url" id="taLink" required placeholder="https://...">
+                                </div>
+
+                                <div class="ta-form-group">
+                                    <label for="taStatus">Assignment Status *</label>
+                                    <select id="taFormStatus" required>
+                                        <option value="Active">Active</option>
+                                        <option value="Inactive">Inactive</option>
+                                    </select>
+                                </div>
+
+                            </div>
+
+                            <div class="ta-form-actions">
+                                <button type="button" id="taCancel" class="ta-cancel-btn">Cancel</button>
+                                <button type="submit" class="ta-save-btn"><i class="fa-solid fa-floppy-disk"></i>Save Assignment</button>
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </main>
+
+        </div>
+
+    </div>
+
+
+<!-- JS Script   -->
+<script src="js/admin-dashboard.js"></script>
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const sidebar = document.getElementById("adminSidebar");
+  const menuToggle = document.getElementById("adminMenuToggle");
+  const overlay = document.getElementById("adminOverlay");
+
+  /*-- OPEN / CLOSE SIDEBAR --*/
+  function openSidebar() {
+    sidebar.classList.add("show");
+    overlay.classList.add("show");
+    menuToggle.setAttribute("aria-expanded", "true");
+  }
+
+  function closeSidebar() {
+    sidebar.classList.remove("show");
+    overlay.classList.remove("show");
+    menuToggle.setAttribute("aria-expanded", "false");
+  }
+
+  if (menuToggle && sidebar && overlay) {
+
+    menuToggle.addEventListener("click", function () {
+
+      if (sidebar.classList.contains("show")) {
+        closeSidebar();
+      } else {
+        openSidebar();
+      }
+
+    });
+
+    overlay.addEventListener("click", closeSidebar);
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        closeSidebar();
+      }
+    });
+
+    /*-- Close sidebar after selecting a menu link on mobile --*/
+    sidebar.querySelectorAll(".lms-admin-nav-link").forEach(function (link) {
+      link.addEventListener("click", function () {
+        if (window.innerWidth <= 768) {
+          closeSidebar();
+        }
+      });
+    });
+
+    /*-- Reset mobile sidebar state when returning to desktop --*/
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 768) {
+        closeSidebar();
+      }
+    });
+  }
+
+  /*-- LOGOUT PLACEHOLDER --*/
+  const logoutButton = document.getElementById("adminLogout");
+
+  if (logoutButton) {
+    logoutButton.addEventListener("click", function (event) {
+      event.preventDefault();
+
+      const confirmLogout = confirm(
+        "Are you sure you want to logout?"
+      );
+
+      if (confirmLogout) {
+        alert("Admin logout will be connected in the authentication step.");
+      }
+    });
+  }
+
+});
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const tableBody = document.getElementById("taTableBody");
+  if (!tableBody) return;
+
+  // TEMPORARY SAMPLE DATA
+  // Replace with Google Apps Script data later.
+  let assignments = [
+    {
+      id: "TA001",
+      name: "Introduction to CPC",
+      course: "CPC",
+      marks: 25,
+      link: "https://forms.google.com/",
+      status: "Active"
+    },
+    {
+      id: "TA002",
+      name: "CPC Series 1",
+      course: "CPC",
+      marks: 55,
+      link: "https://forms.google.com/",
+      status: "Active"
+    },
+    {
+      id: "TA003",
+      name: "CPC Series 2",
+      course: "CPC",
+      marks: 55,
+      link: "https://forms.google.com/",
+      status: "Inactive"
+    },
+    {
+      id: "TA004",
+      name: "CPC Series 3 Part 1",
+      course: "CPC",
+      marks: 55,
+      link: "https://forms.google.com/",
+      status: "Active"
+    },
+    {
+      id: "TA005",
+      name: "BMCT Assessment 1",
+      course: "BMCT",
+      marks: 50,
+      link: "https://forms.google.com/",
+      status: "Active"
+    }
+  ];
+
+  const search = document.getElementById("taSearch");
+  const courseFilter = document.getElementById("taCourseFilter");
+  const statusFilter = document.getElementById("taStatusFilter");
+  const resetButton = document.getElementById("taReset");
+
+  const modal = document.getElementById("taModal");
+  const form = document.getElementById("taForm");
+  const addButton = document.getElementById("taAddBtn");
+  const closeButton = document.getElementById("taCloseModal");
+  const cancelButton = document.getElementById("taCancel");
+
+  const rowsPerPage = 5;
+  let currentPage = 1;
+
+  // SAFE HTML DISPLAY
+  function escapeHTML(value) {
+    return String(value ?? "").replace(/[&<>"']/g, char => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[char]);
+  }
+
+  // SUMMARY CARDS
+  function updateStats() {
+
+    document.getElementById("taTotal").textContent =
+      assignments.length;
+
+    document.getElementById("taActive").textContent =
+      assignments.filter(a => a.status === "Active").length;
+
+    document.getElementById("taInactive").textContent =
+      assignments.filter(a => a.status === "Inactive").length;
+
+    document.getElementById("taCourses").textContent =
+      new Set(assignments.map(a => a.course)).size;
+  }
+
+  // FILTER
+  function getFilteredAssignments() {
+
+    const keyword = search.value.trim().toLowerCase();
+    const course = courseFilter.value;
+    const status = statusFilter.value;
+
+    return assignments.filter(a => {
+
+      const matchesName = a.name.toLowerCase().includes(keyword);
+      const matchesCourse = !course || a.course === course;
+      const matchesStatus = !status || a.status === status;
+
+      return matchesName && matchesCourse && matchesStatus;
+    });
+  }
+
+  // DISPLAY TABLE
+  function renderAssignments() {
+
+    const filtered = getFilteredAssignments();
+    const totalPages = Math.ceil(filtered.length / rowsPerPage);
+
+    if (currentPage > totalPages) {
+      currentPage = Math.max(1, totalPages);
+    }
+
+    const start = (currentPage - 1) * rowsPerPage;
+    const pageItems = filtered.slice(start, start + rowsPerPage);
+
+    tableBody.innerHTML = "";
+
+    const empty = document.getElementById("taEmpty");
+    empty.style.display = filtered.length ? "none" : "block";
+
+    if (!filtered.length) {
+      document.getElementById("taShowingInfo").textContent =
+        "Showing 0 assignments";
+
+      document.getElementById("taPagination").innerHTML = "";
+      updateStats();
+      return;
+    }
+
+    pageItems.forEach((a, index) => {
+
+      const statusClass = a.status.toLowerCase();
+
+      const toggleButton = a.status === "Active"
+        ? `<button class="ta-action-btn ta-toggle-btn"
+             data-action="toggle" data-id="${escapeHTML(a.id)}"
+             title="Deactivate">
+             <i class="fa-solid fa-ban"></i>
+           </button>`
+        : `<button class="ta-action-btn ta-enable-btn"
+             data-action="toggle" data-id="${escapeHTML(a.id)}"
+             title="Activate">
+             <i class="fa-solid fa-check"></i>
+           </button>`;
+
+      const row = document.createElement("tr");
+
+      row.innerHTML = `
+        <td>${start + index + 1}</td>
+        <td>${escapeHTML(a.id)}</td>
+
+        <td>
+          <span class="ta-assignment-name">
+            ${escapeHTML(a.name)}
+          </span>
+        </td>
+
+        <td>
+          <span class="ta-course-label">
+            ${escapeHTML(a.course)}
+          </span>
+        </td>
+
+        <td>${escapeHTML(a.marks)}</td>
+
+        <td>
+          <a class="ta-link"
+             href="${escapeHTML(a.link)}"
+             target="_blank" rel="noopener noreferrer">
+            Open Test <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </td>
+
+        <td>
+          <span class="ta-status ${statusClass}">
+            ${escapeHTML(a.status)}
+          </span>
+        </td>
+
+        <td>
+          <div class="ta-action-buttons">
+
+            <button class="ta-action-btn ta-view-btn"
+              data-action="view" data-id="${escapeHTML(a.id)}"
+              title="View">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+
+            <button class="ta-action-btn ta-edit-btn"
+              data-action="edit" data-id="${escapeHTML(a.id)}"
+              title="Edit">
+              <i class="fa-solid fa-pen"></i>
+            </button>
+
+            ${toggleButton}
+
+          </div>
+        </td>
+      `;
+
+      tableBody.appendChild(row);
+    });
+
+    document.getElementById("taShowingInfo").textContent =
+      `Showing ${start + 1} to ${start + pageItems.length} of ${filtered.length} assignments`;
+
+    renderPagination(totalPages);
+    updateStats();
+  }
+
+  // PAGINATION
+  function renderPagination(totalPages) {
+
+    const container = document.getElementById("taPagination");
+    container.innerHTML = "";
+
+    if (totalPages <= 1) return;
+
+    function addButton(label, page, disabled, active) {
+
+      const button = document.createElement("button");
+      button.textContent = label;
+      button.disabled = disabled;
+
+      if (active) button.classList.add("active");
+
+      button.addEventListener("click", function () {
+        currentPage = page;
+        renderAssignments();
+      });
+
+      container.appendChild(button);
+    }
+
+    addButton("‹", currentPage - 1, currentPage === 1, false);
+
+    for (let page = 1; page <= totalPages; page++) {
+      addButton(page, page, false, page === currentPage);
+    }
+
+    addButton("›", currentPage + 1, currentPage === totalPages, false);
+  }
+
+  // OPEN FORM
+  function openForm(assignment = null) {
+
+    form.reset();
+
+    document.getElementById("taEditId").value =
+      assignment ? assignment.id : "";
+
+    document.getElementById("taModalTitle").textContent =
+      assignment ? "Edit Assignment" : "Add New Assignment";
+
+    if (assignment) {
+      document.getElementById("taName").value = assignment.name;
+      document.getElementById("taCourse").value = assignment.course;
+      document.getElementById("taMarks").value = assignment.marks;
+      document.getElementById("taLink").value = assignment.link;
+      document.getElementById("taFormStatus").value = assignment.status;
+    }
+
+    modal.classList.add("show");
+  }
+
+  function closeForm() {
+    modal.classList.remove("show");
+  }
+
+  addButton.addEventListener("click", () => openForm());
+  closeButton.addEventListener("click", closeForm);
+  cancelButton.addEventListener("click", closeForm);
+
+  modal.addEventListener("click", function (event) {
+    if (event.target === modal) closeForm();
+  });
+
+  // SAVE NEW OR EDITED ASSIGNMENT
+  form.addEventListener("submit", function (event) {
+
+    event.preventDefault();
+
+    const editId = document.getElementById("taEditId").value;
+
+    const name = document.getElementById("taName").value.trim();
+    const course = document.getElementById("taCourse").value;
+    const marks = Number(document.getElementById("taMarks").value);
+    const link = document.getElementById("taLink").value.trim();
+    const status = document.getElementById("taFormStatus").value;
+
+    if (!name || !course || !marks || !link) {
+      alert("Please complete all required fields.");
+      return;
+    }
+
+    if (marks < 1 || marks > 1000) {
+      alert("Maximum marks must be between 1 and 1000.");
+      return;
+    }
+
+    if (editId) {
+
+      const assignment = assignments.find(a => a.id === editId);
+      if (!assignment) return;
+
+      assignment.name = name;
+      assignment.course = course;
+      assignment.marks = marks;
+      assignment.link = link;
+      assignment.status = status;
+
+    } else {
+
+      const newId = "TA" + String(Date.now()).slice(-8);
+
+      assignments.push({
+        id: newId,
+        name,
+        course,
+        marks,
+        link,
+        status
+      });
+    }
+
+    closeForm();
+    currentPage = 1;
+    renderAssignments();
+
+    alert("Assignment saved in the temporary demo list.");
+  });
+
+  // TABLE ACTIONS
+  tableBody.addEventListener("click", function (event) {
+
+    const button = event.target.closest("button[data-action]");
+    if (!button) return;
+
+    const assignment = assignments.find(
+      a => a.id === button.dataset.id
+    );
+
+    if (!assignment) return;
+
+    const action = button.dataset.action;
+
+    if (action === "view") {
+
+      alert(
+        `Assignment: ${assignment.name}\n` +
+        `Course: ${assignment.course}\n` +
+        `Maximum Marks: ${assignment.marks}\n` +
+        `Status: ${assignment.status}\n` +
+        `Test Link: ${assignment.link}`
+      );
+    }
+
+    if (action === "edit") {
+      openForm(assignment);
+    }
+
+    if (action === "toggle") {
+
+      const newStatus =
+        assignment.status === "Active" ? "Inactive" : "Active";
+
+      if (confirm(`${newStatus} this assignment?`)) {
+        assignment.status = newStatus;
+        renderAssignments();
+      }
+    }
+  });
+
+  // FILTER EVENTS
+  search.addEventListener("input", function () {
+    currentPage = 1;
+    renderAssignments();
+  });
+
+  courseFilter.addEventListener("change", function () {
+    currentPage = 1;
+    renderAssignments();
+  });
+
+  statusFilter.addEventListener("change", function () {
+    currentPage = 1;
+    renderAssignments();
+  });
+
+  resetButton.addEventListener("click", function () {
+    search.value = "";
+    courseFilter.value = "";
+    statusFilter.value = "";
+    currentPage = 1;
+    renderAssignments();
+  });
+
+  // INITIAL DISPLAY
+  updateStats();
+  renderAssignments();
+
+});
+
+</script>
+
+
+</body>
+</html>
+
+
+
+
